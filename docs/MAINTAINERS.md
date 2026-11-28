@@ -60,7 +60,7 @@
 ## Privacy, credit and takedown
 
 - A contributor's GitHub username and optional name are **published permanently**: in the term files, the website,
-  the downloads, releases (and Zenodo copies) and the git history. The forms say so, and all forms except *Quick add* offer *Do not credit me*. That option removes the person from
+  the downloads, releases (and Zenodo copies) and the git history. The forms say so, and all forms offer *Do not credit me*. That option removes the person from
   the term files, the site and the downloads and makes the bot the commit author; **the GitHub username still stays in the issue and the pull
   request** (and in their history). Say exactly this to requesters; never promise anonymity.
 - **Removal request (GDPR), step by step. Reply within 30 days** and check that the requester is the person (ask them to comment from the credited GitHub account or

@@ -30,7 +30,7 @@ NO_RESPONSE = {"_no response_", "_ei vastausta_", "none", "", "null", "n/a", "na
 CLEAR = {"-", "–", "—"}
 KIND_BY_LABEL = {"new-term": "new", "add-info": "extend", "edit-term": "edit",
                  "remove-term": "remove", "bulk": "bulk"}
-KIND_BY_FORM = {"0-quick-add.yml": "new", "1-new-term.yml": "new", "2-add-to-term.yml": "extend", "3-edit-term.yml": "edit",
+KIND_BY_FORM = {"1-new-term.yml": "new", "2-add-to-term.yml": "extend", "3-edit-term.yml": "edit",
                 "4-remove-term.yml": "remove", "5-bulk.yml": "bulk"}
 MAX_BULK_ROWS = 2000
 MAX_LIST_ITEMS = 30
@@ -50,7 +50,7 @@ class SubmissionError(Exception):
 
 def load_forms(forms_dir: Path = FORMS_DIR) -> dict[str, dict]:
     """Return {kind: {"labels": {label_text: field_id}, "required": {field ids}}} from the form YAMLs.
-    Several forms may share a kind (quick add and full "new term"): their labels are merged."""
+    Several forms may share a kind: their labels are merged."""
     forms: dict[str, dict] = {}
     for name, kind in KIND_BY_FORM.items():
         spec = yaml.safe_load((forms_dir / name).read_text(encoding="utf-8"))

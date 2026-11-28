@@ -637,21 +637,6 @@ class Round4SecurityTests(TempTerms):
         self.assertFalse(res.report.ok)
 
 
-class QuickAddTests(TempTerms):
-    def test_quick_add_form_is_processed_like_a_new_term(self):
-        body = ("### Termi englanniksi / Term in English\n\ngene\n\n### Termi suomeksi / Term in Finnish (voi jättää tyhjäksi / may be empty)\n\ngeeni\n\n"
-                "### Selitys suomeksi omin sanoin / Explanation in Finnish, in your own words\n\nDNA:n pätkä, jossa on ohje proteiinin tekemiseen.\n\n"
-                "### Mistä opit tämän? / Where did you learn it? (valinnainen / optional)\n\n_No response_\n\n### Lisenssi / License\n\n- [X] I wrote it myself")
-        data = {"number": 7, "title": "x", "body": body, "labels": [{"name": "submission"}, {"name": "new-term"}],
-                "user": {"login": "octocat", "id": 1, "type": "User"}}
-        res = process_issue(data, self.dir, FORMS)
-        self.assertTrue(res.report.ok, res.report.errors)
-        self.assertEqual(self.terms()["gene"].finnish, ["geeni"])
-        data["labels"] = [{"name": "submission"}]                      # kind recognised from the headings
-        data["body"] = body.replace("gene", "gene2")
-        self.assertEqual(process_issue(data, self.dir, FORMS).kind, "new")
-
-
 class HomoglyphTests(TempTerms):
     def test_cyrillic_lookalike_is_repaired_and_matches_existing_term(self):
         res = process_issue(issue("new", {"english": "аlignment", "finnish": "x"}), self.dir, FORMS)   # Cyrillic а

@@ -28,7 +28,7 @@ add;qcterm2;toinen esimerkki;PMID: 2231712;qcterm
 - Lähteeksi kelpaa DOI, PMID tai linkki (ei pelkkä "Wikipedia" tai "Smith 2020").
 
 ## 3. Reitti A: yksi ehdotus per termi
-Käytä lomaketta *Uusi termi* (tai *Pikalisäys*, jos haluat vain termin, suomennoksen ja selityksen). Kirjoita lähde ja linkit **samaan lomakkeeseen** (ei erillisiä ilmoituksia), jotta yhden ihmisen avoimien
+Käytä lomaketta *Uusi termi*. Kirjoita lähde ja linkit **samaan lomakkeeseen** (ei erillisiä ilmoituksia), jotta yhden ihmisen avoimien
 ehdotusten raja (5) ei täyty. Linkitä vain termeihin, jotka ovat jo sivustolla (hae ensin).
 
 ## 4. Opiskelijoiden säännöt

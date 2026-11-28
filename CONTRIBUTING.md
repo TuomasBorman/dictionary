@@ -9,7 +9,6 @@ or how to program.
 
 Use one of the issue forms:
 
-- ⚡ [Pikalisäys / Quick add](https://github.com/Finnish-Society-for-Bioinformatics/dictionary/issues/new?template=0-quick-add.yml): three fields plus an optional source, easiest for beginners and phones; it has no credit opt-out (use *New term* for that)
 - ➕ [Uusi termi / New term](https://github.com/Finnish-Society-for-Bioinformatics/dictionary/issues/new?template=1-new-term.yml): you do not need to know the Finnish translation, leave it empty and the term is listed under "Needs a translation"
 - 🔗 [Lisää termiin tietoa / Add to a term](https://github.com/Finnish-Society-for-Bioinformatics/dictionary/issues/new?template=2-add-to-term.yml): add a translation, synonym, **reference** or **link to a related term**. Nothing existing is replaced, so this is the safe way to improve a term
 - ✏️ [Muokkaa termiä / Edit term](https://github.com/Finnish-Society-for-Bioinformatics/dictionary/issues/new?template=3-edit-term.yml): correct or rewrite values. Every term page on the website has an "Edit" button that opens this form **prefilled with the current values**; what you submit replaces them

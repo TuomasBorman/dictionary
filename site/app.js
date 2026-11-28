@@ -58,7 +58,6 @@
       hero: "Avoin, yhteisön ylläpitämä englanti–suomi-sanakirja bioinformatiikan termeille. Kuka tahansa voi ehdottaa uusia termejä tai korjauksia.",
       contribute_title: "Osallistu sanakirjan tekemiseen",
       contribute_intro: "Sanakirja on yhteisön yhteinen. Ehdotukset tehdään GitHubissa lomakkeella – koodia ei tarvitse osata. Hallitus lukee jokaisen ehdotuksen ennen julkaisua, ja nimesi lisätään tekijöihin.",
-      c_quick: "Pikalisäys", c_quick_d: "Helpoin tapa: kolme kenttää (termi, suomennos, selitys omin sanoin) ja valinnainen lähde. Hyvä aloittelijoille ja puhelimelle.",
       own_words: "Kirjoita selitykset omin sanoin: älä kopioi oppikirjasta, Wikipediasta tai tekoälyltä (tekijänoikeus). Oppilaan tai opiskelijan selkokielinen selitys on tervetullut; hallituksen jäsen tarkistaa faktat.",
       c_new: "Uusi termi", c_new_d: "Ehdota termiä, joka puuttuu sanakirjasta. Suomennosta ei tarvitse tietää.",
       c_add: "Lisää termiin tietoa", c_add_d: "Lisää vastine, synonyymi, lähde tai linkki toiseen termiin. Mitään ei korvata.",
@@ -143,7 +142,6 @@
       hero: "An open, community-maintained English–Finnish dictionary of bioinformatics terms. Anyone can suggest new terms or corrections.",
       contribute_title: "Contribute to the dictionary",
       contribute_intro: "The dictionary belongs to the community. Suggestions are made with a form on GitHub – no coding needed. The board reviews every suggestion; once approved it is published automatically and you are credited as a contributor.",
-      c_quick: "Quick add", c_quick_d: "The easiest way: three fields (term, Finnish translation, explanation in your own words) plus an optional source. Good for beginners and phones.",
       own_words: "Write explanations in your own words: do not copy from textbooks, Wikipedia or AI (copyright). Plain-language explanations by students are welcome; a board member checks the facts.",
       c_new: "New term", c_new_d: "Suggest a term that is missing from the dictionary. You do not need to know the Finnish translation.",
       c_add: "Add to a term", c_add_d: "Add a translation, synonym, reference or link to a related term. Nothing is replaced.",
@@ -710,8 +708,7 @@
     main.innerHTML = `<h1>${esc(t("contribute_title"))}</h1><p>${esc(t("contribute_intro"))}</p>
       ${repo ? "" : `<p class="note">${esc(t("no_repo"))}</p>`}
       <div class="cards">
-        ${card(form("0-quick-add.yml"), "⚡ " + t("c_quick"), t("c_quick_d"), true)}
-        ${card(forms.new(), "➕ " + t("c_new"), t("c_new_d"))}
+        ${card(forms.new(), "➕ " + t("c_new"), t("c_new_d"), true)}
         ${card(form("2-add-to-term.yml"), "🔗 " + t("c_add"), t("c_add_d"))}
         ${card(form("3-edit-term.yml"), "✏️ " + t("c_edit"), t("c_edit_d"))}
         ${card(form("4-remove-term.yml"), "🗑️ " + t("c_remove"), t("c_remove_d"))}

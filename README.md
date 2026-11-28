@@ -24,7 +24,6 @@ changes are published automatically and the submitter is credited.
 
 | | |
 |---|---|
-| ⚡ [Pikalisäys / Quick add](https://github.com/Finnish-Society-for-Bioinformatics/dictionary/issues/new?template=0-quick-add.yml) | Helpoin tapa: termi, suomennos ja selitys omin sanoin (ei nimen piilotusvalintaa) / Easiest: term, Finnish and an explanation in your own words (no credit opt-out) |
 | ➕ [Uusi termi / New term](https://github.com/Finnish-Society-for-Bioinformatics/dictionary/issues/new?template=1-new-term.yml) | Ehdota puuttuvaa termiä / Suggest a missing term |
 | 🔗 [Lisää termiin tietoa / Add to a term](https://github.com/Finnish-Society-for-Bioinformatics/dictionary/issues/new?template=2-add-to-term.yml) | Lisää vastine, lähde tai linkki toiseen termiin; mitään ei korvata / Add a translation, reference or link; nothing is replaced |
 | ✏️ [Muokkaa / Edit](https://github.com/Finnish-Society-for-Bioinformatics/dictionary/issues/new?template=3-edit-term.yml) | Korjaa käännös tai määritelmä / Fix a translation or definition |
