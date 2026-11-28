@@ -38,7 +38,7 @@
       ],
       privacy_contact: "Yhteystiedot tietosuoja-asioissa:",
       hero_title: "Suomennokset bioinformatiikan termeille", improve: "Täydennä tätä termiä", who_title: "Kuka ylläpitää?",
-      who_text: (who, url) => `Sanakirjaa ylläpitää ${who} (${url}). Alkuperäinen sisältö on yhdistyksen aiemmin ylläpitämästä sanakirjasta; uudet ehdotukset ja korjaukset tulevat yhteisöltä, ja hallituksen jäsen tarkistaa jokaisen ennen julkaisua. Termin tekijät näkyvät termin sivulla.`,
+      who_text: who => `Sanakirjaa ylläpitää ${who}. Alkuperäinen sisältö on yhdistyksen aiemmin ylläpitämästä sanakirjasta; uudet ehdotukset ja korjaukset tulevat yhteisöltä, ja hallituksen jäsen tarkistaa jokaisen ennen julkaisua. Termin tekijät näkyvät termin sivulla.`,
       dl_desc: { "dictionary.csv": "taulukkolaskentaan", "dictionary.json": "ohjelmille, kaikki kentät", "dictionary.yaml": "sama kuin JSON", "bulk-template.csv": "pohja monen termin ehdotukseen" },
       coverage: (n, m) => `Sanakirjassa on ${n} termiä, joista ${m} odottaa vielä suomennosta; määritelmät ovat suomeksi. Se kattaa lähinnä klassista bioinformatiikkaa: uudemmat alat, kuten genomieditointi ja kliininen genomiikka, ovat vielä vajaasti katettuja. Ehdotukset tarkistaa hallituksen jäsen ennen julkaisua.`,
       elsewhere: "Ei löydy? Kokeile myös:", attrib: (title, who, lic) => `Lähde: ${title}, ${who}, ${lic}.`, no_exact: q => `Sanakirjassa ei ole termiä ”${q}”, mutta hakusana esiintyy näissä:`,
@@ -123,7 +123,7 @@
       ],
       privacy_contact: "Contact for privacy matters:",
       hero_title: "Finnish translations of bioinformatics terms", improve: "Improve this entry", who_title: "Who runs this?",
-      who_text: (who, url) => `The dictionary is run by ${who} (${url}). The original content comes from the dictionary the society maintained earlier; new suggestions and corrections come from the community, and a board member reviews each one before it is published. Contributors are listed on each term page.`,
+      who_text: who => `The dictionary is run by ${who}. The original content comes from the dictionary the society maintained earlier; new suggestions and corrections come from the community, and a board member reviews each one before it is published. Contributors are listed on each term page.`,
       dl_desc: { "dictionary.csv": "for spreadsheets", "dictionary.json": "for programs, all fields", "dictionary.yaml": "same as JSON", "bulk-template.csv": "template for suggesting many terms" },
       coverage: (n, m) => `The dictionary has ${n} terms, ${m} of which still wait for a Finnish translation; definitions are in Finnish. It covers mostly classical bioinformatics: newer fields such as genome editing and clinical genomics are still thinly covered. A board member reviews each suggestion before it is published.`,
       elsewhere: "Not found? Also try:", attrib: (title, who, lic) => `Source: ${title}, ${who}, ${lic}.`, no_exact: q => `There is no entry “${q}”, but the word appears in these:`,
@@ -278,8 +278,6 @@
     bulk: () => issueUrl("5-bulk.yml"),
   };
   const NEWTAB = (plain = false) => `<span class="visually-hidden"> (${esc(t(plain ? "new_tab_plain" : "new_tab"))})</span>`;
-  // "https://bioinf.fi/" -> "bioinf.fi" for display (the link itself keeps the full address).
-  const shortUrl = u => String(u).replace(/^https?:\/\//, "").replace(/\/+$/, "");
   const glyph = g => `<span aria-hidden="true">${g}</span>`;
   // `suffix` is hidden text that makes repeated links unique ("… for linkage"); it stays inside the link's name, so the visible text is part of it.
   const link = (href, label, cls = "button", suffix = "") => href
@@ -749,7 +747,7 @@
       <p>${esc(t("no_github_text"))} <a href="https://github.com/signup" target="_blank" rel="noopener">github.com/signup</a>.
         <br>${DATA.config.contact_email
           ? `${esc(t("contact_text"))} <a href="mailto:${esc(DATA.config.contact_email)}">${esc(DATA.config.contact_email)}</a>`
-          : `${esc(t("contact_society"))} <a href="${esc(DATA.config.maintainer_url)}" target="_blank" rel="noopener">${esc(shortUrl(DATA.config.maintainer_url))}</a>`}</p>
+          : `${esc(t("contact_society"))} <a href="${esc(DATA.config.maintainer_url)}" target="_blank" rel="noopener">${esc(DATA.config.maintainer[lang])}</a>`}</p>
       <h2>${esc(t("bulk_title"))}</h2><p>${esc(t("bulk_text"))}</p>
       <p class="actions"><a class="button secondary" href="downloads/dictionary.csv" download>dictionary.csv</a>
         <a class="button secondary" href="downloads/bulk-template.csv" download>bulk-template.csv</a></p>`;
@@ -763,7 +761,7 @@
     main.innerHTML = `<h1>${esc(t(titleKey))}</h1>
       ${t(bodyKey).map(([h, body]) => `<h2>${esc(h)}</h2><p>${esc(body)}</p>`).join("")}
       <p>${esc(t("privacy_contact"))} ${cfg.contact_email ? `<a href="mailto:${esc(cfg.contact_email)}">${esc(cfg.contact_email)}</a>`
-        : `<a href="${esc(cfg.maintainer_url)}" target="_blank" rel="noopener">${esc(shortUrl(cfg.maintainer_url))}${NEWTAB(true)}</a>`}</p>`;
+        : `<a href="${esc(cfg.maintainer_url)}" target="_blank" rel="noopener">${esc(cfg.maintainer[lang])}${NEWTAB(true)}</a>`}</p>`;
   }
 
   function viewAbout() {
@@ -773,7 +771,7 @@
     main.innerHTML = `<h1>${esc(t("about_title"))}</h1><p>${esc(t("about_text"))}</p>
       <p>${esc(t("coverage", DATA.count, TERMS.filter(x => !x.finnish?.length).length))}</p>
       ${elsewhereHtml()}
-      <h2>${esc(t("who_title"))}</h2><p>${esc(t("who_text", cfg.maintainer[lang], shortUrl(cfg.maintainer_url))).replace(`(${esc(shortUrl(cfg.maintainer_url))})`, `(<a href="${esc(cfg.maintainer_url)}" target="_blank" rel="noopener">${esc(shortUrl(cfg.maintainer_url))}${NEWTAB(true)}</a>)`)}
+      <h2>${esc(t("who_title"))}</h2><p>${esc(t("who_text", "%%WHO%%")).replace("%%WHO%%", `<a href="${esc(cfg.maintainer_url)}" target="_blank" rel="noopener">${esc(cfg.maintainer[lang])}${NEWTAB(true)}</a>`)}
         ${cfg.contact_email ? `<a href="mailto:${esc(cfg.contact_email)}">${esc(cfg.contact_email)}</a>` : ""}</p>
       <h2>${esc(t("downloads"))}</h2><p>${esc(t("downloads_text"))}</p>
       <ul class="plain dl">${["dictionary.csv", "dictionary.json", "dictionary.yaml", "bulk-template.csv"].map(dl).join("")}</ul>

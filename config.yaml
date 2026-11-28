@@ -7,9 +7,8 @@ tagline:
   fi: Avoin, yhteisön ylläpitämä englanti–suomi-sanakirja bioinformatiikan termeille
   en: An open, community-maintained English–Finnish dictionary of bioinformatics terms
 # Society that maintains the dictionary (shown in the footer and credits).
-# TODO: replace the Finnish value with the society's official Finnish name.
 maintainer:
-  fi: Finnish Society for Bioinformatics
+  fi: "Bioinformatiikan seura"
   en: Finnish Society for Bioinformatics
 maintainer_url: https://bioinf.fi/
 # Optional: an address for people who cannot or do not want to use GitHub; the board then enters
