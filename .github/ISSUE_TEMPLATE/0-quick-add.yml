@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Ei tarvitse osata koodata. Täytä kolme kenttää (lähde on valinnainen) ja paina vihreää **Submit new issue** -nappia. Botti vastaa muutamassa sekunnissa.
+        Ei tarvitse osata koodata. Täytä kolme kenttää (lähde on valinnainen) ja paina vihreää **Create**-nappia. Botti vastaa muutamassa sekunnissa.
 
         **Tarkista ensin hakemalla, löytyykö termi jo:** [sanakirja](https://finnish-society-for-bioinformatics.github.io/dictionary/)
   - type: input
