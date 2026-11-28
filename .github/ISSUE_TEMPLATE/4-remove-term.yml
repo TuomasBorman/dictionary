@@ -7,7 +7,7 @@ body:
     id: term
     attributes:
       label: Poistettava termi / Term to remove
-      description: Englanninkielinen termi, tunniste tai linkki termin sivulle. / English term, identifier or link to the term page.
+      description: Englanninkielinen termi, tunniste tai linkki termin sivulle. Et muista kirjoitusasua? Hae termi sivustolta ja paina **Ehdota poistoa**, niin lomake täyttyy valmiiksi. / English term, identifier or link to the term page. Cannot remember the spelling? Find the term on the website and press **Suggest removal** and the form is filled in for you.
     validations:
       required: true
   - type: textarea

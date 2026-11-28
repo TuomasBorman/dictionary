@@ -17,7 +17,7 @@ body:
     id: term
     attributes:
       label: Muokattava termi / Term to edit
-      description: Englanninkielinen termi, tunniste tai linkki termin sivulle. / English term, identifier or link to the term page.
+      description: Englanninkielinen termi, tunniste tai linkki termin sivulle. Isot ja pienet kirjaimet eivät haittaa, ja suomenkielinen vastine tai lyhenne kelpaa myös. Et muista kirjoitusasua? Hae termi sivustolta ja paina **Korjaa**, niin lomake täyttyy valmiiksi. / English term, identifier or link to the term page. Case does not matter, and a Finnish translation or abbreviation also works. Cannot remember the spelling? Find the term on the website and press **Edit** and the form is filled in for you.
       placeholder: alignment
     validations:
       required: true

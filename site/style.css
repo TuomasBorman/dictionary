@@ -275,3 +275,9 @@ ul.dl li { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: center
 @media (prefers-color-scheme: dark) { .hero-band { --hero-bg: #0a3f8f; border: 1px solid rgb(255 255 255 / .12); } }
 
 a.nudge, summary { min-height: 24px; display: inline-flex; align-items: center; }
+
+.picker { margin: 1.5rem 0; }
+.picker input { width: 100%; max-width: 32rem; font: inherit; padding: .6rem .75rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); color: inherit; }
+.picks { margin-top: .75rem; }
+.picks li { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .5rem 0; border-bottom: 1px solid var(--border); }
+.picks .pick-name { flex: 1 1 12rem; font-weight: 600; }

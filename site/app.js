@@ -59,6 +59,7 @@
       contribute_title: "Osallistu sanakirjan tekemiseen",
       contribute_intro: "Sanakirja on yhteisön yhteinen. Ehdotukset tehdään GitHubissa lomakkeella – koodia ei tarvitse osata. Hallitus lukee jokaisen ehdotuksen ennen julkaisua, ja nimesi lisätään tekijöihin.",
       own_words: "Kirjoita selitykset omin sanoin: älä kopioi oppikirjasta, Wikipediasta tai tekoälyltä (tekijänoikeus). Oppilaan tai opiskelijan selkokielinen selitys on tervetullut; hallituksen jäsen tarkistaa faktat.",
+      pick_title: "Löydä muokattava termi", pick_hint: "Et muista täsmällistä kirjoitusasua? Hae termi: lomake aukeaa valmiiksi täytettynä.", pick_label: "Hae termiä englanniksi tai suomeksi", pick_none: "Ei osumia. Voit ehdottaa uutta termiä.", pick_edit: "Korjaa", pick_add: "Lisää tietoa", pick_remove: "Poista",
       c_new: "Uusi termi", c_new_d: "Ehdota termiä, joka puuttuu sanakirjasta. Suomennosta ei tarvitse tietää.",
       c_add: "Lisää termiin tietoa", c_add_d: "Lisää vastine, synonyymi, lähde tai linkki toiseen termiin. Mitään ei korvata.",
       c_edit: "Korjaa termiä", c_edit_d: "Korjaa käännös tai määritelmä. Helpointa: hae termi ja paina ”Korjaa”, jolloin lomake on valmiiksi täytetty.",
@@ -143,6 +144,7 @@
       contribute_title: "Contribute to the dictionary",
       contribute_intro: "The dictionary belongs to the community. Suggestions are made with a form on GitHub – no coding needed. The board reviews every suggestion; once approved it is published automatically and you are credited as a contributor.",
       own_words: "Write explanations in your own words: do not copy from textbooks, Wikipedia or AI (copyright). Plain-language explanations by students are welcome; a board member checks the facts.",
+      pick_title: "Find the term to change", pick_hint: "Cannot remember the exact spelling? Search for the term: the form opens prefilled.", pick_label: "Search a term in English or Finnish", pick_none: "No matches. You can suggest a new term.", pick_edit: "Edit", pick_add: "Add information", pick_remove: "Remove",
       c_new: "New term", c_new_d: "Suggest a term that is missing from the dictionary. You do not need to know the Finnish translation.",
       c_add: "Add to a term", c_add_d: "Add a translation, synonym, reference or link to a related term. Nothing is replaced.",
       c_edit: "Correct a term", c_edit_d: "Fix a translation or definition. Easiest: find the term and press “Edit”, which opens a prefilled form.",
@@ -699,6 +701,23 @@
       </ul>`;
   }
 
+  function wirePicker() {
+    const input = $("#pick"), out = $("#pick-results");
+    if (!input || !out) return;
+    input.addEventListener("input", () => {
+      const q = input.value.trim();
+      if (!q) { out.innerHTML = ""; return; }
+      const hits = search(q).sort((a, b) => b.score - a.score).slice(0, 6);
+      out.innerHTML = hits.length ? hits.map(({ term }) => {
+        const fi = (term.finnish || []).join(", ");
+        const name = esc(term.english[0]) + (fi ? ` <span class="hint-empty">· ${esc(fi)}</span>` : "");
+        const sfx = `${t("for_term")} ${term.english[0]}`;
+        return `<li><span class="pick-name">${name}</span> ${link(forms.edit(term), esc(t("pick_edit")), "button secondary", sfx)}
+          ${link(forms.add(term), esc(t("pick_add")), "button secondary", sfx)} ${link(forms.remove(term), esc(t("pick_remove")), "button secondary", sfx)}</li>`;
+      }).join("") : `<li class="hint-empty">${esc(t("pick_none"))}</li>`;
+    });
+  }
+
   function viewContribute() {
     const repo = DATA.config.repository;
     const card = (href, title, desc, primary = false) => href
@@ -714,6 +733,13 @@
         ${card(form("4-remove-term.yml"), "🗑️ " + t("c_remove"), t("c_remove_d"))}
         ${card(forms.bulk(), "📦 " + t("c_bulk"), t("c_bulk_d"))}
       </div>
+      <section class="picker" aria-labelledby="pick-h">
+        <h2 id="pick-h">${esc(t("pick_title"))}</h2>
+        <p class="hint-empty">${esc(t("pick_hint"))}</p>
+        <label for="pick" class="visually-hidden">${esc(t("pick_label"))}</label>
+        <input id="pick" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(t("pick_label"))}…" maxlength="200">
+        <ul id="pick-results" class="plain picks" aria-live="polite"></ul>
+      </section>
       <p class="note" role="note">${esc(t("privacy"))}</p>
       <p class="note" role="note">${esc(t("own_words"))}</p>
       <h2>${esc(t("how_title"))}</h2>
@@ -787,7 +813,7 @@
     else if (route === "browse") viewBrowse(arg, params.get("by"));
     else if (route === "missing") viewMissing();
     else if (route === "contributors") viewContributors();
-    else if (route === "contribute") viewContribute();
+    else if (route === "contribute") { viewContribute(); wirePicker(); }
     else if (route === "about") viewAbout();
     else if (route === "privacy") viewPrivacy();
     else if (route === "accessibility") viewInfoPage("a11y_title", "a11y_page");
