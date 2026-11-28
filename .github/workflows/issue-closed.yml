@@ -1,0 +1,27 @@
+# When a submission issue is closed (by the submitter, a board member or the stale sweeper) its still-open pull
+# request is withdrawn, so that a withdrawn suggestion can no longer be merged by accident.
+name: Withdraw pull request of a closed submission
+
+on:
+  issues:
+    types: [closed]
+
+permissions:
+  contents: write          # deleting the bot's branch needs it
+  pull-requests: write
+  issues: read
+
+jobs:
+  withdraw:
+    timeout-minutes: 5
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          # a merged pull request closes its issue too; then no open PR exists and nothing happens
+          pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "submission/issue-$ISSUE" --state open --json number,isCrossRepository --jq '[.[] | select(.isCrossRepository == false)] | .[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr close "$pr" --repo "$GITHUB_REPOSITORY" --delete-branch --comment "Ehdotus (issue #$ISSUE) suljettiin, joten tämäkin muutosehdotus suljettiin. / The submission (issue #$ISSUE) was closed, so this pull request was closed too."
+          fi

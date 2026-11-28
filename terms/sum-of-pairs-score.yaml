@@ -1,0 +1,5 @@
+english:
+  - sum of pairs score
+finnish:
+  - parisummapisteytys
+definition: Monen sekvenssin rinnastuksessa käytettävä pisteytysmenetelmä, jossa sarakkeen pistemäärä lasketaan kaikkien sarakkeessa olevien emäs/aminohappoparien parittaisten vertailujen pisteytysten summana. Esim. kolmen sekvenssin, A B C, tapauksessa parisummapisteytys on (A+B)+(A+C)+(C+B).

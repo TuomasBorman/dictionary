@@ -1,0 +1,3 @@
+action,id,english,finnish,abbrev,definition,definition_en,note,see_also,sources
+add,,my new term; a synonym,suomennos; toinen suomennos,MNT,Lyhyt määritelmä suomeksi.,Short definition in English.,Ensimmäinen vastine on suositeltava.,alignment,10.1093/nar/gkab1112
+update,alignment,,+ lisättävä suomennos,,,,,,

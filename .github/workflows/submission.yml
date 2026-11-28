@@ -1,0 +1,175 @@
+# Turns an issue-form submission into a pull request for the board to review.
+# The issue content is untrusted: it is only read from the event JSON file by
+# the Python script and never interpolated into shell commands.
+name: Process submission
+
+on:
+  issues:
+    types: [opened, edited, reopened, labeled]   # "labeled" only reacts to the label "retry"
+  workflow_dispatch:                             # also started by resync.yml after every merge
+    inputs:
+      issue:
+        description: Issue number to (re)process
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  # Label events other than "retry" do nothing, but a concurrency group is evaluated before the job's
+  # "if": give them a group of their own so that they can never cancel the run that handles "opened".
+  group: submission-${{ github.event.issue.number || inputs.issue }}-${{ (github.event.action == 'labeled' && github.event.label.name != 'retry') && github.run_id || 'main' }}
+  cancel-in-progress: true
+
+jobs:
+  process:
+    timeout-minutes: 10
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.issue.state == 'open' &&
+       !contains(github.event.issue.labels.*.name, 'rejected') &&
+       (github.event.action != 'labeled' || github.event.label.name == 'retry'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Load the issue (manual or automatic re-run)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ inputs.issue }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE" | jq '{issue: .}' > "$RUNNER_TEMP/event.json"
+          jq -e '.issue.state == "open"' "$RUNNER_TEMP/event.json" > /dev/null \
+            || { echo "Issue is not open: nothing to do"; echo '{"issue": {"state": "closed"}}' > "$RUNNER_TEMP/event.json"; }
+
+      - name: Look up the submitter (account age, open submissions)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_FILE: ${{ github.event_name == 'workflow_dispatch' && format('{0}/event.json', runner.temp) || github.event_path }}
+        run: |
+          set -e   # fail closed: if GitHub's API does not answer, the run goes red instead of skipping the checks
+          retry() { for i in 1 2 3; do "$@" && return 0; sleep 20; done; return 1; }   # rate limits after a burst of runs
+          author=$(jq -r '.issue.user.login // empty' "$EVENT_FILE")
+          number=$(jq -r '.issue.number // empty' "$EVENT_FILE")
+          case "$author" in ''|*[!A-Za-z0-9_-]*) author_ok=no ;; *) author_ok=yes ;; esac
+          case "$number" in ''|*[!0-9]*) exit 0 ;; esac
+          if [ "$author_ok" = yes ]; then
+            created=$(retry gh api "users/$author" --jq .created_at)
+            echo "AUTHOR_CREATED=$created" >> "$GITHUB_ENV"
+          fi
+          # A submission that already has a pull request is never refused because of the caps (edits, re-runs).
+          # only pull requests from THIS repository count (a stranger's fork PR on a branch with that name must not matter)
+          has_pr=$(retry gh pr list --repo "$GITHUB_REPOSITORY" --head "submission/issue-$number" --state open --json number,isCrossRepository --jq '[.[] | select(.isCrossRepository == false)] | length')
+          if [ "$has_pr" = "0" ]; then
+            # all open issues by this person (labels cannot be trusted: outsiders cannot set them via the API),
+            # counting only OLDER ones, so that a newer issue never blocks an older one
+            issue_created=$(jq -r '.issue.created_at // empty' "$EVENT_FILE")
+            # the REST list has no 1000-item search window: count ALL older open issues by this person (pull requests excluded)
+            if [ "$author_ok" = yes ]; then
+              older=$(retry gh api --paginate "repos/$GITHUB_REPOSITORY/issues?creator=$author&state=open&per_page=100" \
+                      --jq "[.[] | select(.pull_request == null and .created_at < \"$issue_created\")] | length" | awk '{s+=$1} END {print s+0}')
+              echo "OPEN_SUBMISSIONS=$((older + 1))" >> "$GITHUB_ENV"
+            fi
+            total=$(retry gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 200 --json headRefName,isCrossRepository --jq '[.[] | select(.isCrossRepository == false and (.headRefName | startswith("submission/issue-")))] | length')
+            echo "OPEN_BOT_PRS=$total" >> "$GITHUB_ENV"
+          fi
+
+      - name: Parse and apply submission
+        id: proc
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          # Raise these (Settings → Secrets and variables → Actions → Variables) for a course or other big event.
+          MAX_OPEN_BOT_PRS: ${{ vars.MAX_OPEN_BOT_PRS }}
+          MAX_OPEN_SUBMISSIONS: ${{ vars.MAX_OPEN_SUBMISSIONS }}
+          EVENT_FILE: ${{ github.event_name == 'workflow_dispatch' && format('{0}/event.json', runner.temp) || github.event_path }}
+        run: python scripts/cli.py process-issue --event "$EVENT_FILE" --outdir "$RUNNER_TEMP/submission"
+
+      - name: Withdraw an outdated pull request when the edited issue has errors
+        if: steps.proc.outputs.status == 'error'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number || inputs.issue }}
+        run: |
+          pr=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "submission/issue-$ISSUE" --state open --json number,isCrossRepository --jq '[.[] | select(.isCrossRepository == false)] | .[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr close "$pr" --repo "$GITHUB_REPOSITORY" --delete-branch --comment \
+              "Ehdotuksessa on korjattavaa (ks. issue #$ISSUE), joten tämä muutosehdotus suljettiin. Se avataan uudelleen, kun ehdotus on korjattu. / The submission needs fixes (see issue #$ISSUE), so this pull request was closed. It will be reopened once the submission is fixed."
+          fi
+
+      - name: Create or update pull request
+        id: cpr
+        if: steps.proc.outputs.status == 'ok'
+        uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676  # v7
+        with:
+          # Optional: a fine-grained PAT or GitHub App token in SUBMISSION_TOKEN lets the
+          # Validate workflow run on bot PRs (PRs made with GITHUB_TOKEN do not trigger workflows).
+          token: ${{ secrets.SUBMISSION_TOKEN || github.token }}
+          branch: submission/issue-${{ github.event.issue.number || inputs.issue }}
+          delete-branch: true
+          add-paths: terms/
+          title: ${{ steps.proc.outputs.title }}
+          body-path: ${{ runner.temp }}/submission/pr_body.md
+          commit-message: ${{ steps.proc.outputs.commit_message }}
+          author: ${{ steps.proc.outputs.author }}
+          committer: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          labels: submission
+
+      - name: Comment on the issue
+        if: always() && (steps.proc.outputs.status == 'ok' || steps.proc.outputs.status == 'error' || steps.proc.outputs.status == 'crash')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number || inputs.issue }}
+          PR_URL: ${{ steps.cpr.outputs.pull-request-url }}
+          PR_OP: ${{ steps.cpr.outputs.pull-request-operation }}
+          PR_SHA: ${{ steps.cpr.outputs.pull-request-head-sha }}
+          STATUS: ${{ steps.proc.outputs.status }}
+          QUEUED: ${{ steps.proc.outputs.queued }}
+          CPR_OUTCOME: ${{ steps.cpr.outcome }}
+        run: |
+          if [ "$STATUS" = "ok" ] && { [ "$CPR_OUTCOME" != "success" ] || [ -z "$PR_URL" ]; }; then
+            gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body "⚠️ Botti ei onnistunut luomaan muutosehdotusta. Hallitus on huomannut ongelman ja käsittelee sen käsin. / The bot could not create the pull request. The board will handle it by hand."
+            echo "::error::create-pull-request failed (check Settings → Actions → Allow GitHub Actions to create pull requests)"
+            exit 1
+          fi
+          python scripts/cli.py render-comment --outdir "$RUNNER_TEMP/submission" --pr-url "$PR_URL" --output "$RUNNER_TEMP/comment.md"
+          if [ "$PR_OP" = "updated" ] && [ -n "$PR_URL" ]; then
+            gh pr comment "$PR_URL" --body "🔄 Botti päivitti tämän muutosehdotuksen (\`${PR_SHA:0:7}\`). Tarkista uusin versio ennen hyväksymistä. / The bot updated this pull request. Review the latest version before approving." || true
+          fi
+          if [ "$PR_OP" = "updated" ] && [ -n "$PR_SHA" ]; then
+            printf '\n\n🔄 Muutosehdotus päivitettiin / The pull request was updated (`%s`). Hallitus: tarkista uusin versio ennen hyväksymistä. / Board: please review the latest version before merging.\n' "${PR_SHA:0:7}" >> "$RUNNER_TEMP/comment.md"
+          fi
+          # Update the bot's own previous comment (marked) when it is the last one; otherwise write a new comment,
+          # which also sends the submitter a notification (editing a comment does not).
+          last=$(gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE/comments?per_page=100" --paginate --jq '.[-1] | select(. != null) | "\(.id)\t\(.user.login)\t\(.body | contains("<!-- finbiodic-bot -->"))"' | tail -1 || true)
+          last_id=$(printf '%s' "$last" | cut -f1); last_user=$(printf '%s' "$last" | cut -f2); last_mark=$(printf '%s' "$last" | cut -f3)
+          if [ "$last_user" = "github-actions[bot]" ] && [ "$last_mark" = "true" ] && [ "$STATUS" != "ok" ]; then
+            gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/comments/$last_id" -F body=@"$RUNNER_TEMP/comment.md" > /dev/null
+          else
+            gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"
+          fi
+          if [ "$STATUS" = "crash" ]; then
+            echo "::error::process-issue crashed; the submitter was told. Check the log of the previous step."
+            exit 1
+          fi
+          if [ "$STATUS" = "error" ] && [ "$QUEUED" = "true" ]; then
+            gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --add-label queued --remove-label needs-changes || true
+          elif [ "$STATUS" = "error" ]; then
+            gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --add-label needs-changes --remove-label queued || true
+          else
+            gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --remove-label needs-changes --remove-label queued || true
+          fi
+
+      - name: Remove the retry label so that it can be used again
+        if: always() && github.event.label.name == 'retry'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: gh issue edit "$ISSUE" --repo "$GITHUB_REPOSITORY" --remove-label retry || true

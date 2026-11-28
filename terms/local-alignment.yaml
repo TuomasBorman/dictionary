@@ -1,0 +1,5 @@
+english:
+  - local alignment
+finnish:
+  - paikallinen rinnastus
+definition: Vertailtavista sekvensseistä etsitään huomattavan samankaltaisia alueita. Tulos esitetään yleensä taulukkona, jossa sekvenssien vastinkohdat ovat samassa sarakkeessa. Vert. kokonaisrinnastus, global alignment.

@@ -1,0 +1,7 @@
+english:
+  - neural network
+  - artificial neural network
+finnish:
+  - neuroverkko
+  - hermoverkko
+definition: Algoritmi, jonka toiminta jäljittelee tietojenkäsittelyä biologisissa hermoverkoissa. Neuroverkkoalgoritmien tarkka määritelmä vaihtelee eri yhteyksissä. Yleisiä tunnusmerkkejä ovat mm. 1. Tieto syötetään neuroverkkoon oppimisprosessin avulla, 2. verkko sisältää useita toisiinsa kytkeytyneitä yksikköjä, joiden välisiin vuorovaikutussuhteisiin tieto varastoituu.

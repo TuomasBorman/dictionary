@@ -1,0 +1,5 @@
+english:
+  - sliding window
+finnish:
+  - liukuva ikkuna
+definition: 'Sekvenssianalyysissä: tarkastelualue. Sekvenssiä käydään läpi ikkunan pituisissa palasissa niin, että ensimmäinen ikkuna alkaa ensimmäisestä sekvenssikohdasta ja analyysin edetessä ikkunaa liu''utetaan kohta kerrallaan eteenpäin sekvenssissä.'

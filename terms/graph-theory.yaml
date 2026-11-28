@@ -1,0 +1,6 @@
+english:
+  - graph theory
+finnish:
+  - graafiteoria
+  - verkkoteoria
+definition: Graafiteoriaa voidaan käyttää tapauksissa, joissa tukittava ongelma voidaan esittää verkkomaisena kuvana, joka koostuu solmupisteistä eli kärjistä (vertex) sekä niitä yhdistävistä väleistä eli särmistä (edge). Bioinformatiikassa graafiteoriaa voidaan soveltaa mm. sekvensoinnissa ja proteomiikassa esiin tuleviin ongelmiin, joissa ratkaisu kootaan suuresta joukosta osaratkaisuja (esim. sekvenssi sekvenssipaloista).

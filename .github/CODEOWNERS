@@ -1,0 +1,9 @@
+# Board members must approve every change to the dictionary AND to the software that builds and publishes it.
+# Replace the placeholder with your board team: python scripts/cli.py configure --repo OWNER/NAME --board-team OWNER/TEAM
+# These rules only protect anything when the branch ruleset requires "Review from Code Owners" (docs/MAINTAINERS.md, step 8).
+*                    @Finnish-Society-for-Bioinformatics/board
+/terms/              @Finnish-Society-for-Bioinformatics/board
+/.github/            @Finnish-Society-for-Bioinformatics/board
+/scripts/            @Finnish-Society-for-Bioinformatics/board
+/site/               @Finnish-Society-for-Bioinformatics/board
+/.github/CODEOWNERS  @Finnish-Society-for-Bioinformatics/board

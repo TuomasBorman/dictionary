@@ -1,0 +1,5 @@
+english:
+  - Viterbi-algorithm
+finnish:
+  - Viterbin algoritmi
+definition: Laskee todennäköisimmän polun kätketyn Markovin mallin läpi. Viterbin algoritmia käytetään kätkettyjen Markovin mallien yhteydessä parhaimman sekvenssirinnastuksen etsintään. Algoritmi muistuttaa sekä rakenteeltaan, että käytöltään paljolti dynaamisen optimoinnin (Needlemanin ja Wunschin algoritmi) käyttöä pisteytysmatriisimenetelmien yhteydessä.

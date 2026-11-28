@@ -1,0 +1,7 @@
+english:
+  - base pair
+finnish:
+  - emäspari
+abbrev:
+  - bp
+definition: Nukleotidien emäkset, jotka kaksijuosteisessa DNA:ssa sitoutuvat toisiinsa vetysidoksilla. DNA:n neljä emästä ovat adeniini (A), guaniini (G), tymiini (T) ja sytosiini (C). Emäspareilla tarkoitetaan yleensä pareja A-T ja G-C, jotka ovat energeettisesti edullisimmat. RNA:ssa T korvautuu urasiililla (U).

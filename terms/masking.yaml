@@ -1,0 +1,6 @@
+english:
+  - masking
+finnish:
+  - peittäminen
+  - suodatus
+definition: poistaa yksinkertaiset toistot ja homopolymeeriset jaksot sekvenssistä ennen tietokantahakua tai linjausta, jotta ne eivät antaisi vääriä positiivisia tuloksia ja häiritsisi hakua. Suodatusohjelmien (esim. SEG proteiineille ja DUST nukleiinihapoille) peittämät aminohapot esitetään usein rinnastuksissa X-kirjaimina ja emäkset N-kirjaimina

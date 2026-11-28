@@ -1,0 +1,8 @@
+english:
+  - scoring matrix
+finnish:
+  - pisteytysmatriisi
+definition: Taulukko, jolla paikasta riippumattomissa sekvenssirinnastusmenetelmissä määritetään eri nukleotidi- tai aminohappoyhdistelmien vaikutus rinnastuksen laatua tai todennäköisyyttä kuvaavaan pisteytykseen.
+see_also:
+  - Point Accepted Mutation
+  - Blocks Substitution Matrix

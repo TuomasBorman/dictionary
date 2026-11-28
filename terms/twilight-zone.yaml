@@ -1,0 +1,5 @@
+english:
+  - twilight zone
+finnish:
+  - hämärän alue
+definition: Käytetään sekvenssivertailussa kuvaamaan sekvenssien samankaltaisuutta, kun niiden identtisyys on alle 25 prosenttia. Tämänasteinen samankaltaisuus voi olla sattumaa.

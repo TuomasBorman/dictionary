@@ -1,0 +1,5 @@
+english:
+  - Smith-Waterman algorithm
+finnish:
+  - Smithin ja Watermanin algoritmi
+definition: Dynaamiseen ohjelmointiin perustuva sekvenssien rinnastusmenetelmä. Algoritmi etsii kahden sekvenssin väliset parhaat mahdolliset paikalliset rinnastukset.

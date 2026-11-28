@@ -1,0 +1,8 @@
+english:
+  - Markov chain Monte Carlo method
+finnish:
+  - Markovin ketju Monte Carlo -menetelmä
+  - MCMC-menetelmä
+abbrev:
+  - MCMC method
+definition: Markovin ketjujen simulointiin perustuva Monte Carlo -menetelmä

@@ -1,0 +1,5 @@
+english:
+  - Markov chain
+finnish:
+  - Markovin ketju
+definition: Stokastinen prosessi, jossa uusi tila riippuu vain edellisestä tilasta.

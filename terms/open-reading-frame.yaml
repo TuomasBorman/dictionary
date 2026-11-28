@@ -1,0 +1,9 @@
+english:
+  - open reading frame
+finnish:
+  - avoin lukukehys
+abbrev:
+  - ORF
+definition: Mahdollisesti proteiiniksi käännettävä DNA-sekvenssi, joka alkaa aloituskodonilla ja päättyy lopetuskodoniin.
+see_also:
+  - reading frame

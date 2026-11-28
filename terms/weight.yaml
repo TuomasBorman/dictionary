@@ -1,0 +1,6 @@
+english:
+  - weight
+finnish:
+  - painotus
+  - paino
+definition: Bioinformatiikan algoritmeissä kerroin, jonka mukaan tiettyä tekijää painotetaan suhteessa muihin tekijöihin. Esimerkiksi profiilirinnastuksessa tiettyyn sekvenssikohtaan sidottu painoarvo.

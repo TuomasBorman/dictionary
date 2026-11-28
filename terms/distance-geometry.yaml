@@ -1,0 +1,5 @@
+english:
+  - distance geometry
+finnish:
+  - etäisyysgeometria
+definition: Molekyylien rakennemäärittelyssä käytettävä laskennallinen menetelmä. Menetelmässä määritetään joukko atomien välisten etäisyyksien välisiä raja-arvoja, joiden perusteella luodaan molekyylin rakennemalleja. Käytetään etenkin NMR-spektroskopian yhteydessä.

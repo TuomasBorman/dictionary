@@ -1,0 +1,5 @@
+english:
+  - byte
+finnish:
+  - tavu
+definition: Määrämittainen, yleensä kahdeksan bitin muodostama kokonaisuus. Esimerkiksi yhden kirjainmerkin esittämiseen tarvitaan yleensä yksi tavu.

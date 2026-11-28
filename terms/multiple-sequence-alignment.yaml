@@ -1,0 +1,7 @@
+english:
+  - multiple sequence alignment
+finnish:
+  - monen sekvenssin rinnastus
+abbrev:
+  - MSA
+definition: Sekvenssiaineiston esittäminen niin, että samankaltaiset kohdat on aseteltu päällekkäin.

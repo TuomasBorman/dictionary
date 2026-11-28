@@ -1,0 +1,7 @@
+english:
+  - global alignment
+finnish:
+  - kokonaisrinnastus
+definition: Sekvenssien rinnastaminen niin, että sekvenssien samankaltaisuuksia pyritään löytämään koko pituudelta.
+see_also:
+  - local alignment

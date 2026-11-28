@@ -1,0 +1,3 @@
+english:
+  - quartet-puzzling
+definition: Heuristinen menetelmä, jonka avulla suurimman uskottavuuden menetelmää voidaan soveltaa suurillekin aineistoille. Menetelmässä aineistosta määritetään suurinta uskottavuutta vastaavat puut kaikille mahdollisille neljän taksonin ryhmille, joista parhaat yhdistetään.

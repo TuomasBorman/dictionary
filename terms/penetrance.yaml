@@ -1,0 +1,6 @@
+english:
+  - penetrance
+finnish:
+  - ilmenevyys
+  - läpäisevyys
+definition: Ehdollinen todennäköisyys ilmiasulle kun genotyyppi on annettu. Esim. merkintä P(sairas | aa) = 0.8 tarkoittaa, että todennäköisyys sairastua on 80 prosenttia, jos kantaa genotyyppiä aa. Penetranssitodennäkköisyydet voivat olla erilaisia mm. iän tai sukupuolen suhteen.

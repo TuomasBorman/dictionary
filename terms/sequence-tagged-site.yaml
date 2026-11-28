@@ -1,0 +1,7 @@
+english:
+  - sequence-tagged site
+finnish:
+  - sekvenssimerkitty alue
+abbrev:
+  - STS
+definition: Muutaman sadan emäsparin pituinen DNA-sekvenssijakso, joka esiintyy genomissa vain yhdessä tunnetussa kohdassa ja on tunnistettavissa PCR-tekniikalla. Sekvenssitunnusalueita käytetään tunnistettaessa ja yhdisteltäessä eri lähteistä saatua sekvenssiaineistoa.

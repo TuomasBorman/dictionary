@@ -1,0 +1,5 @@
+english:
+  - Monte Carlo method
+finnish:
+  - Monte Carlo -menetelmä
+definition: Numeerisen mallintamisen menetelmä, jossa hyödynnetään todennäköisyyslaskentaa ja tilastotiedettä. Monte Carlo -algoritmia käytettäessa tehdään sarja satunnaisia arvauksia, joista jokainen eliminoi joukon mahdollisia ratkaisuja. Tulos on sitä tarkempi, mitä enemmän arvauksia tehdään.

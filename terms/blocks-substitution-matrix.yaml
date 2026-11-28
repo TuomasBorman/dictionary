@@ -1,0 +1,5 @@
+english:
+  - Blocks Substitution Matrix
+abbrev:
+  - BLOSUM
+definition: Pisteytysmatriisisarja, jota käytetään sekvenssianalyyseissä. Perustuu BLOCKS-tietokannan kaukaista sukua olevien sekvenssien paikallisiin rinnastuksiin.

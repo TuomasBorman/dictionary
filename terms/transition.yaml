@@ -1,0 +1,10 @@
+english:
+  - transition
+finnish:
+  - transitio
+  - siirtymä
+  - muutos
+  - virittyminen
+definition: 'DNA:n yhteydessä: mutaatio, jossa puriiniryhmän sisältävä nukleotidi korvautuu toisella puriiniryhmän sisältävällä nukleotidilla, tai vastaavasti pyrimidiiniryhmän sisältävä nukleotidi korvautuu toisella pyrimidiiniryhmän sisältävällä nukleotidilla.'
+see_also:
+  - transversion

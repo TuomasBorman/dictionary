@@ -1,0 +1,5 @@
+english:
+  - molecular mechanics
+finnish:
+  - molekyylimekaniikka
+definition: Menetelmä molekyylien rakenteen ja dynamiikan laskemiseen. Yleisnimitys laskennallisille menetelmille, joissa tutkitaan molekyylin avaruusrakenteen muutoksien vaikutusta potentiaalienergiaan. Yleisimmin käytetty molekyylimekaaninen tehtävä on voimakenttään perustuva komiulotteisen rakenteen optimointi.

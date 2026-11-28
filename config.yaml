@@ -1,0 +1,25 @@
+# Site settings. `repository` and `site_url` are filled in automatically when the
+# site is built by GitHub Actions; set them here only for local builds or a custom domain.
+title:
+  fi: Bioinformatiikan sanakirja
+  en: Finnish Bioinformatics Dictionary
+tagline:
+  fi: Avoin, yhteisön ylläpitämä englanti–suomi-sanakirja bioinformatiikan termeille
+  en: An open, community-maintained English–Finnish dictionary of bioinformatics terms
+# Society that maintains the dictionary (shown in the footer and credits).
+# TODO: replace the Finnish value with the society's official Finnish name.
+maintainer:
+  fi: Finnish Society for Bioinformatics
+  en: Finnish Society for Bioinformatics
+maintainer_url: https://bioinf.fi/
+# Optional: an address for people who cannot or do not want to use GitHub; the board then enters
+# their suggestion for them. Leave empty to hide it.
+contact_email: ""
+# Credit shown for entries that came from the original dictionary.
+legacy_credit:
+  fi: Alkuperäisen sanakirjan toimituskunta
+  en: Editors of the original dictionary
+repository: ""        # e.g. my-society/finbiodic  (auto-detected in GitHub Actions)
+site_url: ""          # e.g. https://sanakirja.example.fi/  (auto-detected in GitHub Actions)
+license: CC BY 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,5 @@
+english:
+  - annealing
+definition: '1. Molekyylibiologiassa: komplementaaristen yksinauhaisten nukleiinihappojen pariutuminen. 2. Numeriikassa: Simulated Annealing, laskennallinen menetelmä, jota käytetään mm. optimointitehtävissä.'
+see_also:
+  - hybridization

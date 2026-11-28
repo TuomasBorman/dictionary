@@ -1,0 +1,6 @@
+english:
+  - query
+finnish:
+  - hakusekvenssi
+  - kysely
+definition: Sekvenssi, jolla tietokantahaku tehdään.

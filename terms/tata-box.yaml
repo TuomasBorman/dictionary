@@ -1,0 +1,5 @@
+english:
+  - TATA-box
+finnish:
+  - TATA-sekvenssi
+definition: Useista geeneistä löytyvä transkription aloituskohdan tunnistukseen liittyvä sekvenssikohta. TATA-jakson konsensussekvenssi on 5'- TATAAAA-3' ja se sijaitsee noin 25 nukleotidia ennen transkription aloituskohtaa.

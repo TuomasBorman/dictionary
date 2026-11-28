@@ -1,0 +1,6 @@
+english:
+  - Eulerian path
+  - Eulerian cycle
+finnish:
+  - Eulerin polku
+definition: Graafiteorian mukaisessa esityksessä polku, joka kulkee graafin kaikkien särmien (edge) kautta. Mikäli polku kulkee niin että se lopuksi palaa lähtöpisteeseensä, kyseessä on Eulerin ketju.

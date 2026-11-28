@@ -1,0 +1,8 @@
+english:
+  - Hidden Markov Model
+finnish:
+  - kätketty Markovin malli
+  - piilotettu Markovin malli
+abbrev:
+  - HMM
+definition: Malli, jossa havaintoja mallitetaan piilevällä kerroksella, jolle on määritelty Markov-ominaisuus (mallin seuraava tila riippuu vain edellisestä tilasta).

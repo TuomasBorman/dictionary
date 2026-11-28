@@ -1,0 +1,101 @@
+name: "Muokkaa termiä / Edit term"
+description: Korjaa tai täydennä olemassa olevaa termiä. / Correct or improve an existing term.
+title: "[Muokkaus / Edit]: "
+labels: ["submission", "edit-term"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Jos kentät on esitäytetty** (tulit termin sivulta), ne sisältävät nykyiset arvot: muokkaa, lisää tai poista rivejä. Se mitä lähetät, korvaa nykyisen arvon.
+        **Jos kentät ovat tyhjiä**, täytä vain muutettavat. **Tyhjä kenttä = ei muutosta.** Kirjoita `-` tyhjentääksesi kentän kokonaan.
+        Haluatko vain lisätä jotain? Käytä lomaketta [Lisää termiin tietoa](../issues/new?template=2-add-to-term.yml), tai aloita jokainen rivi merkillä `+` (lisätään nykyisten perään).
+
+        **If the fields are prefilled** (you came from a term page) they contain the current values: edit, add or delete lines. What you submit replaces the current value.
+        **If the fields are empty**, fill in only what you want to change. **Empty field = no change.** Write `-` to clear a field completely.
+        Only want to add something? Use the [Add to a term](../issues/new?template=2-add-to-term.yml) form, or start every line with `+` (added after the current values).
+  - type: input
+    id: term
+    attributes:
+      label: Muokattava termi / Term to edit
+      description: Englanninkielinen termi, tunniste tai linkki termin sivulle. / English term, identifier or link to the term page.
+      placeholder: alignment
+    validations:
+      required: true
+  - type: textarea
+    id: english
+    attributes:
+      label: Englanninkielinen termi / English term
+      description: Ensimmäinen rivi on päätermi, muut synonyymejä. / The first line is the main term, others are synonyms.
+    validations:
+      required: false
+  - type: textarea
+    id: finnish
+    attributes:
+      label: Suomenkielinen vastine / Finnish translation
+    validations:
+      required: false
+  - type: input
+    id: abbrev
+    attributes:
+      label: Lyhenne / Abbreviation
+    validations:
+      required: false
+  - type: textarea
+    id: definition
+    attributes:
+      label: Määritelmä suomeksi / Definition in Finnish
+    validations:
+      required: false
+  - type: textarea
+    id: definition_en
+    attributes:
+      label: Määritelmä englanniksi (valinnainen) / Definition in English (optional)
+    validations:
+      required: false
+  - type: textarea
+    id: note
+    attributes:
+      label: Käyttöhuomautus / Usage note
+      description: Esim. mikä vastine on suositeltava, vältettävä tai puhekielinen, tai missä yhteydessä sitä käytetään. Mainitse lähde. / E.g. which translation is preferred, discouraged or colloquial, or in which context it is used. Mention your source.
+    validations:
+      required: false
+  - type: textarea
+    id: see_also
+    attributes:
+      label: Katso myös / See also
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: Lähteet / Sources
+    validations:
+      required: false
+  - type: textarea
+    id: reason
+    attributes:
+      label: Perustelu / Reason
+      description: Miksi muutos on tarpeen ja mistä tiedät? Lähde tai perustelu auttaa hallitusta hyväksymään muutoksen nopeammin. / Why is the change needed, and how do you know? A source or reason helps the board approve faster.
+    validations:
+      required: false
+  - type: input
+    id: credit_name
+    attributes:
+      label: Nimi kiitoksissa (valinnainen) / Name for credits (optional)
+    validations:
+      required: false
+  - type: checkboxes
+    id: credit_options
+    attributes:
+      label: Kiitokset / Credit
+      description: |
+        GitHub-käyttäjätunnuksesi ja nimesi julkaistaan pysyvästi sivustolla, lataustiedostoissa ja muutoshistoriassa. Jos et halua näkyä tekijänä, valitse alla oleva. Tunnus näkyy silti ehdotuksessa (issue) ja muutosehdotuksessa (pull request) GitHubissa. / Your GitHub username and name are published permanently on the site, in downloads and in the change history. If you prefer not to be listed as a contributor, tick the box below. The username still appears in the submission (issue) and the pull request on GitHub.
+      options:
+        - label: Älä lisää nimeäni tekijöihin / Do not credit me
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Lisenssi / License
+      options:
+        - label: Hyväksyn, että ehdotukseni julkaistaan CC BY 4.0 -lisenssillä. / I agree that my contribution is published under the CC BY 4.0 license.
+          required: true

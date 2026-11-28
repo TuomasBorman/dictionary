@@ -1,0 +1,7 @@
+english:
+  - target
+finnish:
+  - kohde
+definition: Etsinnän kohteena oleva tuntematon sekvenssi tai molekyyli.
+see_also:
+  - probe

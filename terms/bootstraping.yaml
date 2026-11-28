@@ -1,0 +1,5 @@
+english:
+  - bootstrapping
+finnish:
+  - itselataava
+definition: Menetelmä, jossa algoritmin antamaa tulosta testataan toistamalla algoritmia sekoitetuilla aloitusarvoilla tai syöttötiedoilla. Sekoitus tehdään satunnaisesti, mutta kuitenkin tavalla, jonka ei pitäisi vaikuttaa käytetyn menetelmän antamaan tulokseen.

@@ -1,0 +1,10 @@
+english:
+  - kilobase
+finnish:
+  - kiloemäs
+  - kiloemäspari
+abbrev:
+  - kb
+definition: Tuhannen nukleotidin pituinen DNA- tai RNA-jakso.
+see_also:
+  - kilobasepair

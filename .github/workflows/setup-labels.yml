@@ -1,0 +1,32 @@
+# Run once after creating the repository (Actions → Setup labels → Run workflow).
+name: Setup labels
+
+on:
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  labels:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          create() { gh label create "$1" --repo "$GITHUB_REPOSITORY" --color "$2" --description "$3" --force; }
+          create submission    0E8A16 "Sanakirjaehdotus / Dictionary submission"
+          create new-term      1D76DB "Uusi termi / New term"
+          create add-info      0E8A16 "Lisäys termiin / Add to term"
+          create edit-term     FBCA04 "Termin muokkaus / Edit term"
+          create remove-term   B60205 "Termin poisto / Remove term"
+          create bulk          5319E7 "Joukkoehdotus / Bulk submission"
+          create needs-changes D93F0B "Ehdotuksessa korjattavaa / Submission needs fixes"
+          create spam          B60205 "Roskaviesti: hylkää ilman kiitosviestiä / Spam: reject without a thank-you message"
+          create rejected      6A737D "Hylätty / Not published"
+          create retry         C5DEF5 "Aja botti uudelleen / Re-run the bot on this issue"
+          create maintenance   002F6C "Ylläpito / Maintenance"
+          create queued        FBCA04 "Jonossa: hallituksella paljon ehdotuksia / Queued: many open submissions"
+          create stale         EEEEEE "Odottaa korjauksia / Waiting for fixes"

@@ -1,0 +1,7 @@
+english:
+  - loss of heterozygosity
+finnish:
+  - alleelinen epätasapaino
+abbrev:
+  - LOH
+definition: Näytteiden välinen ero heterotsygoottien määrässä. Jos toinen näyte on selvästi homotsygoottisempi, kutsutaan ilmiötä LOH:ksi.

@@ -1,0 +1,2 @@
+Source Sans 3 (c) Adobe, licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+Self-hosted so that visiting the dictionary does not send visitors' IP addresses to a third party.

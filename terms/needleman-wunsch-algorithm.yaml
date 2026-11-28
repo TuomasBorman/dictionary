@@ -1,0 +1,5 @@
+english:
+  - Needleman-Wunsch algorithm
+finnish:
+  - Needlemanin ja Wunschin algoritmi
+definition: Dynaamiseen ohjelmointiin perustuva sekvenssivertailualgoritmi kahden sekvenssin rinnastukseen. Algoritmi etsii kahden sekvenssin välisen parhaan mahdollisen kokonaisrinnastuksen.

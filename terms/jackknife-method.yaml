@@ -1,0 +1,5 @@
+english:
+  - jackknife method
+finnish:
+  - jackknife-menetelmä
+definition: Havaitusta muodostetaan uusia otoksia jättämällä vuoron perään i:nes havainto pois alkuperäisestä otoksesta. Menetelmän avulla voidaan estimoida jonkin tuntemattoman parametrin hajontaa.

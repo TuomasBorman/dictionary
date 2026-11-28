@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bioinformatiikan sanakirja – Finnish Bioinformatics Dictionary</title>
+<meta name="description" content="Avoin englanti–suomi-sanakirja bioinformatiikan termeille. An open English–Finnish dictionary of bioinformatics terms.">
+<link rel="icon" href="favicon.png" type="image/png">
+<meta name="theme-color" content="#002f6c">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https://github.com https://avatars.githubusercontent.com data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<link rel="preload" href="downloads/dictionary.json" as="fetch" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Siirry sisältöön</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#/">
+      <img class="logo" src="logo.png" alt="" width="36" height="36" decoding="async">
+      <span id="site-title">Bioinformatiikan sanakirja</span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#/browse" data-i18n="nav_browse">Selaa</a>
+      <a href="#/contribute" data-i18n="nav_contribute">Osallistu</a>
+      <a href="#/about" data-i18n="nav_about">Tietoja</a>
+      <div class="lang" role="group" aria-label="Language / Kieli">
+        <button type="button" data-lang="fi" lang="fi">FI</button>
+        <button type="button" data-lang="en" lang="en">EN</button>
+      </div>
+    </nav>
+  </div>
+  <div class="wrap search-row">
+    <form class="search" role="search">
+      <label for="q" class="visually-hidden" data-i18n="search_label">Hae termiä</label>
+      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Hae englanniksi tai suomeksi…" data-i18n-placeholder="search_placeholder">
+      <kbd class="hint" aria-hidden="true">/</kbd>
+    </form>
+  </div>
+</header>
+<main id="main" class="wrap" tabindex="-1">
+  <p class="loading" data-i18n="loading">Ladataan… · Loading…</p>
+  <noscript><style>.loading{display:none}</style><p>Tämä sivu tarvitsee JavaScriptin. Termit löytyvät myös <a href="t/">selattavana luettelona</a> ja <a href="downloads/dictionary.csv">CSV-tiedostona</a>. / This page needs JavaScript. The terms are also available <a href="t/">as a browsable list</a> and <a href="downloads/dictionary.csv">as CSV</a>.</p></noscript>
+</main>
+<footer class="site-footer">
+  <div class="wrap" id="footer"></div>
+</footer>
+<div id="live" class="visually-hidden" aria-live="polite"></div>
+<script defer src="app.js"></script>
+</body>
+</html>

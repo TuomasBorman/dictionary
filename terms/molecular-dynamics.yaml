@@ -1,0 +1,5 @@
+english:
+  - molecular dynamics
+finnish:
+  - molekyylidynamiikka
+definition: Simulointimenetelmä, jossa molekyylien liikettä seurataan ajan funktiona. Yleensä laskennassa käytetään klassisen mekaniikan liikeyhtälöitä.

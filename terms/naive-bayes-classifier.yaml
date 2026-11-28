@@ -1,0 +1,5 @@
+english:
+  - naive Bayes classifier
+finnish:
+  - naiivi Bayes-luokittelija
+definition: Päätemuuttujaan vaikuttavat tekijät esitetään itsenäisinä, toisistaan riippumattomina

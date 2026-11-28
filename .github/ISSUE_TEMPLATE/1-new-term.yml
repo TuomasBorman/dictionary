@@ -1,0 +1,101 @@
+name: "Uusi termi / New term"
+description: Ehdota uutta termiä sanakirjaan. / Suggest a new term for the dictionary.
+title: "[Uusi termi / New term]: "
+labels: ["submission", "new-term"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Kiitos ehdotuksestasi! Kun lähetät lomakkeen, botti tarkistaa sen ja avaa automaattisesti muutosehdotuksen (pull request). Hallituksen jäsen tarkistaa ja hyväksyy sen, minkä jälkeen termi ilmestyy verkkosivulle. Nimesi lisätään termin tekijätietoihin.
+
+        Thank you! When you submit this form, a bot checks it and opens a pull request automatically. A board member reviews and approves it, after which the term appears on the website. You will be credited as a contributor.
+
+        **Useampi arvo:** kirjoita yksi arvo per rivi. / **Several values:** one value per line.
+
+        **Etkö tiedä suomennosta?** Jätä suomenkielinen vastine tyhjäksi: termi tulee listalle "Odottaa käännöstä", ja joku muu voi ehdottaa vastineen. / **Do not know the Finnish term?** Leave the Finnish field empty: the term is listed under "Needs a translation" and someone else can suggest it.
+
+        **Tarkista ensin**, onko termi jo [sanakirjassa](https://finnish-society-for-bioinformatics.github.io/dictionary/). Jos on, käytä lomaketta "Lisää termiin tietoa". / **Check first** whether the term is already in the [dictionary](https://finnish-society-for-bioinformatics.github.io/dictionary/). If it is, use the "Add to a term" form.
+  - type: textarea
+    id: english
+    attributes:
+      label: Englanninkielinen termi / English term
+      description: Ensimmäinen rivi on päätermi, muut rivit synonyymejä (sama asia eri nimellä). / The first line is the main term, other lines are synonyms (the same thing under another name).
+      placeholder: next-generation sequencing
+    validations:
+      required: true
+  - type: textarea
+    id: finnish
+    attributes:
+      label: Suomenkielinen vastine / Finnish translation
+      description: Yksi tai useampi vastine, yksi per rivi. / One or more translations, one per line.
+      placeholder: uuden sukupolven sekvensointi
+    validations:
+      required: false
+  - type: input
+    id: abbrev
+    attributes:
+      label: Lyhenne / Abbreviation
+      description: Useampi lyhenne puolipisteellä erotettuna. / Separate several abbreviations with semicolons.
+      placeholder: NGS
+    validations:
+      required: false
+  - type: textarea
+    id: definition
+    attributes:
+      label: Määritelmä suomeksi / Definition in Finnish
+      description: 1–2 selkeää virkettä **omin sanoin**. Älä kopioi oppikirjasta, Wikipediasta tai tekoälyltä (tekijänoikeus). / 1–2 clear sentences **in your own words**. Do not copy from textbooks, Wikipedia or AI (copyright).
+      placeholder: Menetelmät, joilla voidaan sekvensoida suuria määriä DNA:ta rinnakkain.
+    validations:
+      required: false
+  - type: textarea
+    id: definition_en
+    attributes:
+      label: Määritelmä englanniksi (valinnainen) / Definition in English (optional)
+    validations:
+      required: false
+  - type: textarea
+    id: note
+    attributes:
+      label: Käyttöhuomautus / Usage note
+      description: Esim. mikä vastine on suositeltava, vältettävä tai puhekielinen, tai missä yhteydessä sitä käytetään. Mainitse lähde. / E.g. which translation is preferred, discouraged or colloquial, or in which context it is used. Mention your source.
+    validations:
+      required: false
+  - type: textarea
+    id: see_also
+    attributes:
+      label: Katso myös / See also
+      description: Liittyviä termejä (ei synonyymejä), jotka ovat jo sanakirjassa. Yksi per rivi; englanti, suomi tai lyhenne kelpaa. Linkki näkyy molempiin suuntiin. Jos jotain ei löydy, linkki jätetään pois ja botti kertoo siitä. / Related terms (not synonyms) that are already in the dictionary. One per line; English, Finnish or abbreviation all work. The link shows in both directions. If one is not found, the link is left out and the bot tells you.
+      placeholder: DNA sequencing
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: Lähteet / Sources
+      description: |
+        Yksi lähde per rivi: linkki, DOI (esim. 10.1093/nar/gkab1112), PMID (esim. PMID: 2231712), kirja tai artikkeli. Kerro mistä vastine on peräisin tai missä sitä käytetään. / One reference per line: a link, DOI (e.g. 10.1093/nar/gkab1112), PMID (e.g. PMID: 2231712), a book or article. Say where the translation comes from or where it is used.
+    validations:
+      required: false
+  - type: input
+    id: credit_name
+    attributes:
+      label: Nimi kiitoksissa (valinnainen) / Name for credits (optional)
+      description: GitHub-käyttäjätunnuksesi mainitaan automaattisesti. Voit lisätä myös oikean nimesi. / Your GitHub username is credited automatically. You can also add your real name.
+      placeholder: Etunimi Sukunimi
+    validations:
+      required: false
+  - type: checkboxes
+    id: credit_options
+    attributes:
+      label: Kiitokset / Credit
+      description: |
+        GitHub-käyttäjätunnuksesi ja nimesi julkaistaan pysyvästi sivustolla, lataustiedostoissa ja muutoshistoriassa. Jos et halua näkyä tekijänä, valitse alla oleva. Tunnus näkyy silti ehdotuksessa (issue) ja muutosehdotuksessa (pull request) GitHubissa. / Your GitHub username and name are published permanently on the site, in downloads and in the change history. If you prefer not to be listed as a contributor, tick the box below. The username still appears in the submission (issue) and the pull request on GitHub.
+      options:
+        - label: Älä lisää nimeäni tekijöihin / Do not credit me
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Lisenssi / License
+      options:
+        - label: Hyväksyn, että ehdotukseni julkaistaan CC BY 4.0 -lisenssillä. / I agree that my contribution is published under the CC BY 4.0 license.
+          required: true

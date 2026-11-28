@@ -1,0 +1,5 @@
+english:
+  - probe
+finnish:
+  - koetin
+definition: 'Molekyylibiologiassa: kemiallisesti leimattu molekyyli, esim. DNA- tai RNA-jakso, jota käytetään hybridisaatiossa tietyn sekvenssin etsimiseen. Bioinformatiikassa: sekvenssi, jolla tietokantahaku tehdään. Koettoimella viitataan yleebsä tunnettuun sekvenssiin tai molekyyliin, jolla haku tehdään. Vrt. kohde (target)'

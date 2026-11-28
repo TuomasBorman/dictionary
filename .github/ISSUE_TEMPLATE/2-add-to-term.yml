@@ -1,0 +1,102 @@
+name: "Lisää termiin tietoa / Add to a term"
+description: Lisää vastine, synonyymi, lähde tai linkki toiseen termiin. Mitään ei korvata. / Add a translation, synonym, reference or link to a related term. Nothing is replaced.
+title: "[Lisäys termiin / Add to term]: "
+labels: ["submission", "add-info"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tällä lomakkeella **lisätään** tietoa olemassa olevaan termiin. Nykyiset tiedot säilyvät. Täytä vain se, minkä haluat lisätä; muut kentät voi jättää tyhjiksi. Yksi arvo per rivi.
+
+        Use this form to **add** information to an existing term. Current values are kept. Fill in only what you want to add and leave the rest empty. One value per line.
+
+        Tarvitsetko korjata tai poistaa jotain? Käytä [muokkauslomaketta](../issues/new?template=3-edit-term.yml). / Need to correct or remove something? Use the edit form.
+  - type: input
+    id: term
+    attributes:
+      label: Termi, johon lisäät / Term to add to
+      description: Englanninkielinen termi, suomenkielinen vastine, tunniste tai linkki termin sivulle. / English term, Finnish translation, identifier or link to the term page.
+      placeholder: alignment
+    validations:
+      required: true
+  - type: textarea
+    id: finnish
+    attributes:
+      label: Uusia suomenkielisiä vastineita / New Finnish translations
+      description: Lisätään nykyisten vastineiden perään. / Added after the existing translations.
+    validations:
+      required: false
+  - type: textarea
+    id: english
+    attributes:
+      label: Uusia englanninkielisiä synonyymejä / New English synonyms
+      description: Sama asia toisella nimellä. / The same thing under another name.
+    validations:
+      required: false
+  - type: input
+    id: abbrev
+    attributes:
+      label: Uusi lyhenne / New abbreviation
+      description: Useampi puolipisteellä erotettuna. / Separate several with semicolons.
+    validations:
+      required: false
+  - type: textarea
+    id: see_also
+    attributes:
+      label: Linkki toisiin termeihin (katso myös) / Links to related terms (see also)
+      description: |
+        Sanakirjassa jo olevia termejä, yksi per rivi. Englanti, suomi tai lyhenne kelpaa. Linkki näkyy molempiin suuntiin. Jos termiä ei vielä ole, linkki jätetään pois ja botti kertoo siitä; ehdota termi silloin ensin uutena. / Terms that are already in the dictionary, one per line. English, Finnish or abbreviation all work. The link shows in both directions. If a term is not in the dictionary yet, the link is left out and the bot tells you; suggest that term as a new term first.
+      placeholder: multiple sequence alignment
+    validations:
+      required: false
+  - type: textarea
+    id: sources
+    attributes:
+      label: Lähteet / References
+      description: |
+        Yksi lähde per rivi (tai puolipisteellä erotettuna): linkki, DOI (esim. 10.1093/nar/gkab1112), PMID (esim. PMID: 2231712), kirja, suositus (Käypä hoito, ACMG) tai artikkeli. / One reference per line (or separated by semicolons): a link, DOI (e.g. 10.1093/nar/gkab1112), PMID (e.g. PMID: 2231712), a book or article.
+      placeholder: "Käypä hoito -suositus 2020; Altschul ym. 1990, J Mol Biol 215:403. doi:10.1016/S0022-2836(05)80360-2"
+    validations:
+      required: false
+  - type: textarea
+    id: definition
+    attributes:
+      label: Määritelmä suomeksi, jos puuttuu / Definition in Finnish, if missing
+      description: Käytetään vain jos termillä ei vielä ole määritelmää. Muuten käytä muokkauslomaketta. / Only used if the term has no definition yet. Otherwise use the edit form.
+    validations:
+      required: false
+  - type: textarea
+    id: definition_en
+    attributes:
+      label: Määritelmä englanniksi, jos puuttuu / Definition in English, if missing
+    validations:
+      required: false
+  - type: textarea
+    id: note
+    attributes:
+      label: Käyttöhuomautus / Usage note
+      description: Esim. mikä vastine on suositeltava, vältettävä tai puhekielinen, tai missä yhteydessä sitä käytetään. Mainitse lähde. / E.g. which translation is preferred, discouraged or colloquial, or in which context it is used. Mention your source.
+    validations:
+      required: false
+  - type: input
+    id: credit_name
+    attributes:
+      label: Nimi kiitoksissa (valinnainen) / Name for credits (optional)
+      description: GitHub-käyttäjätunnuksesi mainitaan automaattisesti. / Your GitHub username is credited automatically.
+    validations:
+      required: false
+  - type: checkboxes
+    id: credit_options
+    attributes:
+      label: Kiitokset / Credit
+      description: |
+        GitHub-käyttäjätunnuksesi ja nimesi julkaistaan pysyvästi sivustolla, lataustiedostoissa ja muutoshistoriassa. Jos et halua näkyä tekijänä, valitse alla oleva. Tunnus näkyy silti ehdotuksessa (issue) ja muutosehdotuksessa (pull request) GitHubissa. / Your GitHub username and name are published permanently on the site, in downloads and in the change history. If you prefer not to be listed as a contributor, tick the box below. The username still appears in the submission (issue) and the pull request on GitHub.
+      options:
+        - label: Älä lisää nimeäni tekijöihin / Do not credit me
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Lisenssi / License
+      options:
+        - label: Hyväksyn, että ehdotukseni julkaistaan CC BY 4.0 -lisenssillä. / I agree that my contribution is published under the CC BY 4.0 license.
+          required: true

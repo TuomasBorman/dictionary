@@ -1,0 +1,5 @@
+english:
+  - hydropathy plot
+finnish:
+  - proteiinin hydropaattisuuden ennuste
+definition: Kuvaaja, jossa on esitetty proteiinisekvenssin vesipakoisuus tai vesihakuisuus sekvenssin funktiona. Yleensä arvo lasketaan käyttämällä tietyn mittaista tarkastelualuetta ja (painotettua) keskiarvoa, jolloin myös sekvenssissä tutkittavan aminohapon ympärillä olevat kohdat tulevat huomioiduiksi.

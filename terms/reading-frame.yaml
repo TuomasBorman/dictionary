@@ -1,0 +1,5 @@
+english:
+  - reading frame
+finnish:
+  - lukukehys
+definition: Kodonien rajakohtien ja lukusuunnan määrittely DNA-sekvenssissä. Koska DNA-sekvenssi voidaan jakaa kolmen emäksen mittaiseksi kodonisarjaksi kolmella tavalla kahteen eri suuntaan, on jokaisella DNA-sekvenssillä 6 mahdollista lukukehystä, joista yksi on translaatiossa käytetty lukukehys.

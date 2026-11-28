@@ -1,0 +1,7 @@
+english:
+  - inverted repeat
+finnish:
+  - käänteistoisto
+abbrev:
+  - IR
+definition: Nukleotidisekvenssi, joka on käänteinen verrattavalle sekvenssille. Useimmiten alle 50 emästä. IS-elementtien osia. (IS-elementti, insertion sequence, on transposonityyppi).

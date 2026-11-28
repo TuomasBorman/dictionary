@@ -1,0 +1,5 @@
+english:
+  - non-redundant database
+finnish:
+  - ei-päällekkäinen tietokanta
+definition: Esim. NCBI:n nr-tietokannasta on poistettu identtiset sekvenssikopiot

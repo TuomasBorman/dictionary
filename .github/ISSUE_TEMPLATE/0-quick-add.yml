@@ -1,0 +1,52 @@
+name: "Pikalisäys: uusi termi / Quick add"
+description: "Lyhyt lomake: englanti, suomi ja selitys omin sanoin. / Short form: English, Finnish and an explanation in your own words."
+title: "[Pikalisäys]: "
+labels: ["submission", "new-term"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ei tarvitse osata koodata. Täytä kolme kenttää (lähde on valinnainen) ja paina vihreää **Submit new issue** -nappia. Botti vastaa muutamassa sekunnissa.
+
+        **Tarkista ensin hakemalla, löytyykö termi jo:** [sanakirja](https://finnish-society-for-bioinformatics.github.io/dictionary/)
+  - type: input
+    id: english
+    attributes:
+      label: Termi englanniksi / Term in English
+      description: "Vain yksi termi. Esim. gene. / One term only."
+      placeholder: gene
+    validations:
+      required: true
+  - type: input
+    id: finnish
+    attributes:
+      label: Termi suomeksi / Term in Finnish (voi jättää tyhjäksi / may be empty)
+      description: "Yksi sana tai ilmaus. Jos et tiedä, jätä tyhjäksi. / If you do not know it, leave empty."
+      placeholder: geeni
+    validations:
+      required: false
+  - type: textarea
+    id: definition
+    attributes:
+      label: Selitys suomeksi omin sanoin / Explanation in Finnish, in your own words
+      description: |
+        1-2 virkettä, selkeää kieltä. **Älä kopioi** oppikirjasta, Wikipediasta tai tekoälyltä: kirjoita omin sanoin. Ei kaikkia isoja kirjaimia, ei hymiöitä eikä lähdeviitteitä kuten [1]. / 1-2 sentences, plain language. Do not copy from textbooks, Wikipedia or AI: write it in your own words.
+      placeholder: Geeni on DNA:n pätkä, jossa on ohje yhden proteiinin tekemiseen.
+    validations:
+      required: false
+  - type: input
+    id: sources
+    attributes:
+      label: Mistä opit tämän? / Where did you learn it? (valinnainen / optional)
+      description: "Esim. kurssikirjan nimi ja sivu tai luotettava verkkosivu. Ei TikTokia tai YouTubea. / E.g. textbook title and page, or a reliable web page (not TikTok or YouTube)."
+      placeholder: Biologia 3, s. 45
+    validations:
+      required: false
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Lisenssi / License
+      description: "GitHub-tunnuksesi näkyy tekijänä sivustolla ja jää pysyvästi julkiseen historiaan. Jos et halua sitä, käytä lomaketta ”Uusi termi”. / Your GitHub username is shown as a contributor and stays permanently in the public history. If you do not want that, use the “New term” form."
+      options:
+        - label: Kirjoitin selityksen itse ja hyväksyn, että se julkaistaan CC BY 4.0 -lisenssillä. / I wrote the explanation myself and agree to publish it under CC BY 4.0.
+          required: true

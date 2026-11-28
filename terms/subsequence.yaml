@@ -1,0 +1,6 @@
+english:
+  - subsequence
+finnish:
+  - alisekvenssi
+  - osasekvenssi
+definition: Sekvenssi, joka on osa pidempää sekvenssiä. Esimerkiksi EST-sekvenssit tai proteiinidomeenisekvenssit.

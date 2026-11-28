@@ -1,0 +1,3 @@
+english:
+  - lod score
+definition: Kymmenkantainen logaritmi kytkentää testaavasta uskottavuusosamäärästä. Kahden lokuksen kytkentää esittävä tilastotieteellinen arvo. Jos arvo on kolme tai suurempi, katsotaan lokusten olevan kytkeytyneitä toisiinsa.

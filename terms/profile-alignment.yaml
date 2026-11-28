@@ -1,0 +1,5 @@
+english:
+  - profile alignment
+finnish:
+  - profiilirinnastus
+definition: Sekvenssirinnastus, jossa pisteytysmatriisin sijasta tai lisäksi käytetään paikkakohtaista pisteytysmatriisia eli profiilia. Yleensä profiili tehdään tunnetun monen sekvenssin rinnastuksen perusteella. Profiilirinnastuksessa voidaan pisteytysmatriisiin perustuvaa rinnastusta paremmin ottaa huomioon tietylle sekvenssiperheelle tyypilliset piirteet.

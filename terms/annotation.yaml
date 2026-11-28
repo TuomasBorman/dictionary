@@ -1,0 +1,6 @@
+english:
+  - annotation
+finnish:
+  - sekvenssikuvaus
+  - annotaatio
+definition: 'Sekvenssitietokantojen yhteydessä: sekvenssin ominaisuuksien kuvaaminen varsinaisen sekvenssin lisäksi tietokannassa. Genomisekvenssistä voidaan määrittää tunnettuja ja ennustettuja geenejä, näiden koodaavia alueita ja säätelyalueita, variaatioita, STS-kohtia jne. Proteiinisekvenssin kuvaus voi puolestaan sisältää tietoja proteiinin toiminnasta, translaation jälkeisistä modifikaatioista, domeeneista, aktiivisista kohdista ja rakenteesta.'

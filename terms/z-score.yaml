@@ -1,0 +1,4 @@
+english:
+  - Z-score
+  - Z-value
+definition: Yleinen sekvenssianalyysiohjelmien parametri, jota käytetään arvioitaessa tietokannasta löytyneen sekvenssin ja hakusekvenssin välistä suhdetta. Z-arvo kuvaa sitä todennäköisyyttä, jolla yhtä samankaltainen sekvenssi voidaan löytää sattumalta.

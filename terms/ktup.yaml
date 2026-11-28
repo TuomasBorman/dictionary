@@ -1,0 +1,3 @@
+english:
+  - ktup
+definition: Monien hakualgoritmien (mm. FastA) parametri, joka määrittelee, kuinka pitkiä sekvenssialueita haun ensimmäisessä vaiheessa tarkastellaan. Parametri vaikuttaa sekvenssihaun herkkyyteen ja nopeuteen ( arvo on tyypillisesti 1 tai 2 proteiineille, 3-6 nukleiinihapoille; mitä pienempi, sitä herkempi, mutta hitaampi).

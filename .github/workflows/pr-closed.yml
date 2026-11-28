@@ -1,0 +1,42 @@
+# When a board member closes (rejects) or merges a submission pull request, tell the submitter on
+# their issue. Rejecting therefore needs only one click ("Close pull request") plus a comment.
+name: Notify submitter
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions:
+  issues: write
+  pull-requests: read
+
+jobs:
+  notify:
+    timeout-minutes: 5
+    # only bot-made submission branches in this repository, and only closes done by a human
+    if: >-
+      startsWith(github.event.pull_request.head.ref, 'submission/issue-') &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.sender.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment on the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+          MERGED: ${{ github.event.pull_request.merged }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          IS_SPAM: ${{ contains(github.event.pull_request.labels.*.name, 'spam') }}
+        run: |
+          issue="${BRANCH#submission/issue-}"
+          case "$issue" in ''|*[!0-9]*) exit 0 ;; esac
+          if [ "$MERGED" = "true" ]; then
+            gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body "🎉 **Julkaistu! / Published!** Kiitos, ehdotuksesi on hyväksytty ja sivusto päivittyy muutamassa minuutissa. Nimesi näkyy tekijöissä, ellet valinnut toisin. / Thank you, your suggestion was approved and the website updates within minutes. You are credited as a contributor unless you chose otherwise. ($PR_URL)"
+          elif [ "$IS_SPAM" = "true" ]; then
+            gh issue edit "$issue" --repo "$GITHUB_REPOSITORY" --add-label rejected || true
+            gh issue close "$issue" --repo "$GITHUB_REPOSITORY" --reason "not planned" || true
+          else
+            gh issue comment "$issue" --repo "$GITHUB_REPOSITORY" --body "Kiitos ehdotuksesta! Hallitus ei voinut julkaista sitä tällaisenaan. Perustelu löytyy muutosehdotuksen keskustelusta: $PR_URL. Voit tehdä uuden ehdotuksen milloin tahansa. / Thank you for the suggestion! The board could not publish it as it was. The reason is in the discussion of the pull request: $PR_URL. You are welcome to submit a new suggestion at any time."
+            gh issue edit "$issue" --repo "$GITHUB_REPOSITORY" --add-label rejected || true
+            gh issue close "$issue" --repo "$GITHUB_REPOSITORY" --reason "not planned" || true
+          fi

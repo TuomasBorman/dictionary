@@ -1,0 +1,7 @@
+english:
+  - Nondeterministic polynomial complete/hard
+finnish:
+  - NP-täydellinen tai -vaikea
+abbrev:
+  - NP-hard
+definition: Laskentaongelman ominaisuus. NP-täydellisille ongelmille tunnetaan vain hyvin hitaita ratkaisualgoritmeja, joiden aikavaatimus kasvaa eksponentiaalisesti algoritmin syöttötietojen määrän mukana (ns. kombinatorinen räjähdys). Tämän takia NP-täydellisten ongelmien ratkaisuun käytetään usein (epätarkkoja) heuristisia menetelmiä.

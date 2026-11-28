@@ -1,0 +1,8 @@
+english:
+  - intron
+finnish:
+  - introni
+definition: Geeninsisäinen eksonien välissä oleva ei-ilmentyvä DNA-alue. Introni kopioidaan RNA:ksi, mutta poistetaan siitä ennen proteiinisynteesiä.
+see_also:
+  - exon
+  - splicing

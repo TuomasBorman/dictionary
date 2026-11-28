@@ -1,0 +1,5 @@
+english:
+  - Bayes' rule
+finnish:
+  - Bayesin sääntö
+definition: 'Bayesilaisen todennäköisyyslaskennan perusolettamus. Bayesin sääntöä käytetään arvioitaessa ehdollisia todennäköisyyksiä, eli kahden tai useamman parametrin vaikutusta jonkin tapahtuman todennäköisyyteen. Esim. kahden parametrin (A ja B) tapauksessa sääntö on muotoa: Tapahtuman A ehdollinen todennäköisyys tapahtuman B yhteydessä, P(A|B) on yhtä suuri kuin tapahtuman A kokonaistodennäköisyys, P(A), kertaa tapahtuman B ehdollinen todennäköisyys tapahtuman A yhteydessä, P(B|A), jaettuna B:n kokonais- todennäköisyydellä, P(B). P(A|B) = P(A) P(B|A) / P(B)'

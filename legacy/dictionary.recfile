@@ -1,0 +1,2679 @@
+english: domain
+finnish: domeeni
+definition: Proteiinirakenteen itsenäisesti poimuttuva yksikkö.
+id: domain
+
+english: ortholog(ue)
+finnish: ortologi
+definition: Lajiutumisen seurauksena toisistaan eronnet samankaltaiset geenit.
+id: ortholog(ue)
+
+english: driver mutation
+finnish: syöpään liittyvä mutaatio
+id: driver mutation
+
+english: orthology
+finnish: ortologia
+finnish: ortologisuus
+definition: Lajiutumisen seurauksena syntynyt samankaltaisuus.
+id: orthology
+
+english: splicing
+finnish: silmukoituminen (pujonta
+finnish: liittäminen)
+definition: Prosessi, jossa DNA:n perusteella syntetisoidusta RNA:sta poistetaan intronialueet ja yhdistetään eksonialueet.
+id: splicing
+
+english: local alignment
+finnish: paikallinen rinnastus
+definition: Vertailtavista sekvensseistä etsitään huomattavan samankaltaisia alueita. Tulos esitetään yleensä taulukkona, jossa sekvenssien vastinkohdat ovat samassa sarakkeessa. Vert. kokonaisrinnastus, global alignment.
+id: local alignment
+
+english: sequence-tagged site
+finnish: sekvenssimerkitty alue
+definition: Muutaman sadan emäsparin pituinen DNA-sekvenssijakso, joka esiintyy genomissa vain yhdessä tunnetussa kohdassa ja on tunnistettavissa PCR-tekniikalla. Sekvenssitunnusalueita käytetään tunnistettaessa ja yhdisteltäessä eri lähteistä saatua sekvenssiaineistoa.
+abbrev: STS
+id: sequence-tagged site
+
+english: Bayes' rule
+finnish: Bayesin sääntö
+definition: Bayesilaisen todennäköisyyslaskennan perusolettamus. Bayesin sääntöä käytetään arvioitaessa ehdollisia todennäköisyyksiä, eli kahden tai useamman parametrin vaikutusta jonkin tapahtuman todennäköisyyteen. Esim. kahden parametrin (A ja B) tapauksessa sääntö on muotoa: Tapahtuman A ehdollinen todennäköisyys tapahtuman B yhteydessä, P(A|B) on yhtä suuri kuin tapahtuman A kokonaistodennäköisyys, P(A), kertaa tapahtuman B ehdollinen todennäköisyys tapahtuman A yhteydessä, P(B|A), jaettuna B:n kokonais- todennäköisyydellä, P(B). P(A|B) = P(A) P(B|A) / P(B)
+id: Bayes' rule
+
+english: CAAT-box
+finnish: CAAT-sekvenssi
+definition: Useiden eukaryoottigeenien promoottorialueella sijaitseva konservoitunut DNA-sekvenssi, joka yleensä osallistuu transkription säätelyyn. CAAT-sekvenssi sijaitsee yleensä ns. TATA-laatikon 5'-puolella, n. 50 - 200 nukleotidia alavirtaan transkription aloituskohdasta.
+id: CAAT-box
+
+english: accession number
+finnish: tunnusnumero
+definition: Tietokannassa yksikäsitteinen tunnusnumero sekvenssille tai muulle datasyötteelle.
+id: accession number
+
+english: hydrophobicity
+finnish: vesipakoisuus
+finnish: hydrofobisuus
+definition: Termi, joka kuvaa ei-polaaristen molekyylien taipumusta pyrkiä pois vesiympäristöstä. Aminohappojen sivuketjujen vesipakoisuus vaihtelee suuresti, eikä sen kuvaamiseen ole yksiselitteistä keinoa tai asteikkoa. Aminohapoille yleisesti käytettyjä hydrofobisuusasteikkoja ovat mm. Kyte-Doolittle ja Hopp-Woods.
+id: hydrophobicity
+
+english: nonsense mutation
+definition: DNA:n emäsjärjestyksen muutos, jonka seurauksena proteiinisynteesi pysähtyy. Stop-kodonin tuottava mutaatio.
+id: nonsense mutation
+
+english: hydrogen bond
+finnish: vetysidos
+definition: Elektronegatiivisen atomin ja toiseen elektronegatiiviseen atomiin kovalenttisesti sitoutuneen vetyatomin välinen vuorovaikutus (esimerkiksi C=0··H-N). Vetysidokset ovat voimakkaimpia biomolekyyleissä esiintyvä ei-kovalenttisia vuorovaikutuksia. Niillä on merkittävä vaikutus mm. emäsparien muodostumiseen ja proteiinien laskostumiseen.
+abbrev: H-bond
+id: hydrogen bond
+
+english: anonymized data
+finnish: anonymisoitu tieto/data
+finnish: nimetön tieto/data
+definition: Aineisto josta yksilön identifioivat tiedot on poistettu.
+id: anonymized data
+
+english: chromatid
+finnish: kromatidi
+definition: Kahdentuneen kromosomin puolikas eli kromosomin puolikkaat ennen solunjakautumista edeltävää mitoosin metafaasivaihetta tai meioosin toisen jaon loppuvaiheita.
+id: chromatid
+
+english: Ångström
+definition: Ångström (Å) = 0,1 nm. Molekyylirakenteiden yhteydessä yleisesti käytetty pituuden mittayksikkö
+id: Ångström
+
+english: helical wheel
+finnish: kierrekaavio
+definition: Peptidisekvenssin esitystapa, jossa kuvataan sivuketjujen sijoittuminen α-kierteen eri puolille. Käytetään amfipaattisten kierteiden etsimisessä.
+id: helical wheel
+
+english: computer grid
+finnish: hajautettu laskentaympäristö
+id: computer grid
+
+english: indel (insertion or deletion)
+definition: lisäys tai poistuma DNA- tai proteiinimolekyylissä.
+id: indel (insertion or deletion)
+
+english: palindrome
+finnish: palindromi
+finnish: käänteinen toistojakso
+definition: DNA-jakso, joka on sama luettuna kaksoiskierteen kummastakin juosteesta. Esimerkiksi esitumallisissa lähellä transkription lopetuskohtaa sekä useimpien restriktioentsyymien tunnistussekvensseissä.
+id: palindrome
+
+english: diploid
+finnish: diploidi
+definition: Solu, jonka tumassa on kaksi vastinkromosomistoa (yksi kummaltakin vanhemmalta), yleensä somaattiset eli muut kuin sukusolut.
+id: diploid
+
+english: monophyletic
+finnish: monofyleettinen
+definition: Ominaisuus tai seikka, joka liittyy sellaiseen populaation sisäiseen periytymiseen, johon ulkopuoliset populaatiot eivät ole vaikuttaneet.
+id: monophyletic
+
+english: nucleosome
+finnish: nukleosomi
+definition: Kromatiinin kromosomiksijärjestymisen perusyksikkö. Koostuu n. 200 emäsparista ja histoniproteiiniytimestä.
+id: nucleosome
+
+english: alignment
+finnish: rinnastus (kohdistus
+finnish: linjaus)
+definition: Sekvenssien vastinmerkkien tai vastinkohtien sijoittaminen kohdakkain.
+id: alignment
+
+english: signal sequence
+finnish: signaalisekvenssi
+definition: Proteiinisekvenssin N-päässä oleva osa, joka avustaa solusta erittyvien proteiinien tai solukalvoproteiinien kulkeutumista solukalvolle ja/tai sen läpi. Yleensä signaalisekvenssi poistetaan synteesin tai siirtymisen jälkeen. Soluorganelleissa signaalisekvenssit saattavat sijaita ketjun keskellä, eikä niitä välttämättä poisteta proteolyyttisesti.
+id: signal sequence
+
+english: bait
+finnish: koetin
+see-also: probe
+id: bait
+
+english: centimorgan
+finnish: senttimorgan
+definition: Geneettisen etäisyyden mitta (1/100 Morgania). 1 cM vastaa karkeasti ottaen 1 miljoonaa emäsparia DNA:ta ja yhden prosentin rekombinaatiofraktiota. Rekombinaatiofraktion ja karttaetäisyyden tarkka suhde määritellään karttafunktioiden avulla.
+abbrev: cM
+id: centimorgan
+
+english: helix-loop-helix (HLH) motif
+finnish: kierre-silmukka-kierre -motiivi
+definition: Kaksi α-kierrettä, joita erottaa silmukka. Transkriptiotekijöihin liittyvä motiivi, joka tunnistaa spesifisiä DNA-sekvenssejä ja sitoutuu niihin.
+id: helix-loop-helix (HLH) motif
+
+english: byte
+finnish: tavu
+definition: Määrämittainen, yleensä kahdeksan bitin muodostama kokonaisuus. Esimerkiksi yhden kirjainmerkin esittämiseen tarvitaan yleensä yksi tavu.
+id: byte
+
+english: computer cluster
+finnish: tietokoneklusteri
+definition: Yhteenliitettyjen tietokoneiden muodostama hajautettu laskentaympäristö.
+id: computer cluster
+
+english: noise
+finnish: kohina
+finnish: häly
+finnish: häiriö
+id: noise
+
+english: unrooted tree
+finnish: juureton puu
+definition: Puukaavio, jossa kaavion suunnalla ja osien keskinäisellä sijoittelulla ei ole merkitystä. Juureton puu kuvaa vain esittämänsä materiaalin välisiä suhteita.
+id: unrooted tree
+
+english: allogeneic
+finnish: allogeeninen
+definition: Saman lajin yksilöiden välinen alleelivariaatio.
+id: allogeneic
+
+english: enhancer
+finnish: tehostaja
+finnish: voimistaja
+definition: Molekyylibiologiassa: transkriptiotekijä, joka yleensä aktivoi transkriptiota.
+id: enhancer
+
+english: candidate gene
+finnish: ehdokasgeeni
+definition: DNA-alue, jonka sijainti ja sekvenssi saattavat liittyä tarkasteltavaan ominaisuuteen, esim. perinnölliseen sairauteen.
+id: candidate gene
+
+english: minus-strand
+english: (-)-strand
+finnish: miinus-juosteinen (-nauhainen
+finnish: säikeinen)
+definition: RNA-virusten komplementaarinen DNA-juoste.
+id: minus-strand
+
+english: hydrophobic interaction
+finnish: hydrofobinen vuorovaikutus
+definition: Molekyylien välinen näennäinen vuorovaikutus, joka aiheutuu niiden vettä hylkivästä luonteesta.
+id: hydrophobic interaction
+
+english: sticky ended
+definition: Restriktioendonukleaasien katkaisema DNA-kaksoisjuoste, jonka päässä on katkaisukohdan epäsymmetrisyydestä johtuen lyhyt yksijuosteinen kohta. Tämä kohta voi liittyä toiseen DNA-moleekyyliin, jossa on ensimmäiseen molekyyliin nähden vastinpareista koostuva yksijuosteinen osuus.
+see-also: flush ended
+id: sticky ended
+
+english: stringency
+finnish: ankaruus
+finnish: vaativuus
+definition: Molekyylibiologiassa kuvaa usein sekvenssikoettimen sitoutumisolosuhteita tai sekvenssianalyyseissä vaadittavien pisteiden määrää esim. tarkasteluikkunassa.
+id: stringency
+
+english: residue
+finnish: tähde
+definition: Polymerointireaktion jälkeen polymeeriin jäänyt monomeerin osa. (Nukleiinihappo- tai) aminohappoketjun perusrakenneosa.
+id: residue
+
+english: lagging strand
+finnish: viivästynyt ketju
+finnish: jälkijuoste
+definition: DNA:n kahdentuessa toinen syntyvistä juosteista. Syntyy pieninä, myöhemmin yhteenliitettävinä palasina.
+id: lagging strand
+
+english: loop
+finnish: silmukka
+definition: Yleisnimitys lyhyille proteiini- tai nukleiinihapporakenteille, jotka yhdistävät sekundäärirakenteita. Atk: ohjelmassa oleva toistettava osuus.
+id: loop
+
+english: rise
+finnish: nousu
+definition: Esim. DNA:n tai proteiinin α-kierteen nousu. Ilmoitetaan yleensä muodossa: monomeeriä kierrosta kohden.
+id: rise
+
+english: splice site
+finnish: silmukoitumiskohta (leikkauskohta)
+id: splice site
+
+english: Hidden Markov Model
+finnish: kätketty Markovin malli
+finnish: piilotettu Markovin malli
+definition: Malli, jossa havaintoja mallitetaan piilevällä kerroksella, jolle on määritelty Markov-ominaisuus (mallin seuraava tila riippuu vain edellisestä tilasta).
+abbrev: HMM
+id: Hidden Markov Model
+
+english: null hypothesis
+finnish: nollahypoteesi
+definition: Nollahypoteesi pyritään hylkäämään, jotta saadaan tukea vaihtoehtoiselle hypoteesille. Jos testin tulos ei ole merkitsevä, jää nollahypoteesi voimaan.
+id: null hypothesis
+
+english: deoxyribonucleic acid
+finnish: deoksiribonukleiinihappo
+abbrev: DNA
+id: deoxyribonucleic acid
+
+english: maximum parsimony
+finnish: parsimoniamenetelmä
+finnish: niukkuusmenetelmä
+definition: Sukulaissuhteiden selvitysmenetelmä, jonka tulostama fylogeneettinen puu vähimmin mahdollisin muutoksin selittää aineiston.
+id: maximum parsimony
+
+english: homologue
+finnish: homologi
+finnish: samankaltainen sekvenssi
+definition: Evolutiivinen sukulaissekvenssi.
+id: homologue
+
+english: X-linked disease
+finnish: X-kromosomiin liittyvä sairaus
+definition: Perinnöllinen sairaus, jonka aiheuttava geeni sijaitsee X-kromosomissa. X-kromosomi on toinen ihmisen sukupuolikromosomeista: normaalikaryotyyppisillä naisilla niitä on kaksi, miehellä yksi.
+id: X-linked disease
+
+english: dominant negative mutation
+finnish: dominantti
+finnish: negatiivinen mutaatio
+definition: Mutaatio jonka tuote toimii antagonistisesti, vastakkaisesti, normaalin geenituotteen kanssa estäen sen normaalin toiminnan.
+id: dominant negative mutation
+
+english: endonuclease
+finnish: endonukleaasi
+definition: Nukleiinihappoa juosteen keskeltä pilkkova entsyymi.
+id: endonuclease
+
+english: founder mutation
+finnish: kantamutaatio
+id: founder mutation
+
+english: ligand
+finnish: ligandi
+definition: Molekyyli joka sitoutuu toiseen yhdisteeseen.
+id: ligand
+
+english: amphipathic helix
+finnish: amfipaattinen kierre
+definition: Proteiinirakenteessa esiintyvä kierrerakenne, jossa vesihakuiset ja vesipakoiset aminohapot sijoittuvat kierteen vastakkaisille puolille.
+id: amphipathic helix
+
+english: clustering
+finnish: 1. ryhmittelyanalyysi. 2. ryhmittely (ryhmittelyanalyysin tulos)
+id: clustering
+
+english: polymerase chain reaction
+finnish: polymeraasiketjureaktio
+definition: Tehokas tapa monistaa DNA:ta in vitro. Perustuu lämpövaihteluita kestävään DNA-polymeraasiin.
+abbrev: PCR
+id: polymerase chain reaction
+
+english: expectation maximisation algorithm
+finnish: odotuksen maksimointialgoritmi
+definition: Yleinen menetelmä maksimaalisen samankaltaisuuden laskemiseen.
+abbrev: EM algorithm
+id: expectation maximisation algorithm
+
+english: DGGE technique
+definition: DNA-geelielektroforeesi denaturoivassa pH-gradientissa. Käytetään geenien monimuotoisuuden analysoinnissa.
+id: DGGE technique
+
+english: hub
+finnish: napa
+definition: Systeemibiologisen verkoston keskeinen noodi.
+id: hub
+
+english: genetically modified organism
+finnish: geenimuunneltu organismi
+definition: Geenitekniikalla muunnettu organismi, joka sisältää vierasperäistä geneettistä materiaalia.
+abbrev: GMO
+id: genetically modified organism
+
+english: Gene Ontology
+finnish: geeniontologia
+definition: Systemaattinen geenituotteiden ontologia, jota käytetään kuvaamaan molekyylin toimintaa, biologista prosessia ja solun komponentteja.
+abbrev: GO
+id: Gene Ontology
+
+english: neural network
+english: artificial neural network
+finnish: neuroverkko
+finnish: hermoverkko
+definition: Algoritmi, jonka toiminta jäljittelee tietojenkäsittelyä biologisissa hermoverkoissa. Neuroverkkoalgoritmien tarkka määritelmä vaihtelee eri yhteyksissä. Yleisiä tunnusmerkkejä ovat mm. 1. Tieto syötetään neuroverkkoon oppimisprosessin avulla, 2. verkko sisältää useita toisiinsa kytkeytyneitä yksikköjä, joiden välisiin vuorovaikutussuhteisiin tieto varastoituu.
+id: neural network
+
+english: subsequence
+finnish: alisekvenssi
+finnish: osasekvenssi
+definition: Sekvenssi, joka on osa pidempää sekvenssiä. Esimerkiksi EST-sekvenssit tai proteiinidomeenisekvenssit.
+id: subsequence
+
+english: Kimura model
+finnish: Kimuran malli
+definition: 2-parametrinen ja 3-parametrinen Kimuran malli ovat yleisesti käytettyjä DNA:n emäskorvautumismalleja. 2-parametrisessa mallissa transitioiden todennäköisyys on eri kuin transversioiden todennäköisyys. 3-parametrisessa mallissa mallia on kehitetty siten, että eri transversioille käytetään kahta eri parametria.
+id: Kimura model
+
+english: parsimony
+see-also: maximum parsimony
+id: parsimony
+
+english: outgroup
+finnish: ulkoryhmä
+definition: Taksoni, jonka ei katsota kuuluvan fylogeneettisesti samaan ryhmään muiden vertailtavien taksoneiden kanssa.
+id: outgroup
+
+english: random coil
+finnish: satunnaislaskostuma
+finnish: satunnaisrakenne
+definition: Proteiinirakenteen alueet, joissa ei ole selvää sekundäärirakennetta. Käytetään myös laskostumattomasta tai denaturoidusta proteiini- tai nukleiinihapporakenteesta.
+id: random coil
+
+english: centromere
+finnish: sentromeeri
+definition: Kromosomikäsivarsien kiinnittymiskohta, johon tuman jakautumisessa kiinnittyvät myös tumasukkulan säikeet.
+id: centromere
+
+english: methylation
+finnish: metylaatio
+definition: Metyyliryhmien (CH3) liittäminen molekyyliin. Metylaatio voi kohdistua esimerkiksi genomisen DNA:n tiettyihin nukleotideihin, mikä säätelee geenien transkriptiota.
+id: methylation
+
+english: cohesive end
+finnish: koheesiivinen pää
+definition: Kaksijuosteisen DNA:n pää, jossa toinen juoste on pidempi eli jatkuu yksijuosteisena.
+id: cohesive end
+
+english: neighbor-joining algorithm
+finnish: neighbor joining -algoritmi
+finnish: NJ-algoritmi
+definition: Evolutiikassa: puukaavioiden luomisessa käytettävä heuristinen menetelmä.
+id: neighbor-joining algorithm
+
+english: sequencing
+finnish: sekvensointi
+definition: Nukleotidi- tai aminohappoketjun sekvenssin kokeellinen määrittäminen.
+id: sequencing
+
+english: imprinting
+finnish: leimatuminen
+definition: Geenien leimautuminen muuttaa tiettyjen geenien periytymismallia. Leimautuneet geenit ilmenevät sen mukaan kummalta vanhemmalta ne ovat peräisin.
+id: imprinting
+
+english: accuracy
+finnish: tarkkuus
+finnish: täsmällisyys
+id: accuracy
+
+english: complexity (of gene sequence)
+finnish: (sekvenssin) kompleksisuus
+definition: Esim. "Low complexity sequence", alhaisen kompleksisuuden omaava sekvenssi, sekvenssi jonka kompositio merkittävästi eroaa tyypillisestä aminohappojakaumasta.
+id: complexity (of gene sequence)
+
+english: in vivo
+finnish: elimistössä tai solussa
+definition: Toimenpide, joka tehdään luonnollisissa olosuhteissa, esimerkiksi elävässä solussa tai kudoksessa.
+id: in vivo
+
+english: antiparallel
+finnish: vastakkaissuuntainen
+finnish: antiparalleelinen
+id: antiparallel
+
+english: Z-score
+definition: Yleinen sekvenssianalyysiohjelmien parametri, jota käytetään arvioitaessa tietokannasta löytyneen sekvenssin ja hakusekvenssin välistä suhdetta. Z-arvo kuvaa sitä todennäköisyyttä, jolla yhtä samankaltainen sekvenssi voidaan löytää sattumalta.
+abbrev: Z-score
+id: Z-score
+
+english: Eulerian path
+english: Eulerian cycle
+finnish: Eulerin polku
+definition: Graafiteorian mukaisessa esityksessä polku, joka kulkee graafin kaikkien särmien (edge) kautta. Mikäli polku kulkee niin että se lopuksi palaa lähtöpisteeseensä, kyseessä on Eulerin ketju.
+id: Eulerian path
+
+english: mitochondrio
+finnish: mitokondrio
+definition: Aitotumallisten solujen soluelin, jossa soluhengitys tapahtuu. Mitokondriot sisältävät rengasmaisia DNA-molekyylejä, ns. mitokondriogenomin.
+id: mitochondrio
+
+english: marker
+finnish: merkkijakso
+definition: Genominen tai soluelimen DNA:n emäsjärjestys, joka eroaa tarpeeksi yksilöiden välillä, jotta sen periytymistä sukulinjassa ja/tai erilaisissa soluissa voidaan jäljittää. Merkkijakso voi olla geenissä tai geenien ulkopuolella.
+id: marker
+
+english: locus control region
+definition: Alue, jolla geenin säätelyä ohjaavat elementit (promoottorit ja tehostajat) sijaitsevat.
+abbrev: LCR
+id: locus control region
+
+english: homologous recombination
+finnish: homologinen rekombinaatio
+definition: Tekijäinvaihdunta homologisten lokusten välillä.
+id: homologous recombination
+
+english: sequence
+finnish: sekvenssi
+definition: Nukleotidi- tai aminohappojärjestys nukleiinihapoissa tai proteiineissa.
+id: sequence
+
+english: ktup
+definition: Monien hakualgoritmien (mm. FastA) parametri, joka määrittelee, kuinka pitkiä sekvenssialueita haun ensimmäisessä vaiheessa tarkastellaan. Parametri vaikuttaa sekvenssihaun herkkyyteen ja nopeuteen ( arvo on tyypillisesti 1 tai 2 proteiineille, 3-6 nukleiinihapoille; mitä pienempi, sitä herkempi, mutta hitaampi).
+id: ktup
+
+english: maximum likelihood
+finnish: suurimman uskottavuuden menetelmä
+definition: Menetelmää käytetään mm. evolutiikassa etsittäessä fylogeneettistä puuta, joka parhaiten toteuttaa asetetun evoluutiomallin.
+id: maximum likelihood
+
+english: prokaryote (procaryote)
+finnish: esitumallinen
+definition: Bakteerit ja syanobakteerit, joiden genomi (DNA-kromosomi) ei ole erillisen tumakalvon suojassa. Esitumallisissa soluissa on hyvin vähän soluelimiä.
+id: prokaryote (procaryote)
+
+english: data warehouse
+finnish: tietovarasto
+definition: Hakuja varten laadittu yhdistelmä eri sovellusalueiden yhdenmukaistettuja ja yhtenäisen historian esittäviä tietoja.
+id: data warehouse
+
+english: in silico
+finnish: tietokoneessa
+definition: Toimenpide joka tehdään laskennallisesti. Esim. erilaiset simulaatiot.
+id: in silico
+
+english: α-helix
+finnish: α-kierre
+definition: Proteiinin sekundäärirakenne, jossa proteiinipääketju muodostaa kierteen. Kierrettä pitävät koossa ensimmäisen (n) peptidisidoksen karbonyyliryhmän ( C=O ) ja neljännen (n+4) peptidisidoksen amidiryhmän ( H-N ) väliset vetysidokset.
+id: α-helix
+
+english: paralogy
+finnish: paralogia
+definition: Samankaltaisuus, joka johtuu geenin kahdentumisesta eli samankaltaisilla proteiineilla on samassa eliössä eri tehtävä.
+id: paralogy
+
+english: Shine-Dalgarno sequence
+finnish: Shine-Dalgarno -sekvenssi
+definition: Bakteeri-lähettiRNA:ssa yleinen sekvenssijakso, jonka perusmuoto on 5'-AGGAGG-3'. Se tai samankaltainen sekvenssi esiintyy yleensä noin 7 emästä ennen aloituskodonia.
+id: Shine-Dalgarno sequence
+
+english: chromosomal map
+finnish: kromosomikartta
+definition: Kromosomikuva, jossa on merkittynä geenimerkkien fyysinen sijainti.
+id: chromosomal map
+
+english: weight
+finnish: painotus
+finnish: paino
+definition: Bioinformatiikan algoritmeissä kerroin, jonka mukaan tiettyä tekijää painotetaan suhteessa muihin tekijöihin. Esimerkiksi profiilirinnastuksessa tiettyyn sekvenssikohtaan sidottu painoarvo.
+id: weight
+
+english: fold
+finnish: yleisrakenne
+finnish: poimutus
+definition: Käytetään kuvaamaan proteiinin tai muun makromolekyylin järjestäytynyttä kolmiulotteista rakennetta yleisellä tasolla. Proteiineilla voi olla samanlainen yleisrakenne (esimerkiksi neljän kierteen kimppu), vaikka niiden aminohappokoostumus ja tarkka kolmiulotteinen rakenne ovat erilaisia.
+id: fold
+
+english: Unweighted Pair Group Method using arithmethic Averages
+definition: Yksinkertainen puukaavion muodostusalgoritmi. Menetelmää on käytetty mm. geneettisiin etäisyyksin perustuvassa fylogenetiikka-analyysissä.
+abbrev: UPGMA
+id: Unweighted Pair Group Method using arithmethic Averages
+
+english: multiple sequence alignment
+finnish: monen sekvenssin rinnastus
+definition: Sekvenssiaineiston esittäminen niin, että samankaltaiset kohdat on aseteltu päällekkäin.
+abbrev: MSA
+id: multiple sequence alignment
+
+english: multipoint linkage analysis
+finnish: monipistekytkentäanalyysi
+definition: Kytkentäanalyysi, jossa uuden lokuksen sijaintia kytkentäryhmässä (kromosomissa) tutkitaan usean sellaisen lokuksen avulla, joiden suhteelliset etäisyydet toisiinsa tiedetään.
+id: multipoint linkage analysis
+
+english: clade
+finnish: oksa
+finnish: haara
+definition: sukupuun haara, kehityslinja. Samansukuinen ryhmä.
+id: clade
+
+english: consanguinity
+finnish: verisukulaisuus
+id: consanguinity
+
+english: proofreading (editing)
+finnish: oikoluku
+finnish: tarkistus
+definition: Yleisnimitys DNA- ja proteiinisynteesissä vaikuttaville biokemiallisille reaktioille, joilla synteesissä tapahtuneita virheitä poistetaan.
+id: proofreading (editing)
+
+english: depurination
+finnish: depurinaatio
+definition: Puriinin poisto nukleiinihapoista.
+id: depurination
+
+english: outlier
+finnish: vieras havainto
+finnish: poikkeava havainto
+finnish: ulkopuolinen havainto
+id: outlier
+
+english: crossing over
+finnish: tekijäinvaihdunta
+definition: Geneettisen materiaalin vaihtuminen vastinkromosomien välillä kromatidirihmojen ristiinmenon yhteydessä meioosin 1. jaossa.
+id: crossing over
+
+english: missense mutation
+definition: Mutaatio, joka muuttaa kodonin nukleotidijärjestystä niin, että sen koodaama aminohappo muuttuu.
+id: missense mutation
+
+english: leading strand
+finnish: johtava ketju
+finnish: johtojuoste
+definition: DNA:n kahdentuessa uusista juosteista se, joka syntyy jatkuvana kokonaisuutena.
+id: leading strand
+
+english: global alignment
+finnish: kokonaisrinnastus
+definition: Sekvenssien rinnastaminen niin, että sekvenssien samankaltaisuuksia pyritään löytämään koko pituudelta.
+see-also: local alignment
+id: global alignment
+
+english: applet
+finnish: pienoissovellutus
+id: applet
+
+english: mosaicism
+finnish: mosaiikkisuus
+definition: Tila, jossa yksilöllä on vähintään kaksi erilaista solulinjaa t.s. yksilön kaikki solut eivät ole samaa genotyyppiä. Aiheutuu geneettisen informaation muuttumisesta tsygootin muodostumisen jälkeen. Voidaan saada aikaan myös keinotekoisesti yhdistämällä kahden saman eliölajin yksilön soluja.
+id: mosaicism
+
+english: data mining
+finnish: tiedon louhinta
+definition: Lainalaisuuksien ja poikkeuksien etsiminen tietomassoista.
+id: data mining
+
+english: curation
+finnish: kuratointi
+definition: Tietokannan ylläpito, kehittäminen ja päivitys
+id: curation
+
+english: gene therapy
+finnish: geeniterapia
+definition: Sairauden hoito tai ehkäiseminen geenien siirron avulla.
+id: gene therapy
+
+english: zinc finger (metal-binding finger)
+finnish: sinkkisormi
+definition: Joukko sekvenssimotiiveja, joille on yhteistä neljän histidiinin ja/tai kysteiinisivuketjun avulla tapahtuva sinkki-ionin sitominen. Sinkkisormet yleensä tunnistavat ja sitovat nukleiinihappoketjuja.
+id: zinc finger (metal-binding finger)
+
+english: expression
+finnish: ilmentyminen
+definition: DNA:n koodaaman proteiinin tuottaminen. Termiä käytetään usein (virheellisesti) synonyyminä transkriptiolle.
+id: expression
+
+english: graph theory
+finnish: graafiteoria
+finnish: verkkoteoria
+definition: Graafiteoriaa voidaan käyttää tapauksissa, joissa tukittava ongelma voidaan esittää verkkomaisena kuvana, joka koostuu solmupisteistä eli kärjistä (vertex) sekä niitä yhdistävistä väleistä eli särmistä (edge). Bioinformatiikassa graafiteoriaa voidaan soveltaa mm. sekvensoinnissa ja proteomiikassa esiin tuleviin ongelmiin, joissa ratkaisu kootaan suuresta joukosta osaratkaisuja (esim. sekvenssi sekvenssipaloista).
+id: graph theory
+
+english: annealing
+definition: 1. Molekyylibiologiassa: komplementaaristen yksinauhaisten nukleiinihappojen pariutuminen. 2. Numeriikassa: Simulated Annealing, laskennallinen menetelmä, jota käytetään mm. optimointitehtävissä.
+see-also: hybridization
+id: annealing
+
+english: hydrophobic zipper (leucin zipper)
+finnish: hydrofobinen vetoketju
+definition: DNA:han sitoutuvissa proteiineissä esiintyvä rakenne, jolla proteiini tunnistaa sitoutumiskohdan DNA:ssa. Rakenne muodostuu kahdesta rinnakkaisesta kierteestä, joissa molemmissa joka seitsemäs aminoppo on vesipakoinen (yleensä leusiini).
+id: hydrophobic zipper (leucin zipper)
+
+english: cloud computing
+finnish: pilvilaskenta
+definition: Internetissä tapahtuva tietotekniikan käyttö.
+id: cloud computing
+
+english: mutagenesis
+finnish: mutageneesi
+definition: Mutaation aiheuttaminen DNA:han esimerkiksi säteilyttämällä, kemikaalilla tai transposonilla.
+id: mutagenesis
+
+english: epigenetics
+finnish: epigenetiikka
+definition: Geenin ilmentymiseen vaikuttavat muutokset jotka eivät johdu geenisekvenssin muutoksista.
+id: epigenetics
+
+english: hydrophobic moment
+finnish: hydrofobinen momentti
+definition: Molekyyliin tai sen osaan vaikuttavien vesihakuisten ja vesipakoisten vuorovaikutusten summaa kuvaava suure. Vaikuttaa merkittävästi esimerkiksi kalvoproteiineissa.
+id: hydrophobic moment
+
+english: k-means clustering method
+finnish: k:n keskiarvon klusterointimenetelmä
+id: k-means clustering method
+
+english: euchromatin
+finnish: eukromatiini
+definition: Geenirikkaat kromosomialueet
+id: euchromatin
+
+english: DNA microarray
+finnish: DNA-siru
+definition: Alustalle (lasi tai kalvo) kiinnitetty kokoelma DNA-molekyylejä, jotka voidaan hybridisoida liuoksessa olevan nukleiinihappokokoelman kanssa.
+id: DNA microarray
+
+english: promoter
+finnish: promoottori
+definition: DNA-sekvenssin kohta, johon RNA-polymeraasi sitoutuu ennen transkription aloitusta. Esimerkiksi Pribnow- ja TATA-sekvenssit.
+id: promoter
+
+english: complementary base
+finnish: vastinemäs
+definition: Kaksijuosteisessa DNA:ssa jokaista A:ta vastaa T ja jokaista G:tä C.
+id: complementary base
+
+english: leader sequence
+finnish: johtosekvenssi
+definition: Esitumallisten eliöiden aminohapposynteesin säätelyyn liittyvä sekvenssi. Johtosekvenssi koodaa johtopeptidiä, joka sisältää useita kappaleita sitä aminohappoa, jonka synteesin säätelyyn kyseinen johtosekvenssi liittyy.
+id: leader sequence
+
+english: upstream
+finnish: aikaisempi tai edeltävä sekvenssikohta
+definition: DNA-sekvenssin suunnan määrityksen vastainen suunta, 3'- 5'.
+id: upstream
+
+english: genetic map
+english: linkage map
+finnish: geneettinen kartta
+finnish: kytkentäkartta
+definition: Kromosomikartta, jossa geenien tai geenimerkkien sijainti on esitetty suhteessa toisiinsa. Ei välttämättä vastaa täysin fyysistä sijaintia.Myös geenien sisäistä rakennetta kuvaavia karttoja kutsutaan geenikartoiksi.
+id: genetic map, linkage map
+
+english: micro duplication
+finnish: mikromonistuma
+definition: Pieni kromosomaalinen insertio.
+id: micro duplication
+
+english: disulphide bond
+finnish: disulfidisidos
+finnish: rikkisilta
+definition: Kahden rikkiatomin välinen kovalenttinen sidos. Proteiineissa kysteiinisivuketjujen välisillä  eli rikkisilloilla on disulfidisidoksillausein merkittävä vaikutus proteiinin kolmiulotteiseen rakenteeseen.
+see-also: disulphide bridge
+id: disulphide bond
+
+english: structure-activity relationship
+finnish: rakenne-aktiivisuus-vuorovaikutus
+definition: SAR-menetelmissä käytetään tilastollisia menetelmiä rakenteellisten tekijöiden sekä ligandin tai proteiinin aktiivisuuden vastaavuuden arviointiin.
+abbrev: SAR
+id: structure-activity relationship
+
+english: acceptor
+finnish: akseptori
+finnish: vastaanottaja
+definition: Atomi, molekyyli tai solu, joka vastaanottaa luovuttajalta esimerkiksi elektronin, molekyylin tai molekyyliryhmän
+id: acceptor
+
+english: clone
+finnish: klooni
+definition: Perinnöllisesti samanlaisten yksilöiden tai solujen joukko.
+id: clone
+
+english: phyla
+finnish: pääjakso
+definition: Lajien luokittelun perusryhmä, jonka jäsenet ovat keskenään samankaltaisia ja oletettavasti sukulaisia.
+id: phyla
+
+english: somatic cell
+finnish: somaattinen solu
+definition: Mikä tahansa eliön solu, joka ei kuulu iturataan.
+id: somatic cell
+
+english: sporadic case
+finnish: satunnainen tapaus
+definition: Ominaisuutta, yleensä sairautta, ilmentävä yksilö, jolla ei ole kyseistä ominaisuutta ilmentäviä esi-isiä.
+see-also: splicing
+see-also: cap
+id: sporadic case
+
+english: inverse PCR
+finnish: käänteinen PCR
+id: inverse PCR
+
+english: deep sequencing
+finnish: syväsekvensointi
+definition: Sekvensointi suurella kattavuudella luotettavuuden parantamiseksi.
+id: deep sequencing
+
+english: dideoxynucleotide sequencing
+finnish: dideoksinukleotidisekvensointi
+definition: Sangerin entsymaattinen DNA:n sekvensointimenetelmä, jossa sekvensoitavalle juosteelle syntetisoidaan dideoksinukleotidien läsnäollessa leimattuja, eri pituisia juosteita. Pituusjärjestyksen avulla voidaan määrittää DNA:n emäsjärjestys.
+id: dideoxynucleotide sequencing
+
+english: rare-cutter
+definition: Restriktioentsyymi, jonka tunnistuskohtia on harvassa.
+id: rare-cutter
+
+english: penetrance
+finnish: ilmenevyys
+finnish: läpäisevyys
+definition: Ehdollinen todennäköisyys ilmiasulle kun genotyyppi on annettu. Esim. merkintä P(sairas | aa) = 0.8 tarkoittaa, että todennäköisyys sairastua on 80 prosenttia, jos kantaa genotyyppiä aa. Penetranssitodennäkköisyydet voivat olla erilaisia mm. iän tai sukupuolen suhteen.
+id: penetrance
+
+english: template
+finnish: malli
+finnish: templaatti
+definition: Rakenne, joka ohjaa toisen rakenteen syntyä. Esimerkiksi nukleotidisekvenssi, joka ohjaa vastinnukleotideista muodostuvan nukleotidisekvenssin synteesiä. Molekyylimallituksessa: tunnettu rakenne, jonka pohjalta toinen rakenne mallitetaan.
+id: template
+
+english: negative predictive value
+finnish: negatiivisen testituloksen ennustearvo
+id: negative predictive value
+
+english: reverse open reading frame
+finnish: käänteinen avoin lukukehys
+abbrev: RORF
+id: reverse open reading frame
+
+english: agglomerative hierarchical clustering
+definition: kokoava hierarkkinen klusterointi
+id: agglomerative hierarchical clustering
+
+english: Transport Control Protocol/Internet Protocol
+definition: Yksi Internetin käyttämistä tiedonsiirtokäytännöistä.
+abbrev: TCP/IP
+id: Transport Control Protocol/Internet Protoco
+
+english: inverted repeat
+finnish: käänteistoisto
+definition: Nukleotidisekvenssi, joka on käänteinen verrattavalle sekvenssille. Useimmiten alle 50 emästä. IS-elementtien osia. (IS-elementti, insertion sequence, on transposonityyppi).
+abbrev: IR
+id: inverted repeat
+
+english: sliding window
+finnish: liukuva ikkuna
+definition: Sekvenssianalyysissä: tarkastelualue. Sekvenssiä käydään läpi ikkunan pituisissa palasissa niin, että ensimmäinen ikkuna alkaa ensimmäisestä sekvenssikohdasta ja analyysin edetessä ikkunaa liu'utetaan kohta kerrallaan eteenpäin sekvenssissä.
+id: sliding window
+
+english: FASTA format
+finnish: FASTA-muoto
+definition: Sekvenssitiedostojen yleinen standardimuoto.
+id: FASTA format
+
+english: stochastic
+finnish: stokastinen
+finnish: satunnainen
+id: stochastic
+
+english: precursor
+finnish: edeltäjä
+finnish: prekursori
+definition: Aine tai seikka, joka edeltää seuraavaa vaihetta tai seikkaa. Käytetään esim. proteiinista, johon ei ole tehty aktiivisuuden synnyttämiseen tarvittavia muutoksia. Nukleiinihappojen yhteydessä: fosforyloitu nukleiinihappo, joista nukleiinihappoketju syntetisoidaan.
+id: precursor
+
+english: germ cell
+finnish: itusolu
+definition: Monisoluisen yksilön lisääntymissolu
+id: germ cell
+
+english: microsatellite
+finnish: mikrosatelliitti
+definition: Genomissa runsaita yhdestä viiteen emäksen pituisia toistojaksoja, joiden lukumäärä vaihtelee yksilöittäin. Voidaan käyttää merkkijaksoina.
+id: microsatellite
+
+english: polygenic (character)
+finnish: polygeeninen ominaisuus
+definition: Polygeeniseen ominaisuuteen vaikuttaa useita eri geenejä, joiden yksittäiset vaikutukset ovat usein pieniä
+see-also: complex disease
+see-also: multigenic disorder or disease
+see-also: multifactorial disease
+id: polygenic (character)
+
+english: backbone
+finnish: pääketju (selkäranka
+finnish: ranka)
+id: backbone
+
+english: Single Nucleotide Polymorphism
+finnish: yhden emäksen monimuotoisuus
+definition: Lajin sisäinen nukleotidisekvenssin tietyssä kohdassa esiintyvä vaihtelu.
+abbrev: SNP
+id: Single Nucleotide Polymorphism
+
+english: CpG island
+finnish: CpG-saareke
+definition: Runsaasti C- ja G-nukleotideja sisältävä alue. Usein lähellä aktiivisesti ilmennettäviä geenejä.
+id: CpG island
+
+english: primary structure
+finnish: primäärirakenne
+finnish: sekvenssi
+definition: Proteiineissa: peptidisidosten yhdistämien aminohappojen järjestys proteiinissa tai peptidissä.
+id: primary structure
+
+english: wild type
+finnish: villityyppi
+definition: Yleisin ilmiasu tai genotyyppi. Alunperin: luonnosta löydetty yleisin muoto.
+id: wild type
+
+english: replication
+finnish: replikaatio
+finnish: kopioituminen
+definition: Biologiassa: solun jakautumista edeltävä perimäaineksen (DNA:n) kahdentuminen.
+id: replication
+
+english: dihedral angle
+finnish: kiertokulma
+finnish: tasokulma
+finnish: dihedraalikulma
+id: dihedral angle
+
+english: operational taxonomic unit
+finnish: taksoni
+abbrev: OTU
+id: operational taxonomic unit
+
+english: Jukes-Cantor model
+finnish: Jukesin ja Cantorin malli
+definition: DNA:n emäskorvautumismalli, jossa kaikki korvautumismahdollisuudet ovat yhtä todennäköisiä.
+id: Jukes-Cantor model
+
+english: most parsimonious tree
+finnish: parsimonisin puu
+definition: Fylogeneettinen puu, joka selittää aineiston yksiköiden väliset erot vähimmin mahdollisin muutoksin.
+abbrev: MPT
+id: most parsimonious tree
+
+english: target
+finnish: kohde
+definition: Etsinnän kohteena oleva tuntematon sekvenssi tai molekyyli.
+see-also: probe
+id: target
+
+english: metabolome
+finnish: metabolomi
+definition: Eliön tai solun aineenvaihdunnan kokonaisuus.
+id: metabolome
+
+english: cross validation
+finnish: ristiinvalidointi
+id: cross validation
+
+english: Megabasepair
+finnish: megaemäs
+finnish: megaemäspari
+definition: Miljoona emästä pitkä nukleiinihappojakso.
+abbrev: Mbp
+id: Megabasepair
+
+english: rapid amplification of cDNA ends
+definition: Tekniikka, jolla cDNA:n 5'- tai 3'-pää saadaan PCR-monistettua, kun osa päiden välisestä sekvenssistä on selvillä.
+abbrev: RACE
+id: rapid amplification of cDNA ends
+
+english: transposon
+finnish: transposoni
+definition: Pieni kopioitumis- ja liikkumiskykyinen DNA-molekyyli, joka liittyy satunnaiseen kohtaan genomissa.
+id: transposon
+
+english: donor
+finnish: luovuttaja
+finnish: donori
+definition: Atomi, molekyyli tai solu, joka luovuttaa vastaanottajalle esimerkiksi elektronin, molekyylin tai molekyyliryhmän
+id: donor
+
+english: antisense RNA
+finnish: mRNA:lle komplementaarinen RNA
+definition: Voidaan käyttää mm. geenien ilmentymisen estämiseen.
+id: antisense RNA
+
+english: multigenic disorder or disease
+english: polygenic disorder
+finnish: monigeeninen häiriötila tai sairaus
+definition: Tila, jonka syntyyn vaikuttaa vähintään kaksi geeniä ja ympäristö.
+see-also: complex disease
+see-also: multifactorial disease
+id: multigenic disorder or disease
+
+english: diplotype
+finnish: diplotyyppi
+definition: Kutakin kromosomia kaksi kappaletta.
+id: diplotype
+
+english: flush ended
+finnish: kohesiivinen pää
+definition: Kaksijuosteinen DNA, jossa toinen juosteista on pidempi. Katso sticky ended.
+id: flush ended
+
+english: bootstraping
+finnish: itselataava
+definition: Menetelmä, jossa algoritmin antamaa tulosta testataan toistamalla algoritmia sekoitetuilla aloitusarvoilla tai syöttötiedoilla. Sekoitus tehdään satunnaisesti, mutta kuitenkin tavalla, jonka ei pitäisi vaikuttaa käytetyn menetelmän antamaan tulokseen. 
+id: bootstraping
+
+english: imputation
+finnish: paikkaaminen
+finnish: paikkaus
+finnish: puuttuvien tietojen korvaaminen
+id: imputation
+
+english: Nondeterministic polynomial complete/hard
+finnish: NP-täydellinen tai -vaikea
+definition: Laskentaongelman ominaisuus. NP-täydellisille ongelmille tunnetaan vain hyvin hitaita ratkaisualgoritmeja, joiden aikavaatimus kasvaa eksponentiaalisesti algoritmin syöttötietojen määrän mukana (ns. kombinatorinen räjähdys). Tämän takia NP-täydellisten ongelmien ratkaisuun käytetään usein (epätarkkoja) heuristisia menetelmiä.
+abbrev: NP-hard
+id: Nondeterministic polynomial complete/hard
+
+english: codon adaptation index
+finnish: kodonien adaptaatioindeksi
+definition: Synonyymikodonien käyttöön liittyvä mitta.
+abbrev: CAI
+id: codon adaptation index
+
+english: site-specific mutagenesis
+see-also: site-directed mutagenesis
+id: site-specific mutagenesis
+
+english: trinucleotide repeat
+finnish: kolmen nukleotidin toisto
+definition: DNA-sekvenssin toistoalue, joka saattaa kuulua myös koodaavaan alueeseen.
+id: trinucleotide repeat
+
+english: edit distance
+finnish: muokkausetäisyys
+finnish: editointietäisyys
+id: edit distance
+
+english: regulatory element
+finnish: säätelyosa
+definition: Geenin ilmentymistä säätelevä (vähentävä tai voimistava) DNA-sekvenssin osa.
+id: regulatory element
+
+english: coalescent
+finnish: yhteensulautuminen
+definition: Evoluutiobiologiassa: teoria, jossa nykyhetkestä palataan mutaatioiden kautta muinaisiin alleeleihin. Voidaan käyttää esimerkiksi mutaatiotaajuuksien arvioinnissa.
+id: coalescent
+
+english: micro deletion
+finnish: mikrohäviämä
+definition: Pieni kromosomaalinen deleetio.
+id: micro deletion
+
+english: Mendelian inheritance
+finnish: mendeliaaninen periytyvyys
+definition: Mendelin lakien mukainen ominaisuuksien periytyminen.
+id: Mendelian inheritance
+
+english: covariance
+finnish: kovarianssi
+definition: Kahden muuttujan yhteistä vaihtelua kuvaava tunnusluku.
+id: covariance
+
+english: microRNA
+finnish: mikroRNA
+definition: Lyhyt yksijuosteinen RNA, joka estää tietyn lähetti-RNA:n toiminnan kiinnittymällä siihen.
+abbrev: miRNA
+id: microRNA
+
+english: heteroduplex
+finnish: heterodupleksi
+definition: DNA-molekyyli, jossa juosteet ovat erilaisia. Juosteilla voi olla eri alkuperä, jolloin komplementaariset juosteet on saatu yhdistymään in vitro tai dupleksi muodostuu lähettiRNA:sta sekä vastaavasta DNA:sta.
+id: heteroduplex
+
+english: non-coding strand
+finnish: koodaamaton juoste
+definition: Geenille komplementaarinen DNA-juoste.
+id: non-coding strand
+
+english: histone
+finnish: histoni
+definition: DNA:han sitoutuva, sitä stabiloiva ja sen toimintaa säätelevä proteiini. Histonit jaotellaan viiteen eri tyyppiin: H1, H2a, H2b, H3 ja H4. Histonien avulla aitotumallisten (eukaryoottien) DNA pakkautuu tiiviisti.
+id: histone
+
+english: substitution matrix
+finnish: pisteytysmatriisi
+definition: Taulukko, jolla paikasta riippumattomissa sekvenssirinnastusmenetelmissä määritetään  nukleiini- tai aminohappoyhdistelmien vaikutus rinnasteriuksen laatua tai todennäköisyyttä kuvaavaan pisteytykseen.
+see-also: scoring matrix
+id: substitution matrix
+
+english: motif
+finnish: motiivi
+finnish: aihe
+definition: Lyhyehkö jollekin piirteelle ominainen sekvenssijakso tai rakennekomponentti.
+id: motif
+
+english: transition
+finnish: transitio
+finnish: siirtymä
+finnish: muutos
+finnish: virittyminen
+definition: DNA:n yhteydessä: mutaatio, jossa puriiniryhmän sisältävä nukleotidi korvautuu toisella puriiniryhmän sisältävällä nukleotidilla, tai vastaavasti pyrimidiiniryhmän sisältävä nukleotidi korvautuu toisella pyrimidiiniryhmän sisältävällä nukleotidilla.
+see-also: transversion
+id: transition
+
+english: short tandem repeat
+finnish: lyhyt peräkkäinen toistojakso
+abbrev: STR
+id: short tandem repeat
+
+english: homeobox
+finnish: homeolaatikko
+definition: Konservoitunut DNA-jakso, joka alunperin löytyi banaanikärpäsen useista homeoottisia tai segmentaatiomutaatioita aiheuttavista geeneistä.
+id: homeobox
+
+english: information theory
+finnish: informaatioteoria
+definition: Todennäköisyysteorian osa-alue.
+id: information theory
+
+english: direct repeat
+finnish: suora toisto
+definition: Samassa suunnassa toistuva emäsjärjestys (esim. ACT ACT ACT).
+see-also: palindrome
+id: direct repeat
+
+english: average linkage method
+finnish: keskiarvosidosryvästys
+finnish: naapurikeskiarvomenetelmä
+id: average linkage method
+
+english: heterochromatin
+finnish: heterokromatiini
+definition: Kompakti, vähän geenejä sisältävä genomin osa
+id: heterochromatin
+
+english: ab initio
+finnish: lat. alusta
+finnish: perusteista
+definition: Laskennassa ab initio menetelmillä pyritään löytämään ratkaisu annetun teorian perusteella, ilman kokeellisen aineiston ohjausta. Esimerkiksi proteiinin 3-ulotteisen rakenteen ennustaminen puhtaasti teoreettisen mallin avulla.
+id: ab initio
+
+english: proband
+definition: Sukupuun tai perheen yksilö, jonka perusteella suku ja/tai perhe on valittu tutkimukseen.
+id: proband
+
+english: B-DNA
+finnish: B-DNA
+definition: DNA:n rakennemuoto (Vertaa: A-DNA ja Z-DNA). Watsonin ja Crickin kuvaama DNA-rakennemuoto, jossa on 10,4 emäsparia/kierre.
+id: B-DNA
+
+english: query
+finnish: hakusekvenssi
+finnish: kysely
+definition: Sekvenssi, jolla tietokantahaku tehdään.
+id: query
+
+english: reverse transcriptase
+finnish: käänteiskopioija tai -transkriptaasi
+definition: Retrovirusten DNA-polymeraasientsyymi, joka pystyy tuottamaan DNA-sekvenssin RNA-sekvenssin perusteella. Käytetään yleisesti molekyylibiologisissa tekniikoissa.
+id: reverse transcriptase
+
+english: chromosome
+finnish: kromosomi
+definition: DNA-rihma, joka aitotumallisilla pakkautuu tiiviisti histoniproteiinien avulla. Pääosa solun geenistöstä on kromosomeissa.
+id: chromosome
+
+english: haplotype
+finnish: haplotyyppi
+definition: Geeniryhmä, jossa kutakin geeniä vastaa yksi alleeli, jotka yhdessä muodostavat genotyypin. Myös kromosomi tai kromosomin osa, jonka alleelit ovat kytkeytyneet toisiinsa.
+id: haplotype
+
+english: deamination
+finnish: deaminaatio
+definition: Aminoryhmän poisto.
+id: deamination
+
+english: hormone response element
+finnish: hormonivastealue
+definition: DNA-sekvenssi, jonka hormonireseptori tunnistaa ja jonka ilmenemistä reseptori säätelee.
+abbrev: HRE
+id: hormone response element
+
+english: Pribnow box
+finnish: Pribnow-sekvenssi
+definition: DNA-sekvenssijakso (TATAAT), joka ilmaisee bakteerien DNA:ssa RNA-synteesin aloituskohdan. Sijaitsee 5'-päässä, 10 emästä ennen synteesin aloituskohtaa. Voi esiintyä muuntuneena.
+id: Pribnow box
+
+english: Hamiltonian path
+english: Hamiltonian cycle
+finnish: Hamiltonin polku
+finnish: Hamiltonin ketju
+definition: Graafiteorian mukaisessa esityksessä reitti, joka kulkee graafin kaikkien solmupisteiden (vertex) kautta. Mikäli polku kulkee niin, että se lopuksi palaa lähtöpisteeseensä, kyseessä on Hamiltonin ketju.
+see-also: graph theory
+id: Hamiltonian path
+
+english: Alu sequence
+finnish: Alu-sekvenssi
+definition: Useissa ihmisen introneissa toistuva sekvenssi, joka tunnistetaan AluI-restriktiokohtien avulla. Homologiselle rekombinaatiolle alttiita kohtia.
+id: Alu sequence
+
+english: probe
+finnish: koetin
+definition: Molekyylibiologiassa: kemiallisesti leimattu molekyyli, esim. DNA- tai RNA-jakso, jota käytetään hybridisaatiossa tietyn sekvenssin etsimiseen. Bioinformatiikassa: sekvenssi, jolla tietokantahaku tehdään. Koettoimella viitatan yleebsä tunnettuun sekvenssiin tai molekyyliin, jolla haku tehdään. Vrt. kohde (target)
+id: probe
+
+english: β-strand
+finnish: β-säie
+definition: Proteiinin sekundäärirakenne, jossa pääketju on lähes maksimaalisesti oienneena. beta-säikeet voivat esiintyä yksittäin, mutta yleensä ne sijoittuvat proteiinirakenteissa vierekkäin muiden β-säikeiden kanssa muodostaen β-levyjä.
+id: β-strand
+
+english: open reading frame
+finnish: avoin lukukehys
+definition: Mahdollisesti proteiiniksi käännettävä DNA-sekvenssi, joka alkaa aloituskodonilla ja päättyy lopetuskodoniin.
+see-also: reading frame
+abbrev: ORF
+id: open reading frame
+
+english: exonuclease footprinting DNase footprinting
+definition: Menetelmä, jolla voidaan paikantaa DNA:han sitoutuvien proteiinien sitoutumiskohta.
+id: exonuclease footprinting DNase footprinting
+
+english: long terminal repeat
+definition: Usean sadan emäksen pituiset käänteiset toistojaksot transposonien ja virusten esiasteiden DNA-ketjun päissä. Vaikuttavat transposonien ja viruksien esiasteiden liittymiseen isäntä-DNA:han.
+abbrev: LTR
+id: long terminal repeat
+
+english: hot spot
+definition: DNA-alue, jossa muita alueita selvästi useammin tapahtuu evolutiivisia muutoksia, esim. mutaatioita.
+id: hot spot
+
+english: coding regions
+finnish: koodaavat alueet
+definition: Aloitus- ja lopetuskodonien rajaama proteiinia koodaava genomisen sekvenssin osa.
+abbrev: CDS
+id: coding regions
+
+english: loss of heterozygosity
+finnish: alleelinen epätasapaino
+definition: Näytteiden välinen ero heterotsygoottien määrässä. Jos toinen näyte on selvästi homotsygoottisempi, kutsutaan ilmiötä LOH:ksi.
+abbrev: LOH
+id: loss of heterozygosity
+
+english: peptide
+finnish: peptidi
+definition: Lyhyt aminohappoketju, pieni proteiini tai proteiinin pilkottu osa.
+id: peptide
+
+english: isoschizomer
+finnish: isoskitsomeeri
+definition: Restriktioenstyymit, jotka tunnistavat saman sekvenssin, ovat keskenään isoskitsomeereja.
+id: isoschizomer
+
+english: unassigned reading frame
+definition: tehtävältään määrittämätön lukukehys.
+abbrev: URF
+id: unassigned reading frame
+
+english: disulphide bridge
+finnish: rikkisilta
+definition: Kahden kysteiinisivuketjun rikkiatomien välinen disulfidisidos. Proteiinirakenteissa rikkisillat voivat sitoa kovalenttisesti yhteen kaksi sekvenssin eri kohdissa olevaa kysteiiniä ja siten vaikuttaa proteiinin rakenteeseen ja sen vakauteen.
+id: disulphide bridge
+
+english: van der Waals interaction
+finnish: van der Waals -vuorovaikutus
+definition: Atomien välinen vuorovaikutus, joka syntyy atomien toistensa varausjakaumaan aiheuttamista häiriöistä
+id: van der Waals interaction
+
+english: cladogram
+finnish: kladogrammi
+definition: Puukaavio, joka kertoo tarkasteltavien yksiköiden eriytymisjärjestyksen, muttei erkaantumiseen kulunutta aikaa. Perustuvat kladistisiin ominaisuuksiin, joiden oletetaan sisältävän tietoa kehityshistoriallisesta alkuperästä.
+id: cladogram
+
+english: cluster analysis
+finnish: klusterianalyysi
+id: cluster analysis
+
+english: reverse transcriptase polymerase chain reaction
+finnish: käänteistranskriptaasi polymeraasiketjureaktio
+definition: Käänteiskopioijaentsyymiä käyttävä PCR.
+abbrev: RT-PCR
+id: reverse transcriptase polymerase chain reaction
+
+english: Smith-Waterman algorithm
+finnish: Smithin ja Watermanin algoritmi
+definition: Dynaamiseen ohjelmointiin perustuva sekvenssien rinnastusmenetelmä. Algoritmi etsii kahden sekvenssin väliset parhaat mahdolliset paikalliset rinnastukset.
+id: Smith-Waterman algorithm
+
+english: high throughput genome
+definition: Viimeistelemätöntä sekvenssiaineistoa, josta kuitenkin on hyötyä esimerkiksi sekvenssihauissa. Tietokannassa vähintään kahden kiloemäksen palasina. Nopeasti tuotettua raaka-aineistoa, jota ei ole varmennettu.
+abbrev: HTG
+id: high throughput genome
+
+english: haploid
+finnish: haploidi
+definition: Tuma, solu tai yksilö, jossa on vain yksi kopio kutakin kromosomia, esim. sukusolut.
+id: haploid
+
+english: supercoiling
+finnish: superkierteisyys
+definition: DNA-kaksoiskierteen kiertyminen itsensä tai nukleosomin ympäri.
+id: supercoiling
+
+english: allostery
+finnish: allosteria
+definition: Toispaikkainen säätely, joka tapahtuu siten että säätelijä sitoutuu entsyymin aktiivisen keskuksen ulkopuolelle.
+id: allostery
+
+english: area under the ROC curve
+finnish: ROC-käyrän alle jäävä pinta-ala
+abbrev: AUC
+id: area under the ROC curve
+
+english: genomic DNA
+finnish: genominen DNA
+definition: Solun DNA-fraktio, joka muodostuu kromosomeista (ei siis sisällä soluelinten DNA:ta).
+id: genomic DNA
+
+english: amplification
+finnish: vahvistus
+finnish: suurennus; erityisesti PCR:n yhteydessä myös monistaminen
+id: amplification
+
+english: repeat
+finnish: toistojakso
+definition: Sekvenssissä esiintyvä toistuva jakso.
+id: repeat
+
+english: consensus sequence
+finnish: konsensussekvenssi
+definition: DNA-, RNA- tai aminohapposekvenssiryhmän perusteella matemaattisin menetelmin tehty sekvenssi, joka kuvastaa nukleotidien tai aminohappojen yleisintä muotoa kussakin sekvenssin kohdassa. Alueet, joilla vastaavuus on suuri, heijastavat yleensä yhteistä toiminnallista historiaa.
+id: consensus sequence
+
+english: antisense
+definition: Geenille vastakkainen DNA-sekvenssi, joka toimii RNA:n mallina transkriptiossa.
+id: antisense
+
+english: sex chromosome
+finnish: sukupuolikromosomi
+definition: Kromosomi, jonka läsnäolo, periytyminen tai tietty muoto määrää yksilön sukupuolen.
+id: sex chromosome
+
+english: complementary
+finnish: komplementaarinen
+definition: Vastin- tai nukleiinihappojuoste, jonka jokainen nukleotidiemäs pariutuu (Watson-Crick -periaatteen mukaisesti) toisen juosteen kanssa.
+id: complementary
+
+english: Needleman-Wunsch algorithm
+finnish: Needlemanin ja Wunschin algoritmi
+definition: Dynaamiseen ohjelmointiin perustuva sekvenssivertailualgoritmi kahden sekvenssin rinnastukseen. Algoritmi etsii kahden sekvenssin välisen parhaan mahdollisen kokonaisrinnastuksen.
+id: Needleman-Wunsch algorithm
+
+english: hierarchical clustering
+finnish: hierarkkinen klusterointi
+id: hierarchical clustering
+
+english: tertiary structure
+finnish: tertiäärirakenne
+definition: Makromolekyyliin, esimerkiksi proteiinin, kolmiulotteinen laskostunut rakenne.
+id: tertiary structure
+
+english: homeodomain
+finnish: homeodomeeni
+definition: Homeolaatikko-sekvenssin koodaama proteiinin osa.
+id: homeodomain
+
+english: base pair
+finnish: emäspari
+definition: Nukleotidien emäkset, jotka kaksijuosteisessa DNA:ssa sitoutuvat toisiinsa vetysidoksilla. DNA:n neljä emästä ovat adeniini (A), guaniini (G), tymiini (T) ja sytosiini (C). Emäspareilla tarkoitetaan yleensä pareja A-T ja G-C, jotka ovat energeettisesti edullisimmat. RNA:ssa T korvautuu urasiililla (U).
+abbrev: bp
+id: base pair
+
+english: allele
+finnish: alleeli
+finnish: vastingeeni
+definition: Geenin vaihtoehtoiset muodot, jotka sijaitsevat samassa kohdassa kromosomissa. Alleeleja voi samalla diploidilla normaalikaryotyyppisellä yksilöllä olla kerrallaan vain kaksi, joko kaksi samanlaista (homotsygootti) tai kaksi erilaista (heterotsygootti).
+id: allele
+
+english: Extensible Markup Language
+definition: Yleinen standardiformaatti, jolla voidaan kuvata rakenteista aineistoa ja dokumentteja tekstimuodossa. XML on suuniteltu erityisesti helpottamaan rakeenteellisen aineiston siirtoa ja esittämistä WWW-järjestelmässä.
+abbrev: XML
+id: Extensible Markup Language
+
+english: β-sheet
+finnish: β-levy
+finnish: β-taso
+definition: Vierekkäisten β-säikeiden muodostama vetysidosten stabiloima proteiinien sekundäärirakenne. Taso on yhdensuuntainen tai vastakkaissuuntainen sen mukaan, kulkevatko vierekkäisten säikeiden peptidiketjut saman- vai erisuuntaisesti.
+id: β-sheet
+
+english: active site
+finnish: aktiivinen keskus
+definition: Entsyymin katalyyttisen keskuksen muodostavat aminohapot.
+id: active site
+
+english: long interspersed repeat element
+definition: Usean kiloemäksen pituinen nisäkkäiden genominen toistojakso.
+abbrev: LINE
+id: long interspersed repeat element
+
+english: phage display
+definition: Faagikirjasto, jossa liitännäiset jaksot ilmenevät osana faagin kuoriproteiinin pintarakennetta. Käytetään esimerkiksi vasta-aine-epitooppien tunnistuksessa.
+id: phage display
+
+english: Monte Carlo method
+finnish: Monte Carlo –menetelmä
+definition: Numeerisen mallintamisen menetelmä, jossa hyödynnetään todennäköisyyslaskentaa  ja tilastotiedettä. Monte Carlo -algoritmia käytettäessa tehdään sarja satunnaisia arvauksia, joista jokainen eliminoi joukon mahdollisia ratkaisuja. Tulos on sitä tarkempi, mitä enemmän arvauksia tehdään.
+id: Monte Carlo method
+
+english: nonsynonymous substitution
+finnish: ei-synonyyminen substituutio
+definition: Aminohapon korvaus täysin toisentyyppisellä aminohapolla.
+id: nonsynonymous substitution
+
+english: complex disease
+finnish: monitekijäinen tauti
+definition: Tila, jonka syntyyn vaikuttavat useiden geenien lisäksi myös ympäristötekijät.
+see-also: multifactorial disease
+see-also: multigenic disorder or disease
+id: complex disease
+
+english: lod score
+definition: Kymmenkantainen logaritmi kytkentää testaavasta uskottavuusosamäärästä. Kahden lokuksen kytkentää esittävä tilastotieteellinen arvo. Jos arvo on kolme tai suurempi, katsotaan lokusten olevan kytkeytyneitä toisiinsa.
+id: lod score
+
+english: chiasma
+finnish: kiasma
+definition: Meioosissa homologisten kromatidien välille muodostuva rakenne, joka mahdollistaa kromatidien geneettisen materiaalin vaihtuminen eli tekijäinvaihdunnan.
+id: chiasma
+
+english: kilobase
+finnish: kiloemäs
+finnish: kiloemäspari
+definition: Tuhannen nukleotidin pituinen DNA- tai RNA-jakso.
+see-also: kilobasepair
+abbrev: kb
+id: kilobase
+
+english: coiled coil
+finnish: kiertynyt kierre
+definition: Proteiinirakenne, jossa samansuuntaiset α-kierteet kiertyvät toistensa ympäri.
+id: coiled coil
+
+english: Ramachandran plot
+finnish: Ramachandran-kuvaaja
+finnish: kiertokulmakartta
+finnish: phi-psi-kuvaaja
+definition: Proteiinin aminohapot on esitetty kuvaajana, jossa x-akselilla on pääketjun phi-kulma ja y-akselilla vastaava psi-kulma. Kuvaajan avulla voidaan tarkastella proteiinin stereokemiaa ja sekundäärirakenteiden esiintymistä.
+id: Ramachandran plot
+
+english: genetic algorithm
+finnish: geneettinen algorirmi
+id: genetic algorithm
+
+english: oligonucleotide
+finnish: oligonukleotidi
+definition: Korkeintaan muutamia kymmeniä emäksiä sisältävä DNA-sekvenssi.
+id: oligonucleotide
+
+english: heterozygosity
+finnish: heterotsygoottisuus
+definition: Tila, jossa vähintään yhden lokuksen alleelit ovat yksilön vastinkromosomeissa keskenään erilaiset.
+id: heterozygosity
+
+english: base calling
+finnish: emäksen tunnistaminen (sekvensoinnissa)
+id: base calling
+
+english: nucleotide
+finnish: nukleotidi
+definition: Nukleosidi + fosfaatti. Nukleiinihapon rakenneyksikkö.
+id: nucleotide
+
+english: transcriptome
+finnish: transkriptomi
+definition: Solun tai eliön lähettiRNA-molekyylien kokonaisuus.
+id: transcriptome
+
+english: transfer RNA
+finnish: siirtäjä-RNA
+definition: Pieni RNA-molekyyli, joka proteiinisynteesissä vastinkodoninsa ohjaamana tuo lähettiRNA:n osoittaman aminohapon ribosomilla tuotettavaan polypeptidiketjuun.
+abbrev: tRNA
+id: transfer RNA
+
+english: deletion
+finnish: poistuma
+finnish: deleetio
+finnish: puuttuma
+definition: Nukleiinihappojuosteen osan ja siinä olevien geenien poistuminen. Mutaatiotyyppi.
+id: deletion
+
+english: midnight zone
+finnish: pimeä alue
+definition: Sekvenssejä vertailtaessa alue, jolla vertailun luotettavuutta ei voida arvioida.
+id: midnight zone
+
+english: frameshift
+definition: Lukukehyksen muuttuminen esim. poistuman tai lisäyksen seurauksena.
+id: frameshift
+
+english: annotation
+finnish: sekvenssikuvaus
+finnish: annotaatio.
+definition: Sekvenssitietokantojen yhteydessä: sekvenssin ominaisuuksien kuvaaminen varsinaisen sekvenssin lisäksi tietokannassa. Genomisekvenssistä voidaan määrittää tunnettuja ja ennustettuja geenejä, näiden koodaavia alueita ja säätelyalueita, variaatioita, STS-kohtia jne. Proteiinisekvenssin kuvaus voi puolestaan sisältää tietoja proteiinin toiminnasta, translaation jälkeisistä modifikaatioista, domeeneista, aktiivisista kohdista ja rakenteesta.
+id: annotation
+
+english: double helix (Watson-Crick model)
+finnish: kaksoiskierre
+finnish: Watsonin ja Crickin malli
+definition: Molekyylibiologiassa: DNA:n vastinjuosteet kiinnittyvät emäsosistaan toisiinsa kaksoiskierteiseksi molekyylirakenteeksi.
+id: double helix (Watson-Crick model)
+
+english: data integration
+finnish: datan yhdistäminen
+finnish: aineistojen yhdistäminen
+id: data integration
+
+english: nucleotide-binding domain
+definition: nukleotidin sitova domeeni proteiinissa.
+id: nucleotide-binding domain
+
+english: pleated sheet
+finnish: aaltoileva tai poimuinen levy
+definition: β-tason tyypillinen rakenne, jossa proteiinin pääketjun muoto aaltoilee. Yksittäisen β-säikeen perättäiset α-hiilet sijaitsevat vuorotellen β-tason keskikohdan eri puolilla ja muodostavat β-tasolle tyypillisen aaltoilevan hienorakenteen.
+id: pleated sheet
+
+english: bioinformatics
+finnish: bioinformatiikka
+definition: Biologisen ja lääketieteellisen informaation tietokoneavusteinen kerääminen, prosessointi ja analysointi.
+id: bioinformatics
+
+english: single-strand conformational polymorphism
+definition: Pistemutaatioiden havainnointitekniikka. Tietty sekvenssialue PCR-monistetaan ja ajetaan geelissä. Mutaatio voi muuttaa rakennetta, mikä muuttaa molekyylin liikkuvuutta geelissä.
+abbrev: SSCP
+id: single-strand conformational polymorphism
+
+english: Watson-Crick base pairs
+finnish: Watsonin ja Crickin emäsparit
+definition: Watsonin ja Crickin DNA-mallissaan esittämä DNA:n emästen pariutumisjärjestys: adeniini-tymiini, guaniini-sytosiini.
+id: Watson-Crick base pairs
+
+english: array-CGH
+finnish: CGH molekyylikaryotyypitys
+definition: Genominlaajuinen kopiolukumuutosten tutkimus
+id: array-CGH
+
+english: main chain
+finnish: pääketju
+finnish: selkäranka
+definition: Monomeerit toisiinsa liittävä polymeerin (esimerkiksi proteiinin tai nukleiinihapon) rakenneosa.
+id: main chain
+
+english: non-coding DNA
+finnish: ei-koodaava DNA
+id: non-coding DNA
+
+english: ex vivo
+finnish: kehon ulkopuolella
+id: ex vivo
+
+english: epigenomics
+finnish: epigenomiikka
+definition: Laaja-alainen esim. genominlaajuinen epigenetiikkatutkimus
+id: epigenomics
+
+english: codon
+finnish: kodoni
+definition: lähettiRNA:ssa kolme peräkkäistä emästä, jotka proteiinisynteesissä vastaavat yhtä aminohappoa tai translaation lopetusta.
+id: codon
+
+english: base
+finnish: emäs
+definition: Nukleiinihappojen yhteydessä: Nukleiinihappojen perusyksikkö. DNA:n neljä emästyyppiä ovat adeniini (A), guaniini (G), tymiini (T) ja sytosiini (C). RNA:ssa tymiinin tilalla esiintyy urasiili (U).
+id: base
+
+english: distance matrix
+finnish: etäisyysmatriisi
+definition: Taulukko, joka kuvaa taksonien parittaisia eroja.
+id: distance matrix
+
+english: in situ
+finnish: paikan päällä
+finnish: paikallaan
+definition: Tekniikat, joissa tutkittava solu, kudos tai solukko on joko alkuperäisellä paikallaan tai kiinnitetty esim. lasilevylle.
+id: in situ
+
+english: mismatch repair
+finnish: yhteensopimattomuuden korjaaminen
+definition: DNA-synteesin aikana väärin pariutuneiden nukleotidien etsiminen ja korvaaminen.
+id: mismatch repair
+
+english: Kozak sequence
+definition: Proteiinisynteesin lähettiRNA-aloituskodonin koodaaman aminohapon ympäriltä valmiista proteiinista löytyvä konservoitunut jakso.
+id: Kozak sequence
+
+english: gap
+finnish: aukko
+definition: Aukko sekvenssirinnastuksessa.
+id: gap
+
+english: decision tree
+finnish: päätöspuu
+definition: Koneoppimismenetelmä.
+id: decision tree
+
+english: DNA fingerprint
+finnish: DNA-tunniste
+definition: Yksilöiden tunnistusmenetelmä, joka perustuu tiettyjen toistuvien, geenittömien DNA-jaksojen emäsjärjestyksen tutkimiseen.
+id: DNA fingerprint
+
+english: van der Waals radius
+finnish: van der Waals -säde
+definition: Etäisyys, jota lähempänä atomin ydintä van der Waals -vuorovaikutukset muuttuvat lähentyvän atomin suhteen hylkiviksi. Tarkoittaa käytännössä atomin sädettä.
+id: van der Waals radius
+
+english: supersecondary structure
+finnish: supersekundäärirakenne
+definition: Säännöllinen, useammasta sekundäärirakenneyksiköstä koostuva rakenne.
+id: supersecondary structure
+
+english: pyrimidine
+finnish: pyrimidiini
+definition: Typpeä ja aromaattisen rengasrakenteen sisältävä orgaaninen yhdiste. Toinen nukleiinihappojen emäsryhmistä. Pyrimidiinin sisältäviä nukleotideja ovat sytosiini, tymiini sekä urasiili.
+id: pyrimidine
+
+english: yeast artificial chromosome
+definition: Vektorijärjestelmä, jonka avulla voidaan kloonata pitkiäkin DNA-jaksoja hiivaan.
+abbrev: YAC
+id: yeast artificial chromosome
+
+english: docking
+finnish: telakointi
+definition: Molekyylien sovittaminen toisiinsa esimerkiksi ligandien sitoutumista tutkittaessa.
+id: docking
+
+english: shotgun sequencing
+finnish: satunnaissekvensointi
+definition: Menetelmä, jossa genomi pilkotaan satunnaisen pituisiksi paloiksi, joiden (kaikkien tai osan) emäsjärjestys määritetään.
+id: shotgun sequencing
+
+english: transcription
+finnish: transkriptio
+definition: DNA:n kopioiminen proteiinisynteesin mallina toimivaksi lähetti-RNA:ksi.
+id: transcription
+
+english: hydropathy plot
+finnish: proteiinin hydropaattisuuden ennuste
+definition: Kuvaaja, jossa on esitetty proteiinisekvenssin vesipakoisuus tai vesihakuisuus sekvenssin funktiona. Yleensä arvo lasketaan käyttämällä tietyn mittaista tarkastelualuetta ja (painotettua) keskiarvoa, jolloin myös sekvenssissä tutkittavan aminohapon ympärillä olevat kohdat tulevat huomioiduiksi.
+id: hydropathy plot
+
+english: molecular clock
+finnish: molekyylikello
+definition: Hypoteesi, jonka mukaan molekyylien evoluutio on ajan suhteen vakio eli molekyylien eroista voidaan suoraan laskea niiden erkanemisajankohta.
+id: molecular clock
+
+english: self-splicing
+finnish: Itsesilmukointi
+definition: Silmukoiminen itsenäisesti ilman ulkopuolisten molekyylien apua.
+id: self-splicing
+
+english: twilight zone
+finnish: hämärän alue
+definition: Käytetään sekvenssivertailussa kuvaamaan sekvenssien samankaltaisuutta, kun niiden identtisyys on alle 25 prosenttia. Tämänasteinen samankaltaisuus voi olla sattumaa.
+id: twilight zone
+
+english: α-carbon
+finnish: α-hiili
+definition: selitystä aminohappojen osien nimeämisestä.
+id: α-carbon
+
+english: dideoxynucleotide
+finnish: dideoksinukleotidi
+definition: Nukleotidi, jossa deoksiriboosi on korvattu dideoksiriboosilla. DNA-polymeraasit eivät pysty liittämään uusia nukleotideja dideoksinukleotideihin, mistä johtuen niitä voidaan käyttää polymerisaation pysäyttämiseen.
+id: dideoxynucleotide
+
+english: Blocks Substitution Matrix
+definition: Pisteytysmatriisisarja, jota käytetään sekvenssianalyyseissä. Perustuu BLOCKS-tietokannan kaukaista sukua olevien sekvenssien paikallisiin rinnastuksiin.
+abbrev: BLOSUM
+id: Blocks Substitution Matrix
+
+english: post-translational modification
+finnish: translaation jälkeinen muokkaaminen
+definition: Translaatiossa tuotettuun aminohappoketjuun tehtävät muutokset, esim. signaalisekvenssien poistaminen tai metyyli-, fosfaatti- ja sokeriryhmien liittäminen kovalenttisesti proteiiniin.
+id: post-translational modification
+
+english: quaternary structure
+finnish: kvaternäärirakenne
+definition: Useammasta eri aminohappoketjusta koostuvan proteiinikompleksin kokonaisrakenne. Proteiinikompleksin alayksikköjen sijoittuminen toistensa suhteen.
+id: quaternary structure
+
+english: ribosomal RNA
+finnish: ribosomaalinen RNA
+definition: Ribosomien rakenneosa. Suurin osa solun RNA:sta on erikokoisia ribosomaalisia RNA-molekyylejä.
+abbrev: rRNA
+id: ribosomal RNA
+
+english: triplet
+finnish: kodoni
+finnish: kolmikko
+definition: DNA:n nukleotidikolmikko, joka vastaa RNA:n kodonia.
+id: triplet
+
+english: purine
+finnish: puriini
+definition: Typpeä sisältävä kaksoisrengasrakenteinen orgaaninen yhdiste. Toinen nukleiinihappojen emäsryhmistä. Puriinin sisältäviä nukleotideja ovat adeniini ja guaniini.
+id: purine
+
+english: transgenic
+finnish: siirtogeeninen
+finnish: transgeeninen
+definition: Eliö, jonka perimään on siirretty toisen samaan tai eri lajiin kuuluvan yksilön perimää.
+id: transgenic
+
+english: heterogeneous nuclear RNA
+finnish: heterogeeninen tuman RNA
+definition: Lyhytikäinen ja suurimolekyylinen lähettiRNA:n esiaste.
+abbrev: hnRNA
+id: heterogeneous nuclear RNA
+
+english: Markov chain Monter Carlo method
+finnish: Markovin ketju Monte Carlo –menetelmä
+finnish: MCMC-menetelmä
+definition: Markovin ketjujen simulointiin perustuva Monte Carlo -menetelmä
+abbrev: MCMC method
+id: Markov chain Monter Carlo method
+
+english: operon
+finnish: operoni
+definition: Bakteerien geenitoiminnan yksikkö, johon kuuluu promoottori, operaattori, sekä yksi tai useampia rakennegeenejä.
+id: operon
+
+english: data reduction
+finnish: datan tiivistys
+finnish: aineiston tiivistys
+id: data reduction
+
+english: fluorescence in situ hybridization
+definition: Kudos- tai soluvalmisteille käytettävä hybridisaatioanalyysimenetelmä, jossa käytetään fluoresoivia merkkiaineita eli leimoja.
+see-also: graph theory
+abbrev: FISH
+id: fluorescence in situ hybridization
+
+english: meta genome
+finnish: metagenomi
+definition: Sekapopulaation (tyypillisesti mikrobeita) genomien sekvensointi samanaikaisesti ilman lajien eristämistä.
+id: meta genome
+
+english: codominance
+finnish: kodominanssi
+definition: Periytymistapa, jossa molemmat alleelit ilmenevät fenotyypissä.
+id: codominance
+
+english: bias
+finnish: harha
+id: bias
+
+english: cap site
+definition: lähettiRNA:n 5'-pää. Kohta, johon cap-rakenne liitetään, merkitään usein geeniin +1:llä.
+id: cap site
+
+english: expression profile
+finnish: ilmentymisprofiili
+definition: Geeni(e)n ilmentymistieto eri biologisissa tilanteissa.
+id: expression profile
+
+english: topoisomerase
+finnish: topoisomeraasi
+definition: Entsyymi, joka muuttaa DNA:n kolmiulotteista muotoa vaikuttamalla superkierteisyyteen (supercoiling) katkaisemalla DNA:n toisen tai molemmat juosteet.
+id: topoisomerase
+
+english: exonuclease
+finnish: eksonukleaasi
+definition: Nukleiinihappojuostetta päistä hajottava entsyymi.
+id: exonuclease
+
+english: complete linkage clustering
+finnish: täydellinen sidosklusterointimenetelmä
+finnish: kauimmaisen naapurin menetelmä
+id: complete linkage clustering
+
+english: dendrogram
+finnish: dendrogrammi
+finnish: puukaavio
+definition: Mikä tahansa puumainen kaavio, joka kuvaa yksikköjen - kuten organismien - välisiä suhteita. Esim. sukupuu.
+id: dendrogram
+
+english: heteroduplex analysis (mismatch analysis)
+finnish: heterodupleksianalyysi
+definition: Eri alkuperää olevien DNA-juosteiden annetaan liittyä toisiinsa heterodupleksiksi, minkä jälkeen erot kartoitetaan. Kartoitusmenetelmiä on useita.
+id: heteroduplex analysis (mismatch analysis)
+
+english: linkage
+finnish: kytkentä
+definition: Eri lokusten alleelit voivat periytyä yhdessä, jos ne sijaitsevat samassa kromosomissa. Etäisyyden mittana käytetään lokusten välistä rekombinaatiotaajuutta. Kytkentää hyödynnetään esim. geenikarttojen teossa.
+id: linkage
+
+english: Viterbi-agorithm
+finnish: Viterbin algoritmi
+definition: Laskee todennäköisimmän polun kätketyn Markovin mallin läpi. Viterbin alogritmia käytetään kätkettyjen Markovin mallien yhteydessä parhaimman sekvenssirinnastuksen etsintään. Algoritmi muistuttaa sekä rakenteeltaan, että käytöltään paljolti dynaamisen optimoinnin (Needlemanin ja Wunschin algoritmi) käyttöä pisteytysmatriisimenetelmien yhteydessä.
+id: Viterbi-agorithm
+
+english: in vitro
+finnish: koeputkessa
+definition: Toimenpide, joka tehdään keinotekoisissa olosuhteissa, esim. koeputkessa tai kasvatusalustalla.
+id: in vitro
+
+english: chromatin
+finnish: kromatiini
+definition: Kromosomin pakkautunut DNA-rihma histoniproteiineineen. (Mikroskooppisesti: tiheästi pakkautunut heterokromatiini ja löysempi eukromatiini).
+id: chromatin
+
+english: monogenic disorder
+finnish: monogeeninen
+finnish: yhden geenin sairaus
+definition: Mutaatiot yhdessä geenissä johtavat sairauden ilmenemiseen.
+id: monogenic disorder
+
+english: directed evolution
+finnish: suunnattu evoluutio
+definition: Koejärjestely jossa evoluutiota pakotetaan tiettyyn suuntaan seulonnan avulla.
+id: directed evolution
+
+english: proteome
+finnish: proteomi
+definition: Eliön tai solun tuottamien proteiinien kokonaisuus.
+id: proteome
+
+english: termination factor
+finnish: lopetustekijä
+definition: Proteiini, joka vaikuttaa transkription päätekohdan tunnistamiseen RNA-synteesissä.
+id: termination factor
+
+english: hydropathy
+finnish: hydropaattisuus
+definition: Vesihakuisuuden ja -pakoisuuden yleistermi.
+id: hydropathy
+
+english: nonparametric analysis
+finnish: ei-parametrinen analyysi
+definition: Tilastotieteessä: ei oleteta mitään aineistoa kuvaavien jakaumien muodosta.
+id: nonparametric analysis
+
+english: meta-analysis
+finnish: meta-analyysi
+definition: Aiempia tutkimuksia yhdistelemällä tehty tutkimus.
+id: meta-analysis
+
+english: Markov chain
+finnish: Markovin ketju
+definition: Stokastinen prosessi, jossa uusi tila riippuu vain edellisestä tilasta.
+id: Markov chain
+
+english: hybridization
+finnish: yhdistyminen
+finnish: hybridisaatio
+definition: 1. Tapahtuma, jossa kaksi vastakkaista nukleiinihappojuostetta liittyy yhteen. Käytetään geenitekniikassa nukleiinihappojen tunnistusmenetelmänä. Voidaan käyttää diagnostiikassa tiettyjen DNA-jaksojen osoittamiseen näytteestä. 2. Risteytyminen. 3. Solujen yhdistäminen keinotekoisesti.
+see-also: probe
+id: hybridization
+
+english: multiplexing
+finnish: limitys
+definition: Usean yhdistetyn näytteen yhtäaikainen sekvensointi. Myös atk-termi.
+id: multiplexing
+
+english: inversion
+finnish: kääntymä
+definition: Kromosomin osa irtoaa alkuperäiseltä paikaltaan, kääntyy 180 astetta ja liittyy takaisin kromosomiin. Mutaatiotyyppi
+id: inversion
+
+english: helix-turn-helix (HTH) motif
+finnish: kierre-käännös-kierre -motiivi
+definition: Kaksi amfipaattista α-kierrettä, joita erottaa lyhyt β-käännös. Transkriptiotekijöihin liittyvä motiivi, joka tunnistaa spesifisiä DNA-sekvenssejä ja sitoutuu niihin.
+id: helix-turn-helix (HTH) motif
+
+english: amphipathic
+finnish: amfipaattinen
+definition: Molekyyli tai sen osa on amfipaattinen, mikäli sen pinnalla on selkeästi erillisiä vesihakuisia ja vesipakoisia alueita.
+id: amphipathic
+
+english: profile alignment
+finnish: profiilirinnastus
+definition: Sekvenssirinnastus, jossa pisteytysmatriisin sijasta tai lisäksi käytetään paikkakohtaista pisteytysmatriisia eli profiilia. Yleensä profiili tehdään tunnetun monen sekvenssin rinnastuksen perusteella. Profiilirinnastuksessa voidaan pisteytysmatriisiin perustuvaa rinnastusta paremmin ottaa huomioon tietylle sekvenssiperheelle tyypilliset piirteet.
+id: profile alignment
+
+english: monocistronic mRNA
+definition: lähettiRNA, joka translaatiossa tuottaa vain yhden polypeptidiketjun.
+id: monocistronic mRNA
+
+english: heuristic
+finnish: heuristinen
+finnish: kokemusperäinen
+definition: Algoritmien yhteydessä heuristisella menetelmällä tarkoitetaan kokemusperäistä ja/tai oletuksiin perustuvaa menetelmää.
+id: heuristic
+
+english: nearest-neighbor clustering
+finnish: lähimmän naapurin klusterointimenetelmä
+id: nearest-neighbor clustering
+
+english: mutation
+finnish: mutaatio
+finnish: muuntuma
+definition: Organismin DNA:n emäsjärjestyksen muuttuminen
+id: mutation
+
+english: Hopp-Woods
+definition: Yksi proteiinien hydropaattisuuden ennustusmenetelmistä.
+id: Hopp-Woods
+
+english: primer
+finnish: aluke
+definition: Lyhyt polynukleotidiketju, jota käytetään käynnistämään DNA:n kahdentuminen.
+id: primer
+
+english: anticodon
+finnish: antikodoni
+definition: Siirtäjä-RNA:n (tRNA:n) kolmen peräkkäisen kodonille vastakkaisen eli komplementaarisen nukleotidin muodostama tripletti, joka koodaa yhtä aminohappoa. Antikodoni tunnistaa kodonin, mikä mahdollistaa aminohappojen sijoittamisen oikealle kohdalle peptidiketjussa.
+id: anticodon
+
+english: genome
+finnish: perimä
+finnish: genomi
+definition: Eliön tai solun kromosomien sisältämä perinnöllinen informaatio.
+id: genome
+
+english: molecular dynamics
+finnish: molekyylidynamiikka
+definition: Simulointimenetelmä, jossa molekyylien liikettä seurataan ajan funktiona. Yleensä laskennassa käytetään klassisen mekaniikan liikeyhtälöitä.
+id: molecular dynamics
+
+english: copy number variation
+finnish: kopiolukuvariaatio
+finnish: kopiolukumuutos
+id: copy number variation
+
+english: trait
+definition: Perinnöllisyystieteessä: mikä tahansa geneettisesti määräytyvä ominaisuus.
+id: trait
+
+english: exon
+finnish: eksoni
+definition: Aitotumallisen geenin proteiinia koodaava osa, joita voi olla geenissä useita. Eksoneita on myös aitotumallisten viruksissa. Eksonien välisiä osia kutsutaan introneiksi.
+id: exon
+
+english: non-redundant database
+finnish: ei-päällekkäinen tietokanta
+definition: Esim. NCBI:n nr-tietokannasta on poistettu identtiset sekvenssikopiot
+id: non-redundant database
+
+english: hydrophilicity
+finnish: vesihakuisuus
+finnish: hydrofiilisyys
+id: hydrophilicity
+
+english: overfitting
+finnish: ylisovittaminen
+id: overfitting
+
+english: initiator tRNA
+finnish: aloitus-tRNA
+definition: Aminohapposynteesin aloittava tRNA.
+id: initiator tRNA
+
+english: chaperone
+finnish: kaperoni
+definition: Proteiini, joka avustaa toisen proteiinin laskostumista.
+id: chaperone
+
+english: hydrophilic residue
+finnish: vesihakuinen aminohappo
+id: hydrophilic residue
+
+english: informed consent
+finnish: tietoinen suostumus
+definition: Yksilön antama lupa käyttää geneettistä ja muuta tietoa tutkimuksessa.
+id: informed consent
+
+english: superfamily
+finnish: superperhe
+definition: Proteiiniryhmä, jolla on yhteisiä piirteitä, esim. immunoglobuliinit.
+id: superfamily
+
+english: assembly
+finnish: kokoaminen
+definition: DNA-sekvenssin kokoaminen päällekkäin menevistä sekvenssijaksoista tai -fragmenteista.
+id: assembly
+
+english: downstream
+finnish: alavirran puoleinen
+finnish: 
+definition: 5'-3' -suuntaan etenevä, 3'-puolella sijaitseva; proteiineissa karboksiterminaalipään puoleinen.
+id: downstream
+
+english: molecular mechanics
+finnish: molekyylimekaniikka
+definition: Menetelmä molekyylien rakenteen ja dynamiikan laskemiseen. Yleisnimitys laskennallisille menetelmille, joissa tutkitaan molekyylin avaruusrakenteen muutoksien vaikutusta potentiaalienergiaan. Yleisimmin käytetty molekyylimekaaninen tehtävä on voimakenttään perustuva komiulotteisen rakenteen optimointi.
+id: molecular mechanics
+
+english: lead compound
+finnish: johtoyhdiste
+definition: Lupaava lääkeaineen kantayhdiste.
+id: lead compound
+
+english: Chou-Fasman analysis
+finnish: Choun ja Fasmanin analyysi
+definition: Yksi proteiinien sekundäärirakenteen ennustusmenetelmistä.
+id: Chou-Fasman analysis
+
+english: parametric analysis
+finnish: parametrinen analyysi
+definition: Tilastollinen menetelmä, joka tekee oletuksia populaation jakaumasta tarkastellun ominaisuuden suhteen.
+id: parametric analysis
+
+english: differential display
+definition: lähettiRNA-populaatioista RT-PCR:llä muodostettu kokoelma eri pituisia DNA-fragmentteja, jotka sekvensointigeelissä eroteltuna osoittavat samankaltaisesti tai eri tavoin ilmeneviä geenejä.
+abbrev: DD
+id: differential display
+
+english: kilobasepair
+see-also: kilobase
+abbrev: kbp
+id: kilobasepair
+
+english: genetic counseling
+finnish: geneettinen neuvonta.
+id: genetic counseling
+
+english: double-stranded RNA
+finnish: kaksijuosteinen (-nauhainen
+finnish: -säikeinen) RNA
+abbrev: dsRNA
+id: double-stranded RNA
+
+english: genetic engineering
+finnish: geenitekniikka
+id: genetic engineering
+
+english: cap
+definition: Kemiallinen rakenne, joka liitetään aitotumallisten esi-lähettiRNA:n 5'-päähän transkription jälkeen. Modifioitu guanosiinitrifosfaatti-7-metyyliguanosiini, joka on liittynyt 5'-5' trifosfaattisidoksella lähettiRNA:n 5'-päähän.
+id: cap
+
+english: transversion
+finnish: transversio
+definition: Pistemutaatio, jossa puriiniryhmä korvautuu pyrimidiiniryhmällä tai päinvastoin.
+see-also: transition
+id: transversion
+
+english: genomics
+finnish: genomiikka
+definition: Genominlaajuinen tutkimus.
+id: genomics
+
+english: intron
+finnish: introni
+definition: Geeninsisäinen eksonien välissä oleva ei-ilmentyvä DNA-alue. Introni kopioidaan RNA:ksi, mutta poistetaan siitä ennen proteiinisynteesiä.
+see-also: exon
+see-also: splicing
+id: intron
+
+english: terminator codon
+finnish: lopetuskodoni
+definition: Emäskolmikko, joka toimii RNA-ketjussa proteiinisynteesin lopetuskohdan merkkinä. Lopetuskodoneita ovat UAA, UAG, UGA.
+id: terminator codon
+
+english: topology
+finnish: topologia
+definition: Muoto, muoto-oppi.
+id: topology
+
+english: polymorphism
+finnish: monimuotoisuus
+finnish: vaihtelu
+finnish: polymorfismi
+finnish: polymorfia
+definition: Populaatiossa on kaksi tai useampia ilmiasuja (saman geenin suhteen), joita ei voi selittää pelkästään mutaatioilla.
+id: polymorphism
+
+english: nucleoside
+finnish: nukleosidi
+definition: Nukleiinihapon ja nukleotidin osa. Puriini- tai pyrimidiiniemäs + pentoosisokeri.
+id: nucleoside
+
+english: triple helix
+finnish: kolmoiskierre
+definition: Esiintyy mm. kollageenirakenteissa. Myös DNA:n harvinainen muoto.
+id: triple helix
+
+english: Metropolis algorithm
+finnish: Metropolis-algoritmi
+definition: Satunnaisuutta käyttävä optimointitehtävien ratkaisumenetelmä.
+id: Metropolis algorithm
+
+english: Minimum Evolution
+finnish: minimievoluutio
+definition: Menetelmä, joka etsii lyhimmän etäisyysehdot täyttävän puukaavion.
+abbrev: ME
+id: Minimum Evolution
+
+english: inborn error
+finnish: synnynnäinen virhe
+id: inborn error
+
+english: folding
+finnish: laskostuminen
+finnish: poimuttuminen
+definition: Prosessi, jossa proteiinin tai muun makromolekyylin kolmiulotteinen rakenne hakeutuu sille ominaiseen muotoon.
+id: folding
+
+english: single-stranded RNA
+finnish: yksijuosteinen (-nauhainen) RNA
+abbrev: ssRNA
+id: single-stranded RNA
+
+english: duplication
+finnish: (kromosomin osan) kahdentuminen
+definition: Kromosomin osan kahdentuminen. Mutaatiotyyppi.
+id: duplication
+
+english: fusion protein
+finnish: fuusioproteiini
+definition: Geenien yhdistämisen seurauksena syntynyt kimeerinen proteiini
+id: fusion protein
+
+english: machine learning
+finnish: koneoppiminen
+id: machine learning
+
+english: puckering
+finnish: taipuminen
+finnish: rypistyminen
+definition: Molekyylirakenteen taipuminen pois tasomaisesta rakenteesta.
+id: puckering
+
+english: Megabase
+definition: Miljoona emästä. Nukleotidisekvenssin pituuden mittayksikkö.
+abbrev: Mb
+id: Megabase
+
+english: double-stranded
+finnish: kaksijuosteinen (-nauhainen
+finnish: -säikeinen)
+definition: Nukleiinihapporakenne, joka muodostuu kahdesta emäspariutuneesta vastinjuosteesta.
+id: double-stranded
+
+english: Greek key motif
+finnish: Greek kay -motiivi
+definition: beta-säikeiden muodostama rakenteellinen motiivi.
+see-also: Eulerian path
+see-also: Hamiltonian path
+id: Greek key motif
+
+english: genetic screening
+finnish: geneettinen seulonta
+id: genetic screening
+
+english: variable number tandem repeat
+definition: Polymorfista satellitti-DNA:ta. Koostuu vaihtelevasta määrästä DNA-toistojaksoja.
+abbrev: VNTR
+id: variable number tandem repeat
+
+english: comparative genomics
+finnish: vertaileva genomiikka
+definition: Genomien ja niiden osien vertailu
+id: comparative genomics
+
+english: genotype
+finnish: genotyyppi
+definition: Solun tai yksilön geneettinen kokonaisuus.
+see-also: phenotype
+id: genotype
+
+english: sum of pairs score
+finnish: parisummapisteytys
+definition: Monen sekvenssin rinnastuksessa käytettävä pisteytysmenetelmä, jossa sarakkeen pistemäärä lasketaan kaikkien sarakkeessa olevien emäs/aminohappoparien parittaisten vertailujen pisteytysten summana. Esim. kolmen sekvenssin, A B C, tapauksessa parisummapisteytys on (A+B)+(A+C)+(C+B).
+id: sum of pairs score
+
+english: knock-out
+finnish: poistogeeninen
+definition: Eliö, jonka joku geeni on poistettu toiminnasta.
+id: knock-out
+
+english: comparative genomic hybridization
+finnish: vertaileva genominen hybridisaatio
+definition: Kopiolukumuutosten tutkimusmenetelmä.
+id: comparative genomic hybridization
+
+english: secondary structure
+finnish: sekundäärirakenne
+definition: Proteiinissa paikallisesti esiintyvät säännölliset kolmiulotteiset rakenteet. Yleisimmät sekundäärirakenteet ovat alfa-kierre ja beta-säie.
+id: secondary structure
+
+english: Z-DNA
+finnish: Z-DNA
+definition: DNA:n kolmas tunnettu rakennemuoto. Z-DNA:n kiertymissuunta on vastakkaissuuntainen (vasenkätinen kiertyminen) kuin A- ja B-DNA:lla (oikeakätinen kiertyminen). Toinen merkittävä ero A- ja B-DNA:han on juosteen fosfaattityhmien mutkitteleva siksak-rakenne (tästä nimitys Z-DNA).
+id: Z-DNA
+
+english: complementary DNA
+finnish: komplementaarinen DNA
+finnish: vastakkainen DNA
+definition: DNA-juoste, joka on syntetisoitu käyttäen mallina RNA:ta.
+abbrev: cDNA
+id: complementary DNA
+
+english: exome
+finnish: eksomi
+definition: Eksoneiden kokonaisuus transkriptomissa.
+id: exome
+
+english: cosmid
+finnish: kosmidi
+definition: Kantaja (vektori), joka on tehty yhdistämällä lambda-faagin DNA:ta bakteerin plasmidiin. Käytetään usein pitkien DNA-fragmenttien kloonaamisessa.
+id: cosmid
+
+english: directed acyclic graph
+finnish: suunnatty asyklinen verkko
+id: directed acyclic graph
+
+english: ontology
+finnish: ontologia
+definition: Tietämysrakenne joka mallittaa sovellusalueen käsitteitä ja niiden välisiä suhteita.
+id: ontology
+
+english: TATA-box
+finnish: TATA-sekvenssi
+definition: Useista geeneistä löytyvä transkription aloituskohdan tunnistukseen liittyvä sekvenssikohta. TATA-jakson konsensussekvenssi on 5'- TATAAAA-3' ja se sijaitsee noin 25 nukleotidia ennen transkription aloituskohtaa.
+id: TATA-box
+
+english: isozyme
+finnish: isoentsyymi
+definition: Sekvenssiltään erilaiset entsyymit , jotka katalysoivat samaa reaktiota.
+id: isozyme
+
+english: File Transport Protocol
+definition: Yleinen tiedostojen siirtokäytäntö tietokoneiden välillä.
+abbrev: FTP
+id: File Transport Protocol
+
+english: genetic risk
+finnish: geneettinen riski
+definition: Mahdollisuus jonkin ominaisuuden, yleensä sairauden, ilmenemiseen.
+id: genetic risk
+
+english: chip (oligonucleotide array)
+finnish: geenilastu
+finnish: DNA-siru
+definition: Lasi- tai piilevy, tai kalvo, jonka pinnalle on syntetisoitu tai sidottu DNA-tai RNA -molekyylejä (geenien osia tai oligonukleotideja). Käytetään esimerkiksi geenien ilmentymisen analysoimisessa.
+see-also: DNA microarray
+id: chip (oligonucleotide array)
+
+english: untranslated region
+finnish: transloitumaton alue
+definition: cDNA:n ne osat, jotka eivät ilmenny proteiiniksi.
+abbrev: UTR
+id: untranslated region
+
+english: de novo
+finnish: uudelleen
+finnish: alusta
+definition: Synteesi yksinkertaisista rakennekomponenteista lähtien.
+id: de novo
+
+english: extinction
+finnish: sukupuutto
+id: extinction
+
+english: Point Accepted Mutation
+abbrev: PAM
+id: Point Accepted Mutation
+
+english: A-DNA
+finnish: A-DNA
+definition: B-DNA:sta dehydraation kautta syntynyt rakennemuoto, jossa on 11 emäsparia/kierre.
+see-also: B-DNA
+see-also: Z-DNA
+id: A-DNA
+
+english: single-gene disorder
+definition: Tauti tai tila, jonka aiheuttaa yksi geeni.
+id: single-gene disorder
+
+english: homology
+finnish: homologia
+definition: Evolutiivinen samankaltaisuus, joka perustuu yhteiseen kantamuotoon.
+id: homology
+
+english: denaturation
+finnish: denaturoituminen
+definition: Nukleiinihappojen vastinjuosteiden irtautuminen emäspariutumisen purkautuessa, tai proteiinien kolmiulotteisen rakenteen avautuminen ulkoisten tekijöiden vaikutuksesta (lämpötila, pH, jne.).
+id: denaturation
+
+english: carrier
+finnish: kantaja
+definition: 1. Taudinkantaja, yksilö, joka ei itse sairasta tautia, mutta voi välittää sen aiheuttajaa (bakteeria, virusta) muihin yksilöihin. 2. Heterotsygoottinen yksilö, jolla on kromosomistossaan peittyvä geeni (esim. tautia aiheuttava). 3. Kuljettava aine, kantaja-aine, vektori.
+id: carrier
+
+english: nuclear localization signal
+finnish: tumaanohjaussignaali
+definition: Aitotumallisissa tumaan kuljetettavien proteiinien signaalina toimiva peptidisekvenssi.
+id: nuclear localization signal
+
+english: recombination
+finnish: rekombinaatio
+finnish: uudelleenyhdistely
+definition: Tapahtuma, jossa perintötekijöiltään erilaiset (yhden tai useamman geenin suhteen) solut tai yksilöt tuottavat vanhempiin nähden uudentyyppisen jälkeläisen.
+id: recombination
+
+english: evolutionary distance
+finnish: evoluutioetäisyys
+definition: Taksonien väliset erot esim. molekyyleissä ovat tarkasteltavissa stokastisin menetelmin, joiden avulla kullekin taksoniparille saadaan evolutiivista etäisyyttä kuvaava tunnusluku.
+id: evolutionary distance
+
+english: dominant
+finnish: vallitseva
+finnish: dominantti
+definition: Alleeli joka periytyy yksinkertaisenakin.
+id: dominant
+
+english: paralog(ue)
+finnish: paralogi
+id: paralog(ue)
+
+english: Self Organizing Map
+finnish: Itseorganisoituva kartta
+definition: Yksi hermoverkkomenetelmien sovellus.
+abbrev: SOM
+id: Self Organizing Map
+
+english: homozygosity
+finnish: homotsygoottisuus
+definition: Tila, jossa lokusten alleelit vastinkromosomeissa ovat samanlaiset.
+see-also: heterozygosity
+id: homozygosity
+
+english: spliceosome
+finnish: spliseosomi
+definition: Proteiini/RNA-kompleksi, joka osallistuu intronien poistoon RNA:sta.
+id: spliceosome
+
+english: β-hairpin
+finnish: hiusneularakenne
+definition: Proteiinin sekundäärirakenne, joka koostuu kahdesta vastakkaissuuntaisesta β-säikeestä ja niitä yhdistävästä silmukasta.
+id: β-hairpin
+
+english: genetic predisposition
+finnish: geneettinen alttius
+id: genetic predisposition
+
+english: furthest neighbor method
+finnish: kauimman naapurin menetelmä
+id: furthest neighbor method
+
+english: quartet-puzzling
+definition: Heuristinen menetelmä, jonka avulla suurimman uskottavuuden menetelmää voidaan soveltaa suurillekin aineistoille. Menetelmässä aineistosta määritetään suurinta uskottavuutta vastaavat puut kaikille mahdollisille neljän taksonin ryhmille, joista parhaat yhdistetään.
+id: quartet-puzzling
+
+english: in frame
+finnish: lukukehyksessä
+finnish: lukukehyksen säilyttävä
+id: in frame
+
+english: molecular modeling
+finnish: molekyylimallitus
+definition: Molekyylin avaruusrakenteen tutkimus tai ennustus rakennemallien avulla. Tarkoittaa yleensä tietokoneavusteista molekyylien kolmiulotteisten mallien käsittelyä.
+id: molecular modeling
+
+english: initiation codon
+finnish: aloituskodoni
+definition: lähettiRNA:n emäskolmikko (yleensä 5'-AUG), josta proteiinisynteesi alkaa.
+id: initiation codon
+
+english: coding strand
+finnish: koodaava juoste
+definition: Genomisen DNA:n juoste, jonka sekvenssi kopioituu lähettiRNA:han. Sekvenssiä julkaistaessa esitettävä emäsjärjestys.
+id: coding strand
+
+english: jackknife method
+finnish: jackknife-menetelmä
+definition: Havaitusta muodostetaan uusia otoksia jättämällä vuoron perään i:nes havainto pois alkuperäisestä otoksesta. Menetelmän avulla voidaan estimoida jonkin tuntemattoman parametrin hajontaa.
+id: jackknife method
+
+english: blunt ended
+definition: Kaksinauhaisen DNA:n pää, jossa kumpikin nauha on yhtä pitkä.
+id: blunt ended
+
+english: autosome
+finnish: autosomi
+definition: Muu kuin sukupuolikromosomi.
+id: autosome
+
+english: karyotype
+finnish: karyotyyppi
+definition: Solun tai organismin kaikki kromosomit, erityisesti mitoottisista soluista valokuvattujen ja pareittain rakenteen tai lukumäärän perusteella järjestettyjen kromosomien kokonaisuus.
+id: karyotype
+
+english: multifactorial disease
+finnish: monitekijäinen sairaus
+definition: Tila, jonka syntyyn vaikuttaa vähintään kaksi geeniä ja ympäristö.
+see-also: multigenic disorder or disease
+see-also: complex disease
+id: multifactorial disease
+
+english: restriction map
+finnish: restriktiokartta
+definition: Kaavio, joka osoittaa restriktioentsyymien tunnistuskohtien sijainnin DNA:ssa.
+id: restriction map
+
+english: zygote
+finnish: tsygootti
+definition: Kahden sukusolun yhdistymisessä syntyvä solu; hedelmöitynyt munasolu.
+id: zygote
+
+english: expressed sequence tag
+finnish: ilmenevän geenin osa
+definition: EST-sekvenssi on solun tietyssä tilassa ilmenevän geenin satunnaisesti ja usein vain osittain sekvensoitu cDNA-klooni.
+abbrev: EST
+id: expressed sequence tag
+
+english: naked DNA
+finnish: paljas DNA
+definition: Puhdas, proteiineista vapaa eristetty DNA. 
+id: naked DNA
+
+english: phylogeny
+finnish: fylogenia
+definition: Taksonin tai muun ryhmän kehityshistoria.
+id: phylogeny
+
+english: locus (pl. loci)
+finnish: lokus
+definition: Geenin paikka kromosomissa tai kromosomikartassa.
+id: locus (pl. loci)
+
+english: genetic marker
+finnish: geenimerkki
+definition: Geneettinen ero, jota käytetään hyväksi geneettistä rekombinaatiota tutkittaessa. Geenikarttaan liittyvä ominaisuus (esim. perinnöllinen sairaus), jota vastaavan geneettisen rakenteen sijainti kromosomissa tunnetaan.
+see-also: marker
+id: genetic marker
+
+english: alternative splicing
+finnish: vaihtoehtoinen silmukointi
+definition: Proteiinituotannon säätely lähettiRNA:n prosessoinnilla. Eksonien koodaamien lähettiRNA-sekvenssien liittäminen toisiinsa vaihtoehtoisista kohdista saa aikaan erilaisten proteiinien tuotannon, tai lähettiRNA:n, jota ei transloida.
+id: alternative splicing
+
+english: mutagen
+finnish: mutageeni
+definition: Variaatioita aiheuttava aine, säteily tai muu tekijä.
+id: mutagen
+
+english: nucleic acid
+finnish: nukleiinihappo
+definition: DNA ja RNA ovat nukleotideista rakentuvia nukleiinihappoja.
+id: nucleic acid
+
+english: degeneracy
+finnish: degeneroituneisuus
+definition: Molekyylibiologiassa: Useimpia aminohappoja voi koodata useampi kuin yksi kodoni eli samaa aminohappoa voi vastata useampi kuin yksi nukleotidisekvenssi. Aminohapposekvenssistä ei välttämättä selviä alkuperäinen nukleotidisekvenssi, mutta nukleotidisekvenssi voidaan yksiselitteisesti kääntää aminohapposekvenssiksi. Tästä johtuen geneettinen koodi voidaan luokitella degeneroituneeksi koodiksi.
+id: degeneracy
+
+english: operator
+finnish: operaattori
+definition: DNA-alue, johon sitoutumalla estäjäproteiini estää transkription aloittamisen lähellä sijaitsevasta promoottorista.
+id: operator
+
+english: Z-value
+see-also: Z-score
+id: Z-value
+
+english: anticodon arm
+finnish: antikodonisilmukka
+definition: tRNA:n antikodonin sisältävä osa.
+id: anticodon arm
+
+english: post-transcriptional modification
+finnish: transkription jälkeinen muokkaaminen
+definition: Transkriptiossa syntyneen RNA:n rakenteeseen ennen translaatiota tehtävät muutokset. Esimerkiksi intronialueiden poisto, silmukointi (pujonta).
+id: post-transcriptional modification
+
+english: double-stranded DNA
+finnish: kaksijuosteinen (-nauhainen
+finnish: -säikeinen) DNA
+abbrev: dsDNA
+id: double-stranded DNA
+
+english: phylogram
+finnish: fylogrammi
+definition: Taksonin kehityshistoriaa kuvaava kaavio.
+id: phylogram
+
+english: taxon
+finnish: taksoni
+definition: Mikä tahansa eliöluokittelun ryhmä.
+id: taxon
+
+english: evolutionary tree
+finnish: evoluutiopuu
+definition: Puukaavio, jolla esitetään taksonien evoluutioetäisyyttä.
+id: evolutionary tree
+
+english: pseudogene
+finnish: pseudogeeni
+finnish: valegeeni
+definition: Ilmentymätön DNA-jakso, jonka emäsjärjestys muistuttaa jonkin geenin emäsjärjestystä.
+id: pseudogene
+
+english: restriction endonuclease
+finnish: restriktioentsyymi
+finnish: restriktioendonukleaasi
+definition: Bakterofageja bakteereissa pilkkovia entsyymejä. Restriktioentsyymit tunnistavat tietyn, yleensä palindromisen, DNA-sekvenssikohdan ja katkaisevat kaksijuosteisen DNA:n tästä kohdasta. Käytetään yleisesti molekyylibiologisissa tekniikoissa.
+id: restriction endonuclease
+
+english: satellite DNA
+finnish: satelliitti-DNA
+definition: DNA-sekvenssin kohta, joka poikkeaa huomattavasti ympäristöstään yleensä tiheästi toistuvan sekvenssijakson johdosta ja jonka tehtävää ei tunneta.
+id: satellite DNA
+
+english: Kyte-Doolittle
+definition: Algoritmi aminohapposekvenssin hydropaattisuuden laskemiseen.
+id: Kyte-Doolittle
+
+english: hydrophobic cluster analysis
+finnish: hydrofobinen klusterianalyysi
+definition: Ennustaa hydropaattisuutta ja sekundäärirakenteita.
+abbrev: HCA
+id: hydrophobic cluster analysis
+
+english: bacterial artificial chromosome
+finnish: keinotekoinen bakteerikromosomi
+definition: Molekyylibiologiassa käytetty kantaja (vektori).
+abbrev: BAC
+id: bacterial artificial chromosome
+
+english: site-directed mutagenesis
+finnish: kohdennettu mutageneesi
+definition: Yleisnimitys laboratoriomenetelmille, joilla DNA-sekvenssiin tehdään haluttuun kohtaan yksittäisen tai useamman emäksen muutos.
+id: site-directed mutagenesis
+
+english: translation
+finnish: translaatio
+finnish: proteiinisynteesi
+definition: Transkription jälkeinen tapahtuma, jossa lähettiRNA:n emäsjärjestys käännetään proteiinin aminohappojärjestykseksi.
+id: translation
+
+english: telomere
+finnish: telomeeri
+definition: Kromosomin pää.
+id: telomere
+
+english: peptide bond
+finnish: peptidisidos
+definition: Kovalenttinen sidos, jolla aminohapon pääketjun karboksyyliryhmä liittyy toisen aminohapon aminoryhmään.
+id: peptide bond
+
+english: distance geometry
+finnish: etäisyysgeometria
+definition: Molekyylien rakennemäärittelyssä käytettävä laskennallinen menetelmä. Menetelmässä määritetään joukko atomien välisten etäisyyksien välisiä raja-arvoja, joiden perusteella luodaan molekyylin rakennemalleja. Käytetään etenkin NMR-spektroskopian yhteydessä.
+id: distance geometry
+
+english: single-stranded DNA
+finnish: yksijuosteinen (-nauhainen) DNA
+abbrev: ssDNA
+id: single-stranded DNA
+
+english: acceptor-(3')-splice site
+finnish: akseptori-3'-silmukointikohta
+id: acceptor-(3')-splice site
+
+english: combinatorial chemistry
+finnish: kombinatorinen kemia
+finnish: yhdistelykemia
+finnish: kombikemia
+definition: Kemiallinen prosessi, missä joukko lahtöaineita reagoi toistensa kanssa tuottaen suuren määrän reaktiotuotteita (molekyylikirjasto). Käytetään erityistesi lääketeollisuudessa johtomolekyylien seulonnassa
+id: combinatorial chemistry
+
+english: entry
+finnish: merkintä
+finnish: tietue (tietokannassa)
+id: entry
+
+english: cDNA library
+finnish: cDNA-kirjasto
+definition: Kokoelma cDNA-molekyylejä, jotka on pakattu kantajaan (plasmidi, faagi).
+id: cDNA library
+
+english: microarray
+finnish: mikrosiru
+definition: Kiinteälle kantajalle sidotut koettimet sitoutuvat vastinmolekyyleihin. Mikrosiruja on kehitetty mm. geeneille, RNA- ja proteiinimolekyylien määrien ja suhteiden tutkimista varten.
+id: microarray
+
+english: scoring matrix
+finnish: pisteytysmatriisi
+definition: Taulukko, jolla paikasta riippumattomissa sekvenssirinnastusmenetelmissä määritetään eri nukleotidi- tai aminohappoyhdistelmien vaikutus rinnastuksen laatua tai todennäköisyyttä kuvaavaan pisteytykseen.
+see-also: Point Accepted Mutation
+see-also: Blocks Substitution Matrix
+id: scoring matrix
+
+english: genetic code
+finnish: geneettinen koodi
+definition: Kaava, jonka mukaan lähettiRNA:n emäskolmikot vastaavat translaation aloitusta, lopetusta tai tiettyjä aminohappoja. Tämän kaavan perusteella geeni ohjaa sitä vastaavan polypeptidin syntyä.
+id: genetic code
+
+english: masking
+finnish: peittäminen
+finnish: suodatus.
+definition: poistaa yksinkertaiset toistot ja homopolymeeriset jaksot sekvenssistä ennen tietokantahakua tai linjausta, jotta ne eivät antaisi vääriä positiivisia tuloksia ja häiritsisi hakua. Suodatusohjelmien (esim. SEG proteiineille ja DUST nukleiinihapoille) peittämät aminohapot esitetään usein rinnastuksissa X-kirjaimina ja emäkset N-kirjaimina
+id: masking
+
+english: contig
+finnish: jatkumo
+definition: Lyhyistä, osittain päällekkäisistä sekvensseistä yhdistelemällä muodostettu yhtenäinen sekvenssi.
+id: contig
+
+english: genome wide association study
+finnish: genominlaajuinen assosiaatiotutkimus
+abbrev: GWAS
+id: genome wide association study
+
+english: β-turn
+finnish: β-käännös
+definition: Proteiinin sekundäärirakenne, jossa peptidiketju kääntyy jyrkästi kolmen aminohapon matkalla. Vetysidos pitää käännöstä koossa. βa-käännöksiä tunnetaan useita eri tyyppejä.
+id: β-turn
+
+english: consanguineous
+finnish: verisukuinen
+id: consanguineous
+
+english: helix-coil transition
+finnish: kierteen purkautuminen
+definition: Nukleiinihappojen kaksoiskierteen tai proteiinien rakenteen purkautuminen esimerkiksi lämpötilan vaikutuksesta.
+id: helix-coil transition
+
+english: phenotype
+finnish: ilmiasu
+finnish: fenotyyppi
+definition: Yksilön ominaisuuksien kokonaisuus, joka syntyy genotyypin ja ympäristön vuorovaikutuksesta.
+id: phenotype
+
+english: Bayesian
+finnish: bayesilainen
+definition: Menetelmä, jossa käytetään Bayesin sääntöä.
+id: Bayesian
+
+english: sense-strand
+definition: kaksinauhaisen DNA:n koodaava juoste. Tässä juosteessa nukleotidijärjestys on sama kuin lähettiRNA:ssa.
+id: sense-strand
+
+english: silent mutation
+finnish: hiljainen mutaatio
+finnish: peittyvä mutaatio
+definition: DNA-muutos, joka ei näy geenin koodaaman proteiinin sekvenssissä.
+id: silent mutation
+
+english: gamete
+finnish: sukupuolisolu
+definition: Tavallisesti haploidit solut, jotka yhtyessään muodostavat tsygootin.
+id: gamete
+
+english: cluster
+finnish: ryhmä
+finnish: ryväs
+finnish: klusteri
+definition: Joukko samankaltaisia kohteita.
+id: cluster
+
+english: reading frame
+finnish: lukukehys
+definition: Kodonien rajakohtien ja lukusuunnan määrittely DNA-sekvenssissä. Koska DNA-sekvenssi voidaan jakaa kolmen emäksen mittaiseksi kodonisarjaksi kolmella tavalla kahteen eri suuntaan, on jokaisella DNA-sekvenssillä 6 mahdollista lukukehystä, joista yksi on translaatiossa käytetty lukukehys.
+id: reading frame
+
+english: minisatellite
+finnish: minisatelliitti
+definition: Noin 10-100 emästä pitkiä toistojaksoja, joiden määrä vaihtelee yksilöittäin. Yleensä lähellä kromosomin päätä. Voidaan käyttää merkkijaksona.
+id: minisatellite
+
+english: oncogene
+finnish: onkogeeni
+finnish: syöpägeeni
+definition: Mutatoitunut ja/tai yli-ilmennetty normaaligeenin versio eläinsolussa tai syöpää aiheuttavassa viruksessa. Sekoittaa solun normaalit kasvutoiminnot ja joko yksin tai yhdessä muiden muutosten kanssa saa aikaan pahanlaatuisen kasvaimen kehittymisen.
+id: oncogene
+
+english: naive Bayes classifier
+finnish: naiivi Bayes-luokittelija
+definition: Päätemuuttujaan vaikuttavat tekijät esitetään itsenäisinä, toisistaan riippumattomina
+id: naive Bayes classifier
+
+english: aneuploidy
+finnish: aneuploidia
+definition: kromosomistoltaan haploidisesta tai sen kerrannaisesta poikkeava.
+id: aneuploidy
+
+english: replicon
+finnish: replikoni
+finnish: replikaatioyksikkö
+definition: Perimän osa, joka pystyy kopioitumaan itsenäisesti. Nukleiinihappoketjun osa, joka kopioituu saman replikaation aloituskohdan ohjaamana. Esitumallisilla on kormosomissa yksi replikoni, aitotumallisilla useampia.
+id: replicon
+
+english: amber mutation
+finnish: amber-mutaatio
+definition: Lopetuskodoniin (UAG) johtava mutaatio.
+id: amber mutation
+
+english: overlapping genes
+finnish: päällekkäiset geenit
+definition: Erillisiä geenejä, joiden ilmennettävät alueet ovat osittain tai kokonaan päällekkäiset ja joita luetaan eri lukukehyksessä.
+id: overlapping genes
+
+english: germ line
+finnish: itulinja
+finnish: iturata
+definition: Sukusolujen syntyyn johtava solulinja.
+id: germ line
+
+english: messgenger RNA
+finnish: lähetti-RNA
+definition: Geenin DNA-juosteelle komplementaarinen yksijuosteinen RNA-molekyyli, joka syntyy transkriptiossa. LähettiRNA ohjaa proteiinisynteesiä ja määrää polypeptidin aminohappojärjestyksen.
+abbrev: mRNA
+id: messgenger RNA
+
+english: next generation sequencing
+definition: Teknologia nopeaan suurtehosekvensointiin
+id: next generation sequencing
+
+english: salt bridge
+finnish: suolasilta
+definition: Proteiinirakenteen sisäinen ionisidoksen kaltainen vuorovaikutus positiivisesti ja negatiivisesti varautuneen aminohapon välillä.
+id: salt bridge
+
+english: short interspersed repeat element
+finnish: lyhyt genominen toistojakso
+abbrev: SINE
+id: short interspersed repeat element
+
+english: point mutation
+finnish: pistemutaatio
+definition: Yhden nukleotidin muutos DNA-sekvenssissä. Käytetään yleisesti myös yhden aminohapon muutoksista.
+id: point mutation
+
+english: insertion
+finnish: lisäys
+definition: Yhden tai useamman DNA-nukleotidin tai aminohapon lisäys. Mutaatiotyyppi.
+id: insertion
+
+english: eukaryote (eucaryote)
+finnish: eukaryootti
+finnish: aitotumallinen
+definition: Eliö, jonka kromosomeilla on nukleosomirakenne ja jonka kromosomit ovat tumassa tumakotelon eristäminä solulimasta. Solulimassa on tehtäviltään erikoistuneita soluelimiä.
+id: eukaryote (eucaryote)
+
+english: trisomy
+finnish: trisomia
+definition: Perinnöllinen häiriö, jossa yksilöllä on ylimääräinen kromosomi.
+id: trisomy

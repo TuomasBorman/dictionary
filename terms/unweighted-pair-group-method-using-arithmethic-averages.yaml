@@ -1,0 +1,5 @@
+english:
+  - Unweighted Pair Group Method using Arithmetic Averages
+abbrev:
+  - UPGMA
+definition: Yksinkertainen puukaavion muodostusalgoritmi. Menetelmää on käytetty mm. geneettisiin etäisyyksiin perustuvassa fylogenetiikka-analyysissä.

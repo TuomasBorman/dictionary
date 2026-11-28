@@ -1,0 +1,6 @@
+english:
+  - template
+finnish:
+  - malli
+  - templaatti
+definition: 'Rakenne, joka ohjaa toisen rakenteen syntyä. Esimerkiksi nukleotidisekvenssi, joka ohjaa vastinnukleotideista muodostuvan nukleotidisekvenssin synteesiä. Molekyylimallituksessa: tunnettu rakenne, jonka pohjalta toinen rakenne mallitetaan.'

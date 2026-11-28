@@ -1,0 +1,63 @@
+# After every merge, re-run the bot for the other open submissions. Each one is rebuilt from the
+# newest dictionary, so two submissions that touch the same term never end up in a merge conflict.
+name: Refresh open submissions
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [closed]          # a rejected pull request also frees room for queued submissions
+    branches: [main]
+  schedule:
+    - cron: "*/30 * * * *"   # safety net: the queue drains even if nobody merges
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  pull-requests: read
+  issues: read
+  contents: read
+
+concurrency:
+  group: resync
+  cancel-in-progress: false
+
+jobs:
+  resync:
+    # a merge fires both `push` and `pull_request: closed`; fork pull requests never need a refresh
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          MAX_OPEN_BOT_PRS: ${{ vars.MAX_OPEN_BOT_PRS }}
+        run: |
+          # Only pull requests that now conflict, at most 10. GitHub computes mergeability lazily: right after a push it says
+          # UNKNOWN, so look again (up to 3 times, 20 s apart) while any pull request of this repository is still UNKNOWN.
+          for attempt in 1 2 3; do
+            unknown=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json mergeable,isCrossRepository --jq '[.[] | select(.isCrossRepository == false and .mergeable == "UNKNOWN")] | length')
+            [ "$unknown" = "0" ] && break
+            sleep 20
+          done
+          gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 100 --json headRefName,mergeable,isCrossRepository \
+            --jq '[.[] | select(.isCrossRepository == false and .mergeable == "CONFLICTING") | .headRefName][:10] | .[]' |
+          while read -r branch; do
+            n="${branch#submission/issue-}"
+            case "$branch" in submission/issue-*) ;; *) continue ;; esac
+            case "$n" in ''|*[!0-9]*) continue ;; esac
+            gh workflow run submission.yml --repo "$GITHUB_REPOSITORY" -f issue="$n" || true
+            sleep 2
+          done
+          # issues that were refused only because too many submissions were open: start the oldest ones again
+          open_prs=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 200 --json headRefName,isCrossRepository --jq '[.[] | select(.isCrossRepository == false and (.headRefName | startswith("submission/issue-")))] | length')
+          max="${MAX_OPEN_BOT_PRS:-50}"
+          case "$max" in ''|*[!0-9]*|0) max=50 ;; esac
+          room=$(( max - open_prs ))
+          [ "$room" -gt 10 ] && room=10          # at most 10 per merge: GitHub's API and Actions have rate limits
+          if [ "$room" -gt 0 ]; then
+            # oldest first (gh lists newest first, so take everything and sort before cutting)
+            gh issue list --repo "$GITHUB_REPOSITORY" --label queued --state open --limit 1000 --json number \
+              --jq "sort_by(.number) | .[:$room] | .[].number" |
+            while read -r n; do gh workflow run submission.yml --repo "$GITHUB_REPOSITORY" -f issue="$n" || true; sleep 2; done
+          fi

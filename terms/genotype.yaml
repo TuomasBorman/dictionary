@@ -1,0 +1,7 @@
+english:
+  - genotype
+finnish:
+  - genotyyppi
+definition: Solun tai yksilön geneettinen kokonaisuus.
+see_also:
+  - phenotype

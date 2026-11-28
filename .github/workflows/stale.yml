@@ -1,0 +1,47 @@
+# Submissions that need fixes and get no answer are closed politely after 5 weeks (21 + 14 days); long-queued ones after 74 days.
+name: Close stale submissions
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  stale:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@5bef64f19d7facfb25b37b414482c7164d639639  # v9
+        with:
+          only-labels: needs-changes
+          days-before-issue-stale: 21
+          days-before-issue-close: 14
+          days-before-pr-stale: -1
+          days-before-pr-close: -1
+          stale-issue-label: stale
+          stale-issue-message: >
+            Tässä ehdotuksessa on yhä korjattavaa. Muokkaa ehdotusta (⋯ → Edit), jos haluat jatkaa; muuten se suljetaan
+            14 päivän kuluttua. / This submission still needs fixes. Edit it (⋯ → Edit) if you want to continue;
+            otherwise it will be closed in 14 days.
+          close-issue-message: >
+            Suljettu, koska ehdotukseen ei tullut korjauksia. Voit avata sen uudelleen tai tehdä uuden ehdotuksen
+            milloin tahansa. / Closed because no fixes arrived. You can reopen it or submit a new suggestion any time.
+          close-issue-reason: not_planned
+      - uses: actions/stale@5bef64f19d7facfb25b37b414482c7164d639639  # v9
+        with:
+          only-labels: queued
+          days-before-issue-stale: 60
+          days-before-issue-close: 14
+          days-before-pr-stale: -1
+          days-before-pr-close: -1
+          stale-issue-label: stale
+          stale-issue-message: >
+            Tämä ehdotus on ollut jonossa pitkään. Muokkaa sitä (⋯ → Edit), jos haluat yhä jatkaa; muuten se suljetaan 14 päivän kuluttua. /
+            This submission has been queued for a long time. Edit it (⋯ → Edit) if you still want to continue; otherwise it is closed in 14 days.
+          close-issue-message: >
+            Suljettu, koska ehdotus ei päässyt käsittelyyn. Voit avata sen uudelleen tai tehdä uuden ehdotuksen. /
+            Closed because the submission could not be processed in time. You can reopen it or submit a new one.
+          close-issue-reason: not_planned

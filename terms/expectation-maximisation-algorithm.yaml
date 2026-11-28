@@ -1,0 +1,7 @@
+english:
+  - expectation maximisation algorithm
+finnish:
+  - odotuksen maksimointialgoritmi
+abbrev:
+  - EM algorithm
+definition: Yleinen menetelmä maksimaalisen samankaltaisuuden laskemiseen.

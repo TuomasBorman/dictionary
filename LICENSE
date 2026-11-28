@@ -1,0 +1,27 @@
+Finnish Bioinformatics Dictionary – licensing
+=============================================
+
+Dictionary content (everything in terms/ and the generated data files)
+-----------------------------------------------------------------------
+Copyright (c) Finnish Society for Bioinformatics and contributors.
+
+Licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). You are free to share and adapt the material for any purpose,
+provided you give appropriate credit. Full legal text: LICENSES/CC-BY-4.0.txt
+(https://creativecommons.org/licenses/by/4.0/legalcode)
+
+Suggested attribution:
+  "Bioinformatiikan sanakirja / Finnish Bioinformatics Dictionary,
+   Finnish Society for Bioinformatics and contributors, CC BY 4.0"
+
+Software (scripts/, site/, tests/, .github/)
+--------------------------------------------
+Licensed under the MIT License, see LICENSES/MIT.txt (same text as LICENSE-CODE).
+
+Contributors keep the copyright of their contributions and license them to everyone under CC BY 4.0
+(content) as stated in CONTRIBUTING.md; there is no separate contributor agreement.
+
+Logo and name
+-------------
+The logo (site/logo.png) and the name of the Finnish Society for Bioinformatics are NOT covered by the licences above. They may be used to refer
+to the society's own dictionary; forks and reusers need the society's written permission before using them as their own branding.

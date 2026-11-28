@@ -1,0 +1,7 @@
+english:
+  - substitution matrix
+finnish:
+  - pisteytysmatriisi
+definition: Taulukko, jolla paikasta riippumattomissa sekvenssirinnastusmenetelmissä määritetään nukleiini- tai aminohappoyhdistelmien vaikutus rinnasteriuksen laatua tai todennäköisyyttä kuvaavaan pisteytykseen.
+see_also:
+  - scoring matrix

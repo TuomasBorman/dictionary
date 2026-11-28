@@ -1,0 +1,5 @@
+english:
+  - Kimura model
+finnish:
+  - Kimuran malli
+definition: 2-parametrinen ja 3-parametrinen Kimuran malli ovat yleisesti käytettyjä DNA:n emäskorvautumismalleja. 2-parametrisessa mallissa transitioiden todennäköisyys on eri kuin transversioiden todennäköisyys. 3-parametrisessa mallissa mallia on kehitetty siten, että eri transversioille käytetään kahta eri parametria.

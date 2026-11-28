@@ -1,0 +1,67 @@
+name: "Joukkoehdotus / Bulk submission"
+description: Lisää, muokkaa tai poista useita termejä kerralla taulukolla. / Add, edit or remove many terms at once with a spreadsheet.
+title: "[Joukkoehdotus / Bulk]: "
+labels: ["submission", "bulk"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Yli 300 rivin taulukko: vedä .csv-tiedosto kenttään, älä liitä sitä** (GitHub-ehdotuksen enimmäiskoko on 65 536 merkkiä). Ruotsin- ja latinankieliset sarakkeet kirjataan käyttöhuomautukseen. / **A table of more than 300 rows: drag the .csv file into the field, do not paste it** (the GitHub limit is 65,536 characters). Swedish and Latin columns are stored in the usage note.
+
+        **Liitä taulukko alla olevaan kenttään** joko vetämällä CSV-tiedosto kenttään tai kopioimalla solut suoraan Excelistä/Google Sheetsistä (otsikkorivi mukaan).
+        **Paste a table into the field below**: drag a CSV file into the field, or copy the cells directly from Excel / Google Sheets (include the header row).
+
+        Sarakkeet / Columns (vain `english` on pakollinen / only `english` is required):
+
+        | action | id | english | finnish | abbrev | definition | definition_en | note | see_also | sources |
+        |---|---|---|---|---|---|---|---|---|---|
+        | add / update / delete | (valinnainen / optional) | päätermi; synonyymi | vastine; vastine 2 | NGS | ... | ... | käyttöhuomautus / usage note | termi; termi 2 | ... |
+
+        - Useampi arvo samassa solussa puolipisteellä `;` erotettuna. / Several values in one cell separated by `;`.
+        - `action` voi puuttua: olemassa oleva termi päivitetään, uusi lisätään. / If `action` is missing, existing terms are updated and new ones added.
+        - Päivityksessä tyhjä solu = ei muutosta, `-` tyhjentää, `+ arvo` lisää nykyisten perään. / On update, an empty cell = no change, `-` clears it, `+ value` adds to the existing values.
+        - Hyväksytyt sarakeotsikot: action/toiminto, id/tunniste, english/englanti, finnish/suomi, abbrev/lyhenne, definition/määritelmä, definition_en, see_also/katso myös, sources/lähteet. Sarakkeet comment/kommentti ohitetaan. / Accepted headers are listed above; comment columns are ignored.
+        - Excelissä: *Tallenna nimellä → CSV UTF-8 (puolipisteellä erotettu)*. / In Excel: *Save as → CSV UTF-8*.
+        - Valmis pohja: [`templates/bulk-template.csv`](https://finnish-society-for-bioinformatics.github.io/dictionary/downloads/bulk-template.csv). Koko sanakirja CSV:nä löytyy verkkosivun latauksista. / Template available; the whole dictionary as CSV is in the website downloads.
+  - type: textarea
+    id: data
+    attributes:
+      label: Taulukko / Table
+      description: Vedä CSV-tiedosto tähän tai liitä solut. / Drag a CSV file here or paste cells.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Kuvaus / Description
+      description: Mitä muutokset ovat ja mistä ne ovat peräisin? / What are the changes and where do they come from?
+    validations:
+      required: false
+  - type: checkboxes
+    id: options
+    attributes:
+      label: Lisäasetukset / Options
+      description: Oletuksena ei tallenneta mitään, jos yksikin rivi on virheellinen. / By default nothing is applied if even one row has an error.
+      options:
+        - label: Käytä vain virheettömiä rivejä ja ohita virheelliset / Apply only the valid rows and skip the rest
+  - type: input
+    id: credit_name
+    attributes:
+      label: Nimi kiitoksissa (valinnainen) / Name for credits (optional)
+    validations:
+      required: false
+  - type: checkboxes
+    id: credit_options
+    attributes:
+      label: Kiitokset / Credit
+      description: |
+        GitHub-käyttäjätunnuksesi ja nimesi julkaistaan pysyvästi sivustolla, lataustiedostoissa ja muutoshistoriassa. Jos et halua näkyä tekijänä, valitse alla oleva. Tunnus näkyy silti ehdotuksessa (issue) ja muutosehdotuksessa (pull request) GitHubissa. / Your GitHub username and name are published permanently on the site, in downloads and in the change history. If you prefer not to be listed as a contributor, tick the box below. The username still appears in the submission (issue) and the pull request on GitHub.
+      options:
+        - label: Älä lisää nimeäni tekijöihin / Do not credit me
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Lisenssi / License
+      options:
+        - label: Hyväksyn, että ehdotukseni julkaistaan CC BY 4.0 -lisenssillä. / I agree that my contribution is published under the CC BY 4.0 license.
+          required: true

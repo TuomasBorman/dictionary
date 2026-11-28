@@ -1,0 +1,9 @@
+english:
+  - Hamiltonian path
+  - Hamiltonian cycle
+finnish:
+  - Hamiltonin polku
+  - Hamiltonin ketju
+definition: Graafiteorian mukaisessa esityksessä reitti, joka kulkee graafin kaikkien solmupisteiden (vertex) kautta. Mikäli polku kulkee niin, että se lopuksi palaa lähtöpisteeseensä, kyseessä on Hamiltonin ketju.
+see_also:
+  - graph theory
