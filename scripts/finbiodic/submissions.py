@@ -1009,10 +1009,6 @@ def _checked(issue: dict, needle: str) -> bool:
     return False
 
 
-def partial_requested(issue: dict) -> bool:
-    return _checked(issue, "virheettömät rivit") or _checked(issue, "only the valid rows")
-
-
 def no_credit_requested(issue: dict) -> bool:
     return _checked(issue, "älä lisää nimeäni") or _checked(issue, "do not credit me")
 
@@ -1164,14 +1160,12 @@ def process_issue(issue: dict, terms_dir: Path = TERMS_DIR, forms: dict | None =
             if (msg := personal_data_problem({"data": table_text})):
                 raise SubmissionError(msg)
             rows = read_table(table_text)
-            result_errors = apply_table(ws, rows, contributor, today, partial=partial_requested(issue))
+            result_errors = apply_table(ws, rows, contributor, today, partial=False)
             if not ws.changes and not result_errors:
                 raise SubmissionError("Taulukko ei muuta mitään / The table does not change anything")
     except SubmissionError as exc:
         result_errors.append(str(exc))
     result = ws.result(kind)
-    if kind == "bulk" and partial_requested(issue):
-        result = drop_invalid_entries(ws, result, kind)
     result.notes = notes_extra + result.notes
     result.credit = ("ei lisätä / not credited" if no_credit_requested(issue) else
                      f"{credit_name + ' ' if credit_name else ''}(@{(issue.get('user') or {}).get('login', '?')})")

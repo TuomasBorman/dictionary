@@ -456,17 +456,6 @@ class Round3Tests(TempTerms):
         self.assertTrue(res.report.ok, res.report.errors)
         self.assertTrue(any("same entry" in w for w in res.report.warnings))
 
-    def test_partial_mode_applies_valid_rows_only(self):
-        table = "action;english;finnish\nadd;good;hyvä\nupdate;does not exist;x\n"
-        res = process_issue(issue("bulk", {"data": table}), self.dir, FORMS)
-        self.assertFalse(res.report.ok)
-        data = issue("bulk", {"data": table})
-        data["body"] = data["body"].replace("- [X] I agree", "- [X] I agree\n- [X] Käytä vain virheettömät rivit / Apply only the valid rows")
-        res = process_issue(data, self.dir, FORMS)
-        self.assertTrue(res.report.ok, res.report.errors)
-        self.assertIn("good", self.terms())
-        self.assertTrue(any("skipped" in x.lower() for x in res.skipped))
-
     def test_no_credit_request_and_link_in_credit_name(self):
         data = issue("new", {"english": "ghost", "finnish": "aave", "credit_name": "http://evil.biz"})
         data["body"] = data["body"].replace("- [X] I agree", "- [X] I agree\n- [X] Älä lisää nimeäni tekijöihin / Do not credit me")
@@ -686,27 +675,6 @@ class PrivacyRegexTests(TempTerms):
 
 
 class Round5Tests(TempTerms):
-    def test_partial_mode_skips_rows_that_fail_validation(self):
-        table = "english;finnish;abbrev\nbar;x;ok\nfoo;x;" + "A" * 500 + "\n"
-        data = issue("bulk", {"data": table})
-        data["body"] = data["body"].replace("- [X] I agree", "- [X] I agree\n- [X] Käytä vain virheettömiä rivejä ja ohita virheelliset / Apply only the valid rows")
-        res = process_issue(data, self.dir, FORMS)
-        self.assertTrue(res.report.ok, res.report.errors)
-        self.assertIn("bar", self.terms()); self.assertNotIn("foo", self.terms())
-        self.assertTrue(any("Rivi 3" in x for x in res.skipped), res.skipped)
-
-    def test_overlong_cell_gives_a_row_error_and_is_skipped_in_partial_mode(self):
-        table = "english;finnish\n" + "x" * 250 + ";a\ngood;hyvä\n"
-        res = process_issue(issue("bulk", {"data": table}), self.dir, FORMS)
-        self.assertFalse(res.report.ok)
-        self.assertIn("Rivi", res.report.errors[0]); self.assertIn("250", res.report.errors[0]); self.assertLess(len(res.report.errors[0]), 300)
-        data = issue("bulk", {"data": table})
-        data["body"] = data["body"].replace("- [X] I agree", "- [X] I agree\n- [X] Käytä vain virheettömiä rivejä ja ohita virheelliset / Apply only the valid rows")
-        res = process_issue(data, self.dir, FORMS)
-        self.assertTrue(res.report.ok, res.report.errors)
-        self.assertIn("good", self.terms())
-        self.assertTrue(any("Rivi 2" in s for s in res.skipped))
-
     def test_env_garbage_does_not_crash(self):
         import os
         for value in ("", "abc", "-3", "0", "²", " 7 "):
@@ -760,17 +728,6 @@ class Round6SecurityTests(TempTerms):
     def test_homoglyph_in_keyword_does_not_bypass_the_privacy_check(self):
         self.assertIsNotNone(__import__("finbiodic.submissions", fromlist=["x"]).personal_data_problem({"a": "pоtilas Matti Meikäläinen"}))
         self.assertIsNotNone(__import__("finbiodic.submissions", fromlist=["x"]).personal_data_problem({"a": "matti＠example.fi"}))
-
-    def test_partial_mode_drop_of_a_renamed_term_restores_other_links(self):
-        data = issue("bulk", {"data": "id;english;sources\nlocal-alignment;Local aligning;" + "x" * 1100 + "\nalignment;alignment;+PMID: 2231712\n"})
-        data["body"] = data["body"].replace("- [X] I agree", "- [X] I agree\n- [X] Käytä vain virheettömiä rivejä ja ohita virheelliset / Apply only the valid rows")
-        before = self.terms()["alignment"].data.get("see_also")
-        res = process_issue(data, self.dir, FORMS)
-        self.assertTrue(res.report.ok, res.report.errors)
-        terms = self.terms()
-        self.assertEqual(terms["local-alignment"].english, ["local alignment"])        # dropped row left no trace
-        self.assertEqual(terms["alignment"].data.get("see_also"), before)
-        self.assertFalse(any("Local aligning" in n for n in res.notes))
 
     def test_tsv_and_wordlist_are_formula_safe(self):
         from finbiodic.build import csv_safe
@@ -828,3 +785,12 @@ class BuildTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BulkAllOrNothingTests(TempTerms):
+    def test_one_bad_row_stops_the_whole_bulk_submission(self):
+        table = "english;finnish\n" + "x" * 250 + ";a\ngood;hyvä\n"
+        res = process_issue(issue("bulk", {"data": table}), self.dir, FORMS)
+        self.assertFalse(res.report.ok)
+        self.assertIn("Rivi", res.report.errors[0]); self.assertIn("250", res.report.errors[0]); self.assertLess(len(res.report.errors[0]), 300)
+        self.assertNotIn("good", self.terms())

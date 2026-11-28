@@ -23,8 +23,7 @@ tekee ehdotuksen puolestasi. Nimesi tulee kiitoksiin, jos haluat.
 6. **Yli 300 rivin tiedosto:** vedä .csv-tiedosto lomakkeen kenttään liittämisen sijaan (GitHub-ilmoituksen enimmäiskoko on 65 536
    merkkiä). Jaa mieluummin 100–200 rivin eriin, niin tarkistus on helpompaa.
 7. Täytä *Nimi kiitoksissa* ja kerro *Kuvaus*-kentässä alkuperä ("Pekka Laineen sanasto, 600 termiä").
-8. Valitse *Käytä vain virheettömiä rivejä*, jos virheelliset rivit saa ohittaa. Muuten mitään ei tallenneta ennen kuin kaikki
-   rivit ovat kunnossa.
+8. Mitään ei tallenneta ennen kuin kaikki rivit ovat kunnossa: botti kertoo virheelliset rivit numeroineen.
 9. Jos ehdottaja ei käytä GitHubia, kiitosnimi annetaan lomakkeella; ylläpitäjä voi tuoda tiedoston myös suoraan:
    `python3 scripts/cli.py import-csv tiedosto.csv --name "Prof. Pekka Laine, emeritus"`.
 

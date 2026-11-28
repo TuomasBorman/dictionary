@@ -37,13 +37,6 @@ body:
       description: Mitä muutokset ovat ja mistä ne ovat peräisin? / What are the changes and where do they come from?
     validations:
       required: false
-  - type: checkboxes
-    id: options
-    attributes:
-      label: Lisäasetukset / Options
-      description: Oletuksena ei tallenneta mitään, jos yksikin rivi on virheellinen. / By default nothing is applied if even one row has an error.
-      options:
-        - label: Käytä vain virheettömiä rivejä ja ohita virheelliset / Apply only the valid rows and skip the rest
   - type: input
     id: credit_name
     attributes:

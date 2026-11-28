@@ -53,8 +53,7 @@ pyydä ylläpitäjää (yhteystieto: sivuston *Osallistu*-sivu tai yhdistyksen s
 - **Kiitoksissa näkyvä nimi** näkyy muutosehdotuksen alussa. Nimi on julkinen pysyvästi: tarkista, että se on ehdottajan oma nimi (tarkistuslistassa on rivi tälle).
   Jos nimi näyttää viralliselta ("hallitus"), sisältää linkin tai roskaposti-sanoja tai sekoittaa aakkosia, botti jättää nimen pois, kertoo siitä kohdassa Huomiot ja kirjaa tekijäksi pelkän GitHub-tunnuksen.
 - **Kyrillinen kirjain latinalaisessa sanassa**: botti korjaa sen ja kertoo asiasta; tarkista huomioista, että korjaus on oikea.
-- **Taulukkoehdotus**: rivien numerointi on sama kuin taulukossa (otsikkorivi on rivi 1). "Ohitetut rivit" ovat rivejä, jotka eivät muuttaneet mitään tai jotka
-  ehdottaja pyysi ohittamaan (valinta *Käytä vain virheettömiä rivejä*).
+- **Taulukkoehdotus**: rivien numerointi on sama kuin taulukossa (otsikkorivi on rivi 1). "Ohitetut rivit" ovat rivejä, jotka eivät muuttaneet mitään.
 - **Nimen muutos**: otsikossa lukee "Nimen muutos"; muut termit, joiden linkit päivittyivät, listataan huomioissa.
 
 ## 5. Kiistanalainen suomennos
