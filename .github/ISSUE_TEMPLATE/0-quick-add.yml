@@ -38,8 +38,6 @@ body:
     id: sources
     attributes:
       label: Mistä opit tämän? / Where did you learn it? (valinnainen / optional)
-      description: "Esim. kurssikirjan nimi ja sivu tai luotettava verkkosivu. Ei TikTokia tai YouTubea. / E.g. textbook title and page, or a reliable web page (not TikTok or YouTube)."
-      placeholder: Biologia 3, s. 45
     validations:
       required: false
   - type: checkboxes

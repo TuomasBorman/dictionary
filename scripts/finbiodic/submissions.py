@@ -127,11 +127,92 @@ class Append(list):
     """Values to add to the existing list (the submitter wrote every line starting with '+')."""
 
 
+BIBTEX_START_RE = re.compile(r"@(\w+)\s*[{(]")
+
+
+def _bib_fields(body: str) -> dict[str, str]:
+    """Top-level `name = {value}` / `name = "value"` / `name = 1990` pairs of one BibTeX entry body."""
+    fields, i, n = {}, 0, len(body)
+    while i < n:
+        m = re.compile(r"\s*,?\s*([A-Za-z][\w-]*)\s*=\s*").match(body, i)
+        if not m:
+            i += 1
+            continue
+        name, i = m.group(1).lower(), m.end()
+        if i < n and body[i] == "{":
+            depth, j = 0, i
+            while j < n:
+                depth += (body[j] == "{") - (body[j] == "}")
+                j += 1
+                if depth == 0:
+                    break
+            value, i = body[i + 1:j - 1], j
+        elif i < n and body[i] == '"':
+            j = body.find('"', i + 1)
+            j = n if j < 0 else j
+            value, i = body[i + 1:j], j + 1
+        else:
+            m2 = re.compile(r"[^,}]*").match(body, i)
+            value, i = m2.group(0), m2.end()
+        fields[name] = re.sub(r"\s+", " ", re.sub(r"[{}]", "", value).replace("\\&", "&").replace("~", " ")).strip()
+    return fields
+
+
+def bibtex_to_reference(text: str) -> tuple[str, list[str]]:
+    """Replace every BibTeX entry in `text` by a one-line reference; returns (rest of the text, references)."""
+    refs, rest, pos = [], [], 0
+    for m in BIBTEX_START_RE.finditer(text):
+        if m.start() < pos:
+            continue
+        depth, j, opener = 0, m.end() - 1, text[m.end() - 1]
+        closer = "}" if opener == "{" else ")"
+        while j < len(text):
+            depth += (text[j] == opener) - (text[j] == closer)
+            j += 1
+            if depth == 0:
+                break
+        else:
+            continue                                         # unbalanced: leave the text alone
+        body = text[m.end():j - 1]
+        f = _bib_fields(body.split(",", 1)[1] if "," in body else "")
+        if not f.get("title"):
+            continue
+        authors = []
+        for a in re.split(r"\s+and\s+", f.get("author", "")):
+            if "," in a:
+                last, first = (x.strip() for x in a.split(",", 1))
+            else:
+                bits = a.split()
+                last, first = (bits[-1], " ".join(bits[:-1])) if bits else ("", "")
+            initials = "".join(w[0] for w in re.split(r"[\s.-]+", first) if w)
+            authors.append(f"{last} {initials}".strip())
+        who = ", ".join(authors[:6]) + (" et al." if len(authors) > 6 else "")
+        venue = f.get("journal") or f.get("booktitle") or f.get("publisher") or ""
+        vol = f.get("volume", "") + (f"({f['number']})" if f.get("number") else "")
+        loc = (vol + (":" if vol and f.get("pages") else "") + f.get("pages", "").replace("--", "–")) if (vol or f.get("pages")) else ""
+        ref = f"{who} ({f['year']}). " if who and f.get("year") else (f"{who}. " if who else (f"({f['year']}). " if f.get("year") else ""))
+        ref += f["title"].rstrip(".") + "."
+        if venue:
+            ref += f" {venue}" + (f" {loc}" if loc else "") + "."
+        if f.get("doi"):
+            ref += " doi:" + re.sub(r"^https?://(?:dx\.)?doi\.org/", "", f["doi"])
+        elif f.get("url"):
+            ref += " " + f["url"]
+        refs.append(ref)
+        rest.append(text[pos:m.start()])
+        pos = j
+    rest.append(text[pos:])
+    return "".join(rest), refs
+
+
 def split_values(text: str, field_name: str) -> list[str]:
     """Several values: one per line (and ';' separates too, except in sources)."""
+    bib_refs: list[str] = []
+    if field_name == "sources" and "@" in text:             # BibTeX entries pasted as they are
+        text, bib_refs = bibtex_to_reference(text)
     text = to_plain(text)                                    # full-width ； ， from CJK input methods, PDF ligatures …
     text = re.sub(r"(?<=\w)-[ \t]*\n[ \t]*(?=[a-zäöå])", "", text)   # words hyphenated at a line break in a PDF
-    out = []
+    out = list(bib_refs)
     for line in text.split("\n"):
         line = re.sub(r"^\s*(?:[-*•]\s+|\d+[.)]\s+)", "", line)  # strip list bullets
         parts = line.split(";")

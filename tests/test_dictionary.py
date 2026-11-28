@@ -516,6 +516,18 @@ class Round4Tests(TempTerms):
         note = self.terms()["promoter"].data["note"]
         self.assertIn("SV: promotor", note); self.assertIn("Lat.: promotor", note); self.assertIn("puhek.", note)
 
+    def test_bibtex_entries_in_sources_become_one_line_references(self):
+        from finbiodic.submissions import split_values
+        bib = ("@article{a90,\n  author = {Altschul, Stephen F. and Gish, Warren},\n  title = {Basic local {A}lignment search tool},\n"
+               "  journal = {J Mol Biol}, year = {1990}, volume = {215}, number = {3}, pages = {403--410},\n"
+               "  doi = {10.1016/S0022-2836(05)80360-2}\n}\nPMID: 2231712")
+        out = split_values(bib, "sources")
+        self.assertEqual(len(out), 2)
+        self.assertTrue(out[0].startswith("Altschul SF, Gish W (1990). Basic local Alignment search tool. J Mol Biol 215(3):403–410."))
+        self.assertIn("10.1016/S0022-2836(05)80360-2", out[0])
+        # e-mail addresses, stray @ and unbalanced braces are left alone
+        self.assertEqual(split_values("a@b.fi; @x {", "sources"), ["a@b.fi", "@x {"])
+
     def test_sources_split_on_semicolon_and_wrapping_quotes_removed(self):
         res = process_issue(issue("new", {"english": "“promoter”", "finnish": "promoottori",
                             "sources": "Käypä hoito 2020; ACMG 2015 PMID: 25741868"}), self.dir, FORMS)

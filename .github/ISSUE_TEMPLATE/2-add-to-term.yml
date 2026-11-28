@@ -54,7 +54,7 @@ body:
     attributes:
       label: Lähteet / References
       description: |
-        Yksi lähde per rivi (tai puolipisteellä erotettuna): linkki, DOI (esim. 10.1093/nar/gkab1112), PMID (esim. PMID: 2231712), kirja, suositus (Käypä hoito, ACMG) tai artikkeli. / One reference per line (or separated by semicolons): a link, DOI (e.g. 10.1093/nar/gkab1112), PMID (e.g. PMID: 2231712), a book or article.
+        Yksi lähde per rivi (tai puolipisteellä erotettuna): linkki, DOI (esim. 10.1093/nar/gkab1112), PMID (esim. PMID: 2231712), kirja, suositus (Käypä hoito, ACMG), artikkeli tai BibTeX-merkintä (liitä sellaisenaan). / One reference per line (or separated by semicolons): a link, DOI (e.g. 10.1093/nar/gkab1112), PMID (e.g. PMID: 2231712), a book, an article or a BibTeX entry (paste it as it is).
       placeholder: "Käypä hoito -suositus 2020; Altschul ym. 1990, J Mol Biol 215:403. doi:10.1016/S0022-2836(05)80360-2"
     validations:
       required: false

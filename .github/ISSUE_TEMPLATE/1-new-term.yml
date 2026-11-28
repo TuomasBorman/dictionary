@@ -73,7 +73,7 @@ body:
     attributes:
       label: Lähteet / Sources
       description: |
-        Yksi lähde per rivi: linkki, DOI (esim. 10.1093/nar/gkab1112), PMID (esim. PMID: 2231712), kirja tai artikkeli. Kerro mistä vastine on peräisin tai missä sitä käytetään. / One reference per line: a link, DOI (e.g. 10.1093/nar/gkab1112), PMID (e.g. PMID: 2231712), a book or article. Say where the translation comes from or where it is used.
+        Yksi lähde per rivi: linkki, DOI (esim. 10.1093/nar/gkab1112), PMID (esim. PMID: 2231712), kirja, artikkeli tai BibTeX-merkintä (liitä sellaisenaan). Kerro mistä vastine on peräisin tai missä sitä käytetään. / One reference per line: a link, DOI (e.g. 10.1093/nar/gkab1112), PMID (e.g. PMID: 2231712), a book, an article or a BibTeX entry (paste it as it is). Say where the translation comes from or where it is used.
     validations:
       required: false
   - type: input
