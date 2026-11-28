@@ -1,4 +1,5 @@
 """Tests for the data model, submissions, bulk import and website build."""
+import os
 import shutil
 import sys
 import tempfile
@@ -693,7 +694,8 @@ class Round5Tests(TempTerms):
         out = Path(tempfile.mkdtemp())
         event = out / "e.json"; event.write_text(json.dumps({"issue": {"number": 1, "state": "open", "user": {"login": "x", "id": 1}, "labels": 5, "body": "x"}}))
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "cli.py"), "process-issue", "--event", str(event), "--outdir", str(out / "o")],
-                           capture_output=True, text=True)
+                           capture_output=True, text=True,
+                           env={k: v for k, v in os.environ.items() if k != "GITHUB_OUTPUT"})   # on CI the status goes to that file, not stdout
         self.assertIn("status=crash", r.stdout)
         self.assertEqual(r.returncode, 1)
 
