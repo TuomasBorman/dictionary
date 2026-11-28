@@ -122,7 +122,7 @@
         ["Do not send personal data", "The forms are public. Do not enter patient or other personal data (names, identity numbers, birth dates, individual cases)."]
       ],
       privacy_contact: "Contact for privacy matters:",
-      hero_title: "Find the Finnish for bioinformatics terms", improve: "Improve this entry", who_title: "Who runs this?",
+      hero_title: "Finnish translations of bioinformatics terms", improve: "Improve this entry", who_title: "Who runs this?",
       who_text: (who, url) => `The dictionary is run by ${who} (${url}). The original content comes from the dictionary the society maintained earlier; new suggestions and corrections come from the community, and a board member reviews each one before it is published. Contributors are listed on each term page.`,
       dl_desc: { "dictionary.csv": "for spreadsheets", "dictionary.json": "for programs, all fields", "dictionary.yaml": "same as JSON", "bulk-template.csv": "template for suggesting many terms" },
       coverage: (n, m) => `The dictionary has ${n} terms, ${m} of which still wait for a Finnish translation; definitions are in Finnish. It covers mostly classical bioinformatics: newer fields such as genome editing and clinical genomics are still thinly covered. A board member reviews each suggestion before it is published.`,
