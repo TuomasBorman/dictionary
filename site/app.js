@@ -176,10 +176,9 @@
     },
   };
   const LANG_KEY = "finbiodic-lang";
+  // Finnish first for everyone; English only after the visitor has chosen it with the EN button.
   let lang = "fi";
-  try {
-    lang = localStorage.getItem(LANG_KEY) || ((navigator.language || "fi").toLowerCase().startsWith("fi") ? "fi" : "en");
-  } catch { lang = (navigator.language || "fi").toLowerCase().startsWith("fi") ? "fi" : "en"; }
+  try { lang = localStorage.getItem(LANG_KEY) || "fi"; } catch { lang = "fi"; }
   if (!STRINGS[lang]) lang = "fi";
   const t = (key, ...args) => {
     const v = STRINGS[lang][key] ?? STRINGS.fi[key] ?? key;
